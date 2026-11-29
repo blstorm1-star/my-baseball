@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "나의 사회인야구",
  "myName": "",
- "updated": "2026-11-28 21:54",
+ "updated": "2026-11-29 21:54",
  "seasons": [
   2026,
   2025
@@ -2343,23 +2343,23 @@ window.BASEBALL_DATA = {
         {
          "section": "E. 동부 지구",
          "rank": 1,
+         "team": "안양레전드",
+         "G": 7,
+         "W": 5,
+         "L": 2,
+         "D": 0,
+         "PCT": 0.714,
+         "mine": false
+        },
+        {
+         "section": "E. 동부 지구",
+         "rank": 2,
          "team": "리마스터",
          "G": 6,
          "W": 5,
          "L": 1,
          "D": 0,
          "PCT": 0.833,
-         "mine": false
-        },
-        {
-         "section": "E. 동부 지구",
-         "rank": 2,
-         "team": "안양레전드",
-         "G": 6,
-         "W": 4,
-         "L": 2,
-         "D": 0,
-         "PCT": 0.667,
          "mine": false
         },
         {
@@ -2421,11 +2421,11 @@ window.BASEBALL_DATA = {
          "section": "W. 서부 지구",
          "rank": 4,
          "team": "ADIOS",
-         "G": 7,
+         "G": 8,
          "W": 1,
-         "L": 6,
+         "L": 7,
          "D": 0,
-         "PCT": 0.143,
+         "PCT": 0.125,
          "mine": false
         }
        ]
@@ -2716,33 +2716,33 @@ window.BASEBALL_DATA = {
          "section": "E. 동부 지구",
          "rank": 1,
          "team": "안양CROWNS - F",
-         "G": 8,
+         "G": 9,
          "W": 6,
-         "L": 1,
+         "L": 2,
          "D": 1,
-         "PCT": 0.857,
+         "PCT": 0.75,
          "mine": false
         },
         {
          "section": "E. 동부 지구",
          "rank": 2,
          "team": "주정뱅이",
-         "G": 8,
-         "W": 4,
+         "G": 10,
+         "W": 6,
          "L": 4,
          "D": 0,
-         "PCT": 0.5,
+         "PCT": 0.6,
          "mine": false
         },
         {
          "section": "E. 동부 지구",
          "rank": 3,
          "team": "안양동안경찰서",
-         "G": 7,
+         "G": 8,
          "W": 1,
-         "L": 6,
+         "L": 7,
          "D": 0,
-         "PCT": 0.143,
+         "PCT": 0.125,
          "mine": false
         },
         {
@@ -3101,8 +3101,8 @@ window.BASEBALL_DATA = {
          "section": "E. 동부 지구",
          "rank": 1,
          "team": "빈티지야구단",
-         "G": 3,
-         "W": 3,
+         "G": 4,
+         "W": 4,
          "L": 0,
          "D": 0,
          "PCT": 1.0,
@@ -3110,13 +3110,13 @@ window.BASEBALL_DATA = {
         },
         {
          "section": "E. 동부 지구",
-         "rank": 1,
+         "rank": 2,
          "team": "안양재규어",
-         "G": 3,
+         "G": 4,
          "W": 3,
-         "L": 0,
+         "L": 1,
          "D": 0,
-         "PCT": 1.0,
+         "PCT": 0.75,
          "mine": false
         },
         {
@@ -3379,8 +3379,8 @@ window.BASEBALL_DATA = {
        "section": "E. 동부 지구",
        "rank": 1,
        "team": "빈티지야구단",
-       "G": 3,
-       "W": 3,
+       "G": 4,
+       "W": 4,
        "L": 0,
        "D": 0,
        "PCT": 1.0,
@@ -3388,13 +3388,13 @@ window.BASEBALL_DATA = {
       },
       {
        "section": "E. 동부 지구",
-       "rank": 1,
+       "rank": 2,
        "team": "안양재규어",
-       "G": 3,
+       "G": 4,
        "W": 3,
-       "L": 0,
+       "L": 1,
        "D": 0,
-       "PCT": 1.0,
+       "PCT": 0.75,
        "mine": false
       },
       {
@@ -6370,22 +6370,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 2,
-       "team": "SF Baseball club",
-       "mine": false,
-       "PTS": 31,
-       "G": 14,
-       "W": 10,
-       "L": 3,
-       "D": 1,
-       "RS": 125,
-       "RA": 74,
-       "L10": "8승 0무 2패",
-       "STRK": "4승",
-       "PCT": 0.769
-      },
-      {
-       "section": "",
-       "rank": 3,
        "team": "볼릭스",
        "mine": false,
        "PTS": 31,
@@ -6397,6 +6381,22 @@ window.BASEBALL_DATA = {
        "RA": 64,
        "L10": "7승 1무 2패",
        "STRK": "3승",
+       "PCT": 0.769
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "SF Baseball club",
+       "mine": false,
+       "PTS": 31,
+       "G": 14,
+       "W": 10,
+       "L": 3,
+       "D": 1,
+       "RS": 125,
+       "RA": 74,
+       "L10": "8승 0무 2패",
+       "STRK": "4승",
        "PCT": 0.769
       },
       {
