@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="나의 사회인야구">
-<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-11-30 22:09)">
-<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-11-30 22:09)">
+<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:16)">
+<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:16)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>나의 사회인야구</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -123,12 +123,12 @@
   <section class="panel" id="detail"></section>
 
   <footer>
-    데이터 출처: 안양시야구연합회(alb.or.kr), 시흥시 야구소프트볼협회(shbaseball.co.kr).<br>
+    데이터 출처: 안양시야구연합회(alb.or.kr), 시흥시 야구소프트볼협회(shbaseball.co.kr), 유니크플레이(unique-play.com).<br>
     기록은 각 리그 사이트에서 가져온 것이며, 위쪽의 업데이트 시각 기준입니다.
   </footer>
 </div>
 
-<script src="data.js?v=202611302209"></script>
+<script src="data.js?v=202612021216"></script>
 <script>
 let D = window.BASEBALL_DATA;
 const store = {
@@ -287,7 +287,8 @@ function renderGames(t) {
       <td class="l">${esc(g.opp)}</td>
       <td class="score">${g.rf ?? "-"} : ${g.ra ?? "-"}</td>
       <td><span class="res ${g.result}">${g.result}</span>${g.note && g.note !== "경기종료" ? `<span class="badge">${esc(g.note)}</span>` : ""}</td>
-      ${alb ? `<td>${fmt("H", g.bat?.H)}</td><td>${fmt("HR", g.bat?.HR)}</td><td>${fmt("AVG", g.bat?.AVG)}</td><td>${fmt("E", g.bat?.E)}</td><td>${esc(g.pit?.IP||"-")}</td><td>${fmt("ER", g.pit?.ER)}</td>`
+      ${alb && !g.bat ? `<td class="l muted" colspan="6">${esc(g.place)}</td>`
+            : alb ? `<td>${fmt("H", g.bat?.H)}</td><td>${fmt("HR", g.bat?.HR)}</td><td>${fmt("AVG", g.bat?.AVG)}</td><td>${fmt("E", g.bat?.E)}</td><td>${esc(g.pit?.IP||"-")}</td><td>${fmt("ER", g.pit?.ER)}</td>`
             : `<td class="l">${esc(g.place)}</td><td class="l">${g.link ? `<a href="${esc(g.link)}" target="_blank" rel="noopener">박스스코어</a>` : ""}${g.highlight ? ` · <a href="${esc(g.highlight)}" target="_blank" rel="noopener">영상</a>` : ""}</td>`}
     </tr>`).join("")}</tbody></table></div>` : '<div class="empty">이 시즌 경기 기록이 없습니다.</div>'}`;
   $("#comp").onchange = e => { state.comp = e.target.value; renderGames(t); };
@@ -364,7 +365,7 @@ function mergePlayers(lists, kind) {
 
 // data.js 가 있으면 그대로, 없으면(온라인 게시본) data.json 을 불러온다.
 if (D) init();
-else fetch("data.json?v=202611302209").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
+else fetch("data.json?v=202612021216").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
 </script>
 
 </body>

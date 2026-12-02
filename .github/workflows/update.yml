@@ -26,11 +26,15 @@ jobs:
           python-version: "3.12"
       - name: 리그 사이트에서 기록 가져오기
         run: python update.py
+        env:
+          # 유니크플레이 로그인 정보. 저장소 Settings > Secrets and variables > Actions 에 등록.
+          UP_EMAIL: ${{ secrets.UP_EMAIL }}
+          UP_PASSWORD: ${{ secrets.UP_PASSWORD }}
       - name: 바뀐 기록 저장
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.js data.json docs
+          git add data.js data.json docs unique_play_cache.json
           if git diff --cached --quiet; then
             echo "바뀐 내용 없음"
           else

@@ -1,6 +1,6 @@
 """사회인야구 개인 홈페이지 데이터 업데이트 스크립트.
 
-안양리그(alb.or.kr)와 시흥시야구소프트볼협회(shbaseball.co.kr)에서
+안양리그(alb.or.kr), 시흥시야구소프트볼협회(shbaseball.co.kr), 유니크플레이(unique-play.com)에서
 내 팀들의 경기기록·선수기록을 모아 data.js / data.json 으로 저장한다.
 
 사용법:  py update.py          (또는 '업데이트.bat' 더블클릭)
@@ -226,7 +226,7 @@ def alb_team(team, seasons):
     url = (f"{ALB}/s/team_stats/index.php?id=stats&sc={team['sc']}"
            f"&gyear={max(seasons)}&team={alb_q(team['name'])}")
     res["teamUrl"] = url
-    res["teamLinks"] = [{"label": team.get("league", "안양리그"), "url": url}]
+    res["teamLinks"] = [{"label": team.get("league", "안양리그").split(" · ")[0], "url": url}]
     head, rows = find_table(tables_of(fetch(url, "cp949")), "대회명", "경기일", "상대팀", "승부")
     if head:
         ix = {h: i for i, h in enumerate(head)}
@@ -530,6 +530,184 @@ def sh_standings(base, seq, year, top, low, comp):
             "src": url, "cols": ["PTS", "G", "W", "D", "L", "PCT", "RS", "RA", "L10", "STRK"]}
 
 
+# ================================================================ 유니크플레이 (unique-play.com)
+# 기록을 보려면 로그인이 필요하다. 이메일·비밀번호는 코드에 쓰지 않고
+# 환경변수 UP_EMAIL / UP_PASSWORD (GitHub 에서는 Secrets) 로만 받는다.
+# 로그인 정보가 없거나 실패하면 지난번에 저장한 기록(unique_play_cache.json)을 그대로 쓴다.
+UP_API = "https://service-api.unique-play.com"
+UP_CACHE = BASE / "unique_play_cache.json"
+
+
+def up_login():
+    import os
+    email, pw = os.environ.get("UP_EMAIL", "").strip(), os.environ.get("UP_PASSWORD", "")
+    if not email or not pw:
+        return None
+    body = json.dumps({"email": email, "password": pw, "authType": "이메일"}).encode()
+    req = urllib.request.Request(UP_API + "/users/authentications", data=body, method="POST",
+                                 headers={"User-Agent": UA, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        tok = r.headers.get("access-token")
+    if not tok:
+        raise RuntimeError("로그인 응답에 토큰이 없습니다")
+    return tok.strip('"')
+
+
+def up_get(tok, path):
+    req = urllib.request.Request(UP_API + path, headers={"User-Agent": UA, "Accept": "application/json",
+                                                         "Authorization": "Bearer " + tok})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def up_ip(s):
+    w, _, f = str(s or "0").partition(".")
+    w, f = int(w or 0), int(f or 0)
+    return (f"{w} {f}/3" if w else f"{f}/3") if f else str(w)
+
+
+def up_num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+UP_ORDER = {"승점제": ("point", "DESC"), "승률제": ("wrate", "DESC"), "다승제": ("win", "DESC"), "게임차": ("gameDiff", "ASC")}
+
+
+def up_team(tok, src, seasons):
+    """유니크플레이 팀 하나의 경기·선수·순위 기록 (2025·2026 등 config 의 seasons)."""
+    T = int(src["teamId"])
+    league_url = src.get("url", "https://unique-play.com/league")
+    raw, seen = [], set()
+    for p in range(1, 60):
+        items = up_get(tok, f"/app-team/games?teamId={T}&pageNo={p}&pageSize=10&orderDir=DESC").get("items", [])
+        items = [g for g in items if g["id"] not in seen]
+        if not items:
+            break
+        seen.update(g["id"] for g in items)
+        raw += items
+    raw = [g for g in raw if (g.get("season") or {}).get("year") in seasons]
+
+    games, subs = [], {}
+    for g in raw:
+        try:
+            rec = json.loads(g.get("records") or "{}")
+        except ValueError:
+            rec = {}
+        home = g.get("batLastTeamId") == T
+        me, op = (rec.get("batLastTeam"), rec.get("batFirstTeam")) if home else (rec.get("batFirstTeam"), rec.get("batLastTeam"))
+        rf, ra = (me or {}).get("score"), (op or {}).get("score")
+        st = g.get("gameStatus") or ""
+        done = rf is not None and ra is not None and re.search(r"종료|승|패|몰수|기권", st)
+        res = ("승" if rf > ra else "패" if rf < ra else "무") if done else ""
+        note = "콜드" if "콜드" in st else "몰수" if "몰수" in st else "기권" if "기권" in st else ""
+        comp = f"{g.get('leagueName')} / {g.get('subLeagueName')}"
+        games.append({"season": g["season"]["year"], "date": g.get("date"), "time": (g.get("time") or "")[:5],
+                      "comp": comp + (" 플레이오프" if g.get("playoff") else ""), "place": g.get("stadiumName") or "",
+                      "opp": g.get("batFirstTeamName") if home else g.get("batLastTeamName"), "home": home,
+                      "rf": rf if done else None, "ra": ra if done else None, "result": res, "note": note,
+                      "link": "", "highlight": ""})
+        sl = g.get("subLeague") or {}
+        if sl.get("id"):
+            subs[sl["id"]] = {"sl": sl["id"], "lg": (sl.get("league") or {}).get("id") or src.get("leagueId"),
+                              "sid": g["season"]["id"], "year": g["season"]["year"], "comp": comp}
+
+    nos = {}
+    for m in up_get(tok, f"/app-team/teams/{T}/members?keyword=&pageNo=1&pageSize=200").get("items", []):
+        if m.get("user"):
+            nos[m["user"]["id"]] = m.get("number") or ""
+
+    stats, standings = [], []
+    for s in sorted(subs.values(), key=lambda x: x["year"]):
+        rows, ids = [], set()
+        for p in range(0, 30):
+            r = up_get(tok, f"/games/records/ranking?teamId={T}&orderBy=havg&orderDir=DESC&pageNo={p}"
+                            f"&batter=true&subLeagueId={s['sl']}&seasonYear={s['year']}&regulatedIn=false")
+            it = r if isinstance(r, list) else r.get("items", [])
+            it = [x for x in it if x["id"] not in ids]
+            if not it:
+                break
+            ids.update(x["id"] for x in it)
+            rows += it
+        who = lambda r: ((r.get("user") or {}).get("name", ""), nos.get((r.get("user") or {}).get("id"), ""))  # noqa: E731
+        batters = []
+        for r in rows:
+            if not r.get("hgame"):
+                continue
+            ab = r.get("hab") or 0
+            name, no = who(r)
+            batters.append({"name": name, "no": no, "AVG": up_num(r.get("havg")), "G": r["hgame"], "PA": r.get("htb") or 0,
+                            "AB": ab, "H": r.get("h", 0), "2B": r.get("h2", 0), "3B": r.get("h3", 0), "HR": r.get("hr", 0),
+                            "RBI": r.get("rbi", 0), "R": r.get("her", 0), "SB": r.get("sb", 0),
+                            "BB": (r.get("hbb") or 0) + (r.get("hibb") or 0), "HBP": r.get("hhitByPitch", 0),
+                            "SO": r.get("hso", 0), "CS": r.get("sbo", 0), "SAC": r.get("hsacb", 0), "SF": r.get("hsacf", 0),
+                            "GDP": r.get("do", 0), "SLG": round((r.get("totalBaseHit") or 0) / ab, 3) if ab else 0,
+                            "OBP": up_num(r.get("obrate")), "OPS": up_num(r.get("ops"))})
+        pitchers = []
+        for r in rows:
+            if not r.get("pgame"):
+                continue
+            name, no = who(r)
+            pitchers.append({"name": name, "no": no, "ERA": up_num(r.get("era")), "G": r["pgame"], "W": r.get("win", 0),
+                             "L": r.get("lose", 0), "TBF": r.get("ptb", 0), "NP": r.get("numberOfPitches", 0),
+                             "SV": r.get("save", 0), "IP": up_ip(r.get("innings")), "H": r.get("ph", 0), "HR": r.get("phr", 0),
+                             "BB": (r.get("pbb") or 0) + (r.get("pibb") or 0), "HBP": r.get("phitByPitch", 0),
+                             "SO": r.get("so", 0), "R": r.get("r", 0), "ER": r.get("er", 0), "HLD": r.get("hold", 0)})
+        stats.append({"season": s["year"], "comp": s["comp"], "batters": batters, "pitchers": pitchers,
+                      "src_bat": league_url, "src_pit": league_url})
+
+        try:
+            rule = (up_get(tok, f"/rules?seasonId={s['sid']}") or {}).get("rankingMethod") or "승률제"
+        except Exception:  # noqa: BLE001
+            rule = "승률제"
+        ob, od = UP_ORDER.get(rule, UP_ORDER["승률제"])
+        rk = up_get(tok, f"/games/records/team-ranking?leagueId={s['lg']}&subLeagueId={s['sl']}&seasonId={s['sid']}"
+                         f"&orderBy={ob}&orderDir={od}&regulatedIn=false") or []
+        srows = [{"section": "", "rank": i + 1, "team": (t.get("team") or {}).get("name"),
+                  "mine": (t.get("team") or {}).get("id") == T, "PTS": t.get("point"), "G": t.get("game"),
+                  "W": t.get("win"), "L": t.get("lose"), "D": t.get("draw"),
+                  "PCT": round(up_num(t.get("wrate")) / 100, 3), "RS": t.get("her"), "RA": t.get("r")}
+                 for i, t in enumerate(rk)]
+        mine = next((r for r in srows if r["mine"]), None)
+        standings.append({"season": s["year"], "comp": s["comp"], "group": "", "groups": [], "rows": srows,
+                          "myRank": f"{mine['rank']}위" if mine else "", "src": league_url,
+                          "cols": (["PTS"] if rule == "승점제" else []) + ["G", "W", "D", "L", "PCT", "RS", "RA"]})
+    return {"games": games, "stats": stats, "standings": standings,
+            "teamLinks": [{"label": src.get("label", "유니크플레이"), "url": league_url}]}
+
+
+def up_extra(team, seasons):
+    """config 의 extra 중 유니크플레이 항목을 가져온다. 실패하면 저장해 둔 기록을 쓴다."""
+    srcs = [x for x in team.get("extra", []) if x.get("site") == "unique-play"]
+    if not srcs:
+        return []
+    cache = json.loads(UP_CACHE.read_text(encoding="utf-8")) if UP_CACHE.exists() else {}
+    tok = None
+    try:
+        tok = up_login()
+        if not tok:
+            log("  유니크플레이: 로그인 정보(UP_EMAIL/UP_PASSWORD)가 없어 저장된 기록을 씁니다")
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"{team['name']} 유니크플레이 로그인 실패: {e}")
+    out = []
+    for src in srcs:
+        key = str(src["teamId"])
+        data = None
+        if tok:
+            try:
+                data = up_team(tok, src, seasons)
+                cache[key] = data
+                log(f"  유니크플레이 {src.get('label')}: 경기 {len(data['games'])}")
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{team['name']} 유니크플레이: {e}")
+        out.append(data or cache.get(key))
+    if tok:
+        UP_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    return [d for d in out if d]
+
+
 # ================================================================ 공개용 사이트 (GitHub Pages)
 def build_site(out, js):
     """docs/ 폴더에 공개용 페이지를 만든다. GitHub Pages 가 이 폴더를 그대로 보여준다."""
@@ -572,6 +750,14 @@ def main():
         except Exception as e:  # noqa: BLE001
             errors.append(f"{t['name']}: {e}")
             data = {"games": [], "stats": []}
+        if t["site"] == "alb":
+            for ex in up_extra(t, seasons):
+                if not data.get("teamLinks"):
+                    data["teamLinks"] = [{"label": t.get("league", "원본"), "url": data.get("teamUrl")}]
+                data["games"] += ex["games"]
+                data["stats"] += ex["stats"]
+                data["standings"] = data.get("standings", []) + ex["standings"]
+                data["teamLinks"] += ex["teamLinks"]
         data["games"].sort(key=lambda g: (g["date"], g.get("time", "")), reverse=True)
         out["teams"].append({**base, **data})
 

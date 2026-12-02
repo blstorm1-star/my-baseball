@@ -1,16 +1,32 @@
 {
   "owner": "나의 사회인야구",
   "myName": "",
-  "seasons": [2026, 2025],
+  "seasons": [
+    2026,
+    2025
+  ],
   "teams": [
     {
       "id": "daedanada",
       "name": "대다나다",
       "site": "alb",
-      "league": "안양리그 (ALB)",
-      "division": "일요리그",
+      "league": "안양리그 (ALB) · 수원베이스볼리그",
+      "division": "일요리그 · 평일야간",
       "sc": 1,
-      "competitions": ["연합회장기", "시장기", "플레이오프"]
+      "competitions": [
+        "연합회장기",
+        "시장기",
+        "플레이오프"
+      ],
+      "extra": [
+        {
+          "site": "unique-play",
+          "teamId": 132,
+          "leagueId": 3,
+          "label": "유니크플레이 · 수원베이스볼리그",
+          "url": "https://unique-play.com/league/3"
+        }
+      ]
     },
     {
       "id": "edge",
