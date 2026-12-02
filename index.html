@@ -170,7 +170,7 @@ function init() {
   state.season = D.seasons[0];
   state.team = D.teams[0].id;
   if (D.errors && D.errors.length)
-    $("#errors").innerHTML = `<div class="err">일부 기록을 가져오지 못했습니다: ${D.errors.map(esc).join(" / ")}</div>`;
+    $("#errors").innerHTML = `<div class="err">일부 리그 사이트에서 새 기록을 읽지 못해, 마지막으로 확인된 기록을 보여줍니다:${D.errors.map(esc).join(" / ")}</div>`;
   $("#season").onchange = e => { state.season = +e.target.value; state.comp = null; render(); };
   $("#me").oninput = e => { state.me = e.target.value.trim(); store.set("bb-me", state.me); render(); };
   render();

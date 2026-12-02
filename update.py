@@ -741,12 +741,72 @@ def build_site(out, js):
     (docs / ".nojekyll").write_text("", encoding="utf-8")
 
 
+# ================================================================ 안전장치
+# 리그 사이트나 앱이 바뀌어 기록을 못 읽거나 이상하게 읽으면, 그 시즌은 지난번 기록을 그대로 쓴다.
+# 홈페이지 형식(index.html 이 읽는 항목)은 항상 같게 유지된다.
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def _is_num(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def ok_game(g):
+    return (isinstance(g, dict) and DATE_RE.match(str(g.get("date", ""))) and str(g.get("opp") or "").strip()
+            and g.get("result") in ("승", "패", "무", "")
+            and all(g.get(k) is None or _is_num(g.get(k)) for k in ("rf", "ra")))
+
+
+def ok_stat(s):
+    players = (s.get("batters") or []) + (s.get("pitchers") or [])
+    return (str(s.get("comp") or "").strip() and players
+            and all(str(p.get("name") or "").strip() and _is_num(p.get("G")) for p in players))
+
+
+def ok_standing(s):
+    rows = s.get("rows") or []
+    return (str(s.get("comp") or "").strip() and rows and any(r.get("mine") for r in rows)
+            and all(str(r.get("team") or "").strip() for r in rows) and isinstance(s.get("cols"), list))
+
+
+def guard_team(new, prev, seasons):
+    """새로 읽은 기록이 지난번보다 줄었거나 형식이 깨졌으면 시즌별로 지난 기록을 되살린다."""
+    if not prev:
+        return new
+    name, notes = new.get("name"), []
+    for key, ok in (("games", ok_game), ("stats", ok_stat), ("standings", ok_standing)):
+        new_items = [x for x in new.get(key) or [] if ok(x)]
+        bad = len(new.get(key) or []) - len(new_items)
+        merged = []
+        for y in seasons:
+            n = [x for x in new_items if x.get("season") == y]
+            p = [x for x in prev.get(key) or [] if x.get("season") == y]
+            if len(n) < len(p):  # 경기·대회 수는 시즌 중에 줄어들지 않는다
+                notes.append(f"{y} {dict(games='경기기록', stats='선수기록', standings='팀 순위')[key]}")
+                merged += p
+            else:
+                merged += n
+        if bad:
+            log(f"  [안전장치] {name} {key}: 형식이 맞지 않는 항목 {bad}개 제외")
+        new[key] = merged
+    for k in ("teamLinks", "teamUrl"):
+        if not new.get(k) and prev.get(k):
+            new[k] = prev[k]
+    if notes:
+        errors.append(f"{name}: 새 기록을 읽지 못해 이전 기록 유지 ({', '.join(notes)})")
+    return new
+
+
 # ================================================================ 메인
 def main():
     cfg = json.loads((BASE / "config.json").read_text(encoding="utf-8"))
     seasons = [int(s) for s in cfg.get("seasons", [datetime.now().year])]
     out = {"owner": cfg.get("owner", ""), "myName": cfg.get("myName", ""), "updated": datetime.now().strftime("%Y-%m-%d %H:%M"),
            "seasons": sorted(seasons, reverse=True), "teams": [], "errors": errors}
+    try:  # 지난번에 저장한 기록 (안전장치용)
+        prev = {x["id"]: x for x in json.loads((BASE / "data.json").read_text(encoding="utf-8"))["teams"]}
+    except Exception:  # noqa: BLE001
+        prev = {}
     for t in cfg["teams"]:
         base = {k: t.get(k) for k in ("id", "name", "site", "league", "division")}
         try:
@@ -762,8 +822,9 @@ def main():
                 data["stats"] += ex["stats"]
                 data["standings"] = data.get("standings", []) + ex["standings"]
                 data["teamLinks"] += ex["teamLinks"]
-        data["games"].sort(key=lambda g: (g["date"], g.get("time", "")), reverse=True)
-        out["teams"].append({**base, **data})
+        team = guard_team({**base, **data}, prev.get(t["id"]), seasons)
+        team["games"].sort(key=lambda g: (g["date"], g.get("time", "")), reverse=True)
+        out["teams"].append(team)
 
     js = json.dumps(out, ensure_ascii=False, indent=1)
     (BASE / "data.json").write_text(js, encoding="utf-8")
@@ -774,6 +835,7 @@ def main():
         log("주의 - 일부 항목을 가져오지 못했습니다:")
         for e in errors:
             log("  - " + e)
+        return 1  # GitHub Actions 가 '실패'로 표시하고 메일로 알려준다 (기록은 저장됨)
     return 0
 
 

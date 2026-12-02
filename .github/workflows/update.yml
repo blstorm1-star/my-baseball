@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: 리그 사이트에서 기록 가져오기
+        id: fetch
+        # 일부 사이트를 못 읽어도(이전 기록 유지) 아래 저장 단계는 계속한다.
+        continue-on-error: true
         run: python update.py
         env:
           # 유니크플레이 로그인 정보. 저장소 Settings > Secrets and variables > Actions 에 등록.
@@ -41,3 +44,8 @@ jobs:
             git commit -m "기록 업데이트 $(date '+%Y-%m-%d %H:%M')"
             git push
           fi
+      - name: 문제가 있으면 알림 (실패로 표시 → GitHub 가 메일 발송)
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::일부 리그 기록을 새로 읽지 못해 이전 기록을 유지했습니다. 위 '기록 가져오기' 로그의 '주의' 항목을 확인하세요."
+          exit 1

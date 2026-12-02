@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="나의 사회인야구">
-<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:33)">
-<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:33)">
+<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:39)">
+<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:39)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>나의 사회인야구</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -130,7 +130,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=202612021233"></script>
+<script src="data.js?v=202612021239"></script>
 <script>
 let D = window.BASEBALL_DATA;
 const store = {
@@ -180,7 +180,7 @@ function init() {
   state.season = D.seasons[0];
   state.team = D.teams[0].id;
   if (D.errors && D.errors.length)
-    $("#errors").innerHTML = `<div class="err">일부 기록을 가져오지 못했습니다: ${D.errors.map(esc).join(" / ")}</div>`;
+    $("#errors").innerHTML = `<div class="err">일부 리그 사이트에서 새 기록을 읽지 못해, 마지막으로 확인된 기록을 보여줍니다:${D.errors.map(esc).join(" / ")}</div>`;
   $("#season").onchange = e => { state.season = +e.target.value; state.comp = null; render(); };
   $("#me").oninput = e => { state.me = e.target.value.trim(); store.set("bb-me", state.me); render(); };
   render();
@@ -381,7 +381,7 @@ function mergePlayers(lists, kind) {
 
 // data.js 가 있으면 그대로, 없으면(온라인 게시본) data.json 을 불러온다.
 if (D) init();
-else fetch("data.json?v=202612021233").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
+else fetch("data.json?v=202612021239").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
 </script>
 
 </body>
