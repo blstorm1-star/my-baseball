@@ -604,11 +604,15 @@ def up_team(tok, src, seasons):
         res = ("승" if rf > ra else "패" if rf < ra else "무") if done else ""
         note = "콜드" if "콜드" in st else "몰수" if "몰수" in st else "기권" if "기권" in st else ""
         comp = f"{g.get('leagueName')} / {g.get('subLeagueName')}"
+        video = g.get("fullVideoUrl") or ""
+        if not re.search(r"youtu\.be/|youtube\.com/watch", video):  # 채널 주소뿐인 경기는 영상 없음
+            video = ""
         games.append({"season": g["season"]["year"], "date": g.get("date"), "time": (g.get("time") or "")[:5],
                       "comp": comp + (" 플레이오프" if g.get("playoff") else ""), "place": g.get("stadiumName") or "",
                       "opp": g.get("batFirstTeamName") if home else g.get("batLastTeamName"), "home": home,
                       "rf": rf if done else None, "ra": ra if done else None, "result": res, "note": note,
-                      "link": "", "highlight": ""})
+                      "link": f"https://unique-play.com/game/{g['id']}/boxscore" if done else "",
+                      "highlight": video})
         sl = g.get("subLeague") or {}
         if sl.get("id"):
             subs[sl["id"]] = {"sl": sl["id"], "lg": (sl.get("league") or {}).get("id") or src.get("leagueId"),
