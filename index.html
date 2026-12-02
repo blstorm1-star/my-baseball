@@ -227,7 +227,10 @@ function renderStandings(t) {
     const key = `${t.id}|${s.season}|${s.comp}`;
     const groups = s.groups && s.groups.length > 1 ? s.groups : null;
     const sel = groups ? (groups.find(g => g.name === state.groupSel[key]) || groups.find(g => g.name === s.group) || groups[0]) : null;
-    const rows = sel ? sel.rows : s.rows;
+    let rows = sel ? sel.rows : s.rows;
+    // 우리 팀이 속한 리그에서는 우리 지구(예: W. 서부 지구)만 보여준다.
+    const mySec = (rows.find(r => r.mine) || {}).section;
+    if (mySec) rows = rows.filter(r => r.section === mySec);
     const picker = groups ? `<div class="seg" role="tablist" aria-label="${esc(s.comp)} 리그 선택">${groups.map(g =>
       `<button class="segbtn ${g === sel ? "on" : ""}" data-key="${esc(key)}" data-g="${esc(g.name)}" aria-pressed="${g === sel}">${esc(g.name.replace(/^.*->\s*/, ""))}${g.name === s.group ? " ★" : ""}</button>`).join("")}</div>` : "";
     const body = rows.map(r => {
