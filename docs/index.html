@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="나의 사회인야구">
-<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:39)">
-<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:39)">
+<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:43)">
+<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-02 12:43)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>나의 사회인야구</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -130,7 +130,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=202612021239"></script>
+<script src="data.js?v=202612021243"></script>
 <script>
 let D = window.BASEBALL_DATA;
 const store = {
@@ -281,7 +281,6 @@ function renderGames(t) {
   const sel = state.comp && comps.includes(state.comp) ? state.comp : "";
   const list = sel ? gs.filter(g => g.comp === sel) : gs;
   const rr = record(list);
-  const alb = t.site === "alb";
   $("#tabbody").innerHTML = `
     <div class="sumrow">
       <div class="stat"><div class="k">경기</div><div class="v">${rr.n}</div></div>
@@ -297,15 +296,13 @@ function renderGames(t) {
     </div>
     ${list.length ? `<div class="tblwrap"><table><thead><tr>
       <th class="l">날짜</th><th class="l">대회</th><th class="l">상대팀</th><th>스코어</th><th>결과</th>
-      ${alb ? "<th>안타</th><th>홈런</th><th>팀타율</th><th>실책</th><th>이닝</th><th>자책</th>" : '<th class="l">구장</th><th class="l">기록</th>'}
+      <th class="l">구장</th><th class="l">기록</th>
     </tr></thead><tbody>${list.map(g => `<tr>
       <td class="l">${esc(g.date)} ${esc(g.time)}</td><td class="l">${esc(g.comp)}</td>
       <td class="l">${esc(g.opp)}</td>
       <td class="score">${g.rf ?? "-"} : ${g.ra ?? "-"}</td>
       <td><span class="res ${g.result}">${g.result}</span>${g.note && g.note !== "경기종료" ? `<span class="badge">${esc(g.note)}</span>` : ""}</td>
-      ${alb && !g.bat ? `<td class="l" colspan="6"><span class="muted">${esc(g.place)}</span>${gameLinks(g) ? " · " + gameLinks(g) : ""}</td>`
-            : alb ? `<td>${fmt("H", g.bat?.H)}</td><td>${fmt("HR", g.bat?.HR)}</td><td>${fmt("AVG", g.bat?.AVG)}</td><td>${fmt("E", g.bat?.E)}</td><td>${esc(g.pit?.IP||"-")}</td><td>${fmt("ER", g.pit?.ER)}</td>`
-            : `<td class="l">${esc(g.place)}</td><td class="l">${gameLinks(g)}</td>`}
+      <td class="l">${esc(g.place)}</td><td class="l">${gameLinks(g)}</td>
     </tr>`).join("")}</tbody></table></div>` : '<div class="empty">이 시즌 경기 기록이 없습니다.</div>'}`;
   $("#comp").onchange = e => { state.comp = e.target.value; renderGames(t); };
 }
@@ -381,7 +378,7 @@ function mergePlayers(lists, kind) {
 
 // data.js 가 있으면 그대로, 없으면(온라인 게시본) data.json 을 불러온다.
 if (D) init();
-else fetch("data.json?v=202612021239").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
+else fetch("data.json?v=202612021243").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
 </script>
 
 </body>

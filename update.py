@@ -215,6 +215,23 @@ def alb_stats(team, season, comp, kind):
     return out, url
 
 
+def alb_game_info(link):
+    """ALB 경기 페이지에서 구장과 시작 시각을 읽는다. 예: '2026년 ◆ 연합회장기 ◆ 일요 ◆ 통합 ◆ 석수 ◆ 승인…'"""
+    try:
+        text = re.sub(r"<[^>]+>", " ", fetch(link, "cp949")).replace("&nbsp;", " ")
+    except Exception:  # noqa: BLE001
+        return "", ""
+    place = ""
+    m = re.search(r"\d{4}년[ \t]*◆([^\n]*)", text)
+    if m:
+        # [대회, 요일리그, 구분, 구장, 승인 여부]
+        parts = [p.strip() for p in m.group(1).split("◆")]
+        if len(parts) >= 4 and 0 < len(parts[3]) <= 12:
+            place = parts[3] if parts[3].endswith("구장") else parts[3] + "구장"
+    t = re.search(r"\d{4}년\s*\d{1,2}월\s*\d{1,2}일\s*\([^)]*\)\s*(\d{1,2}:\d{2})", text)
+    return place, (t.group(1).zfill(5) if t else "")
+
+
 def alb_team(team, seasons):
     log(f"[안양리그] {team['name']}")
     res = {"games": [], "stats": [], "roster": {}}
@@ -227,7 +244,12 @@ def alb_team(team, seasons):
            f"&gyear={max(seasons)}&team={alb_q(team['name'])}")
     res["teamUrl"] = url
     res["teamLinks"] = [{"label": team.get("league", "안양리그").split(" · ")[0], "url": url}]
-    head, rows = find_table(tables_of(fetch(url, "cp949")), "대회명", "경기일", "상대팀", "승부")
+    page = fetch(url, "cp949")
+    # 경기일 칸의 링크 = 그 경기의 박스스코어 페이지 (경기일+상대팀으로 찾는다)
+    game_no = {}
+    for m in re.finditer(r"no=(\d+)[^>]*>.{0,80}?(\d{4}/\d{1,2}/\d{1,2}).{0,400}?oppteam=([^ >&]+)", page, re.S):
+        game_no.setdefault((m.group(2), m.group(3)), m.group(1))
+    head, rows = find_table(tables_of(page), "대회명", "경기일", "상대팀", "승부")
     if head:
         ix = {h: i for i, h in enumerate(head)}
         for r in rows:
@@ -240,14 +262,17 @@ def alb_team(team, seasons):
             y, m, dd = (g("경기일").split("/") + ["", "", ""])[:3]
             date = f"{y}-{int(m):02d}-{int(dd):02d}" if m and dd else g("경기일")
             rf, ra = num(g("득점")), num(g("실점"))
+            no = game_no.get((g("경기일"), g("상대팀")))
+            link = f"{ALB}/z/view.php?id=game&category={team['sc']}&no={no}" if no else ""
+            place, gtime = alb_game_info(link) if link else ("", "")
             res["games"].append({
-                "season": season, "date": date, "time": "", "comp": g("대회명"),
+                "season": season, "date": date, "time": gtime, "comp": g("대회명"),
                 "opp": g("상대팀"), "home": None, "rf": rf, "ra": ra,
-                "result": g("승부"), "note": "", "place": "",
+                "result": g("승부"), "note": "", "place": place,
                 "bat": {"PA": num(g("타석")), "AB": num(g("타수")), "H": num(g("안타")),
                         "HR": num(g("홈런")), "AVG": num(g("타율")), "E": num(g("실책"))},
                 "pit": {"IP": ip_text(g("이닝")), "ER": num(g("자책점")), "ERA": num(g("방어율"))},
-                "link": "",
+                "link": link,
             })
     log(f"  경기 {len(res['games'])}건")
 

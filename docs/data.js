@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "나의 사회인야구",
  "myName": "",
- "updated": "2026-12-02 12:39",
+ "updated": "2026-12-02 12:43",
  "seasons": [
   2026,
   2025
@@ -17,7 +17,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-11-08",
-     "time": "",
+     "time": "14:00",
      "comp": "연합회장기",
      "opp": "안양재규어",
      "home": null,
@@ -25,7 +25,7 @@ window.BASEBALL_DATA = {
      "ra": 18,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 35,
       "AB": 30,
@@ -39,7 +39,7 @@ window.BASEBALL_DATA = {
       "ER": 15,
       "ERA": 26.25
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10493"
     },
     {
      "season": 2026,
@@ -74,7 +74,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-07-26",
-     "time": "",
+     "time": "06:00",
      "comp": "연합회장기",
      "opp": "뉴런스",
      "home": null,
@@ -82,7 +82,7 @@ window.BASEBALL_DATA = {
      "ra": 7,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 29,
       "AB": 19,
@@ -96,7 +96,7 @@ window.BASEBALL_DATA = {
       "ER": 1,
       "ERA": 1.75
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10329"
     },
     {
      "season": 2026,
@@ -116,7 +116,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-07-05",
-     "time": "",
+     "time": "14:00",
      "comp": "시장기",
      "opp": "안양재규어",
      "home": null,
@@ -124,7 +124,7 @@ window.BASEBALL_DATA = {
      "ra": 9,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 21,
       "AB": 19,
@@ -138,7 +138,7 @@ window.BASEBALL_DATA = {
       "ER": 9,
       "ERA": 15.75
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10300"
     },
     {
      "season": 2026,
@@ -158,7 +158,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-06-07",
-     "time": "",
+     "time": "16:30",
      "comp": "연합회장기",
      "opp": "Ginkgo",
      "home": null,
@@ -166,7 +166,7 @@ window.BASEBALL_DATA = {
      "ra": 6,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 33,
       "AB": 25,
@@ -180,7 +180,7 @@ window.BASEBALL_DATA = {
       "ER": 3,
       "ERA": 5.25
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10249"
     },
     {
      "season": 2026,
@@ -200,7 +200,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-05-31",
-     "time": "",
+     "time": "12:30",
      "comp": "연합회장기",
      "opp": "G-STARS",
      "home": null,
@@ -208,7 +208,7 @@ window.BASEBALL_DATA = {
      "ra": 5,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 30,
       "AB": 26,
@@ -222,7 +222,7 @@ window.BASEBALL_DATA = {
       "ER": 3,
       "ERA": 3.5
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10235"
     },
     {
      "season": 2026,
@@ -242,7 +242,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-05-17",
-     "time": "",
+     "time": "09:00",
      "comp": "연합회장기",
      "opp": "Ginkgo",
      "home": null,
@@ -250,7 +250,7 @@ window.BASEBALL_DATA = {
      "ra": 3,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 17,
       "AB": 13,
@@ -264,7 +264,7 @@ window.BASEBALL_DATA = {
       "ER": 2,
       "ERA": 4.67
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10210"
     },
     {
      "season": 2026,
@@ -314,7 +314,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2026,
      "date": "2026-04-19",
-     "time": "",
+     "time": "11:00",
      "comp": "연합회장기",
      "opp": "허리케인",
      "home": null,
@@ -322,7 +322,7 @@ window.BASEBALL_DATA = {
      "ra": 16,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "박달구장",
      "bat": {
       "PA": 35,
       "AB": 21,
@@ -336,7 +336,7 @@ window.BASEBALL_DATA = {
       "ER": 11,
       "ERA": 15.4
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10163"
     },
     {
      "season": 2026,
@@ -371,7 +371,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2026-03-08",
-     "time": "",
+     "time": "13:30",
      "comp": "연합회장기",
      "opp": "SBC안양",
      "home": null,
@@ -379,7 +379,7 @@ window.BASEBALL_DATA = {
      "ra": 10,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 33,
       "AB": 29,
@@ -393,7 +393,7 @@ window.BASEBALL_DATA = {
       "ER": 6,
       "ERA": 8.4
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10077"
     },
     {
      "season": 2026,
@@ -413,7 +413,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-11-30",
-     "time": "",
+     "time": "16:00",
      "comp": "연합회장기",
      "opp": "G-STARS",
      "home": null,
@@ -421,7 +421,7 @@ window.BASEBALL_DATA = {
      "ra": 6,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 28,
       "AB": 30,
@@ -435,12 +435,12 @@ window.BASEBALL_DATA = {
       "ER": 2,
       "ERA": 2.33
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10037"
     },
     {
      "season": 2025,
      "date": "2025-11-16",
-     "time": "",
+     "time": "14:00",
      "comp": "시장기",
      "opp": "리마스터",
      "home": null,
@@ -448,7 +448,7 @@ window.BASEBALL_DATA = {
      "ra": 18,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 34,
       "AB": 27,
@@ -462,12 +462,12 @@ window.BASEBALL_DATA = {
       "ER": 12,
       "ERA": 12.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10013"
     },
     {
      "season": 2025,
      "date": "2025-11-09",
-     "time": "",
+     "time": "18:00",
      "comp": "연합회장기",
      "opp": "SBC안양",
      "home": null,
@@ -475,7 +475,7 @@ window.BASEBALL_DATA = {
      "ra": 0,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 31,
       "AB": 30,
@@ -489,12 +489,12 @@ window.BASEBALL_DATA = {
       "ER": 0,
       "ERA": 0.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10003"
     },
     {
      "season": 2025,
      "date": "2025-10-12",
-     "time": "",
+     "time": "09:00",
      "comp": "연합회장기",
      "opp": "윈브라더스",
      "home": null,
@@ -502,7 +502,7 @@ window.BASEBALL_DATA = {
      "ra": 8,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 25,
       "AB": 21,
@@ -516,12 +516,12 @@ window.BASEBALL_DATA = {
       "ER": 7,
       "ERA": 9.8
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9946"
     },
     {
      "season": 2025,
      "date": "2025-09-21",
-     "time": "",
+     "time": "11:00",
      "comp": "연합회장기",
      "opp": "윈브라더스",
      "home": null,
@@ -529,7 +529,7 @@ window.BASEBALL_DATA = {
      "ra": 10,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 38,
       "AB": 32,
@@ -543,7 +543,7 @@ window.BASEBALL_DATA = {
       "ER": 9,
       "ERA": 15.75
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9918"
     },
     {
      "season": 2025,
@@ -563,7 +563,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-09-07",
-     "time": "",
+     "time": "11:00",
      "comp": "연합회장기",
      "opp": "그랜드슬램",
      "home": null,
@@ -571,7 +571,7 @@ window.BASEBALL_DATA = {
      "ra": 2,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "박달구장",
      "bat": {
       "PA": 34,
       "AB": 30,
@@ -585,7 +585,7 @@ window.BASEBALL_DATA = {
       "ER": 2,
       "ERA": 2.33
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9898"
     },
     {
      "season": 2025,
@@ -605,7 +605,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-08-31",
-     "time": "",
+     "time": "13:00",
      "comp": "연합회장기",
      "opp": "주정뱅이",
      "home": null,
@@ -613,7 +613,7 @@ window.BASEBALL_DATA = {
      "ra": 5,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 30,
       "AB": 25,
@@ -627,7 +627,7 @@ window.BASEBALL_DATA = {
       "ER": 2,
       "ERA": 3.5
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9882"
     },
     {
      "season": 2025,
@@ -647,7 +647,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-08-24",
-     "time": "",
+     "time": "11:00",
      "comp": "연합회장기",
      "opp": "G-STARS",
      "home": null,
@@ -655,7 +655,7 @@ window.BASEBALL_DATA = {
      "ra": 16,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "박달구장",
      "bat": {
       "PA": 19,
       "AB": 18,
@@ -669,7 +669,7 @@ window.BASEBALL_DATA = {
       "ER": 12,
       "ERA": 21.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9871"
     },
     {
      "season": 2025,
@@ -689,7 +689,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-08-17",
-     "time": "",
+     "time": "12:00",
      "comp": "연합회장기",
      "opp": "안양드림스",
      "home": null,
@@ -697,7 +697,7 @@ window.BASEBALL_DATA = {
      "ra": 2,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 33,
       "AB": 28,
@@ -711,7 +711,7 @@ window.BASEBALL_DATA = {
       "ER": 0,
       "ERA": 0.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9853"
     },
     {
      "season": 2025,
@@ -731,7 +731,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-08-03",
-     "time": "",
+     "time": "12:00",
      "comp": "시장기",
      "opp": "안양재규어",
      "home": null,
@@ -739,7 +739,7 @@ window.BASEBALL_DATA = {
      "ra": 6,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 30,
       "AB": 21,
@@ -753,12 +753,12 @@ window.BASEBALL_DATA = {
       "ER": 6,
       "ERA": 10.5
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9835"
     },
     {
      "season": 2025,
      "date": "2025-07-27",
-     "time": "",
+     "time": "15:00",
      "comp": "시장기",
      "opp": "LG전자",
      "home": null,
@@ -766,7 +766,7 @@ window.BASEBALL_DATA = {
      "ra": null,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": null,
       "AB": null,
@@ -780,7 +780,7 @@ window.BASEBALL_DATA = {
       "ER": null,
       "ERA": 0.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9823"
     },
     {
      "season": 2025,
@@ -815,7 +815,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-06-01",
-     "time": "",
+     "time": "12:00",
      "comp": "연합회장기",
      "opp": "야미코사",
      "home": null,
@@ -823,7 +823,7 @@ window.BASEBALL_DATA = {
      "ra": 6,
      "result": "패",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 27,
       "AB": 24,
@@ -837,7 +837,7 @@ window.BASEBALL_DATA = {
       "ER": 4,
       "ERA": 4.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9706"
     },
     {
      "season": 2025,
@@ -872,7 +872,7 @@ window.BASEBALL_DATA = {
     {
      "season": 2025,
      "date": "2025-05-04",
-     "time": "",
+     "time": "11:00",
      "comp": "시장기",
      "opp": "ADIOS",
      "home": null,
@@ -880,7 +880,7 @@ window.BASEBALL_DATA = {
      "ra": 3,
      "result": "승",
      "note": "",
-     "place": "",
+     "place": "석수구장",
      "bat": {
       "PA": 30,
       "AB": 20,
@@ -894,7 +894,7 @@ window.BASEBALL_DATA = {
       "ER": 0,
       "ERA": 0.0
      },
-     "link": ""
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9653"
     },
     {
      "season": 2025,
@@ -8233,22 +8233,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 2,
-       "team": "볼릭스",
-       "mine": false,
-       "PTS": 31,
-       "G": 14,
-       "W": 10,
-       "L": 3,
-       "D": 1,
-       "RS": 122,
-       "RA": 64,
-       "L10": "7승 1무 2패",
-       "STRK": "3승",
-       "PCT": 0.769
-      },
-      {
-       "section": "",
-       "rank": 3,
        "team": "SF Baseball club",
        "mine": false,
        "PTS": 31,
@@ -8260,6 +8244,22 @@ window.BASEBALL_DATA = {
        "RA": 74,
        "L10": "8승 0무 2패",
        "STRK": "4승",
+       "PCT": 0.769
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "볼릭스",
+       "mine": false,
+       "PTS": 31,
+       "G": 14,
+       "W": 10,
+       "L": 3,
+       "D": 1,
+       "RS": 122,
+       "RA": 64,
+       "L10": "7승 1무 2패",
+       "STRK": "3승",
        "PCT": 0.769
       },
       {
