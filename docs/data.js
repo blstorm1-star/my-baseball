@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "나의 사회인야구",
  "myName": "",
- "updated": "2026-12-02 12:43",
+ "updated": "2026-12-05 21:56",
  "seasons": [
   2026,
   2025
@@ -3371,199 +3371,10 @@ window.BASEBALL_DATA = {
      "src_pit": "https://unique-play.com/league/3"
     }
    ],
-   "roster": {
-    "김세학": {
-     "no": "0",
-     "pos": "내야수",
-     "role": "감독"
-    },
-    "박지훈": {
-     "no": "1",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "김상배": {
-     "no": "10",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "김윤천": {
-     "no": "12",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "차봉근": {
-     "no": "18",
-     "pos": "포수",
-     "role": "선수"
-    },
-    "김기수": {
-     "no": "19",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "임윤복": {
-     "no": "22",
-     "pos": "투수",
-     "role": "선수"
-    },
-    "한건우": {
-     "no": "24",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "윤희성": {
-     "no": "28",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "김재상": {
-     "no": "29",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "임휘주": {
-     "no": "3",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "반성호": {
-     "no": "36",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "전수환": {
-     "no": "37",
-     "pos": "외야수",
-     "role": "총무"
-    },
-    "엄도균": {
-     "no": "41",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "전홍석": {
-     "no": "44",
-     "pos": "",
-     "role": "선수"
-    },
-    "김훈": {
-     "no": "44",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "윤세환": {
-     "no": "47",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "이평화": {
-     "no": "48",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "오영석": {
-     "no": "50",
-     "pos": "포수",
-     "role": "선수"
-    },
-    "장영호": {
-     "no": "50",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "조영주": {
-     "no": "53",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "박명일": {
-     "no": "56",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "김효진": {
-     "no": "6",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "장성민": {
-     "no": "63",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "이태윤": {
-     "no": "65",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "안강희": {
-     "no": "65",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "임동근": {
-     "no": "69",
-     "pos": "투수",
-     "role": "단장"
-    },
-    "최희섭": {
-     "no": "7",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "신봉수": {
-     "no": "70",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "이상필": {
-     "no": "77",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "신동준": {
-     "no": "8",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "최진선": {
-     "no": "82",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "김민식": {
-     "no": "85",
-     "pos": "포수",
-     "role": "선수"
-    },
-    "최영재": {
-     "no": "9",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "김덕진": {
-     "no": "90",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "이환철": {
-     "no": "90",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "권준희": {
-     "no": "94",
-     "pos": "내야수",
-     "role": "선수"
-    }
-   },
-   "rosterUrl": "http://www.alb.or.kr/s/teams/index.php?id=teams_players&sc=1&team=%B4%EB%B4%D9%B3%AA%B4%D9&order=xb&gyear=2026",
-   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9",
    "teamLinks": [
     {
-     "label": "안양리그 (ALB)",
-     "url": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "label": "안양리그 (ALB) · 수원베이스볼리그",
+     "url": null
     },
     {
      "label": "유니크플레이 · 수원베이스볼리그",
@@ -6089,7 +5900,8 @@ window.BASEBALL_DATA = {
       "RA"
      ]
     }
-   ]
+   ],
+   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
   },
   {
    "id": "edge",
@@ -8233,22 +8045,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 2,
-       "team": "SF Baseball club",
-       "mine": false,
-       "PTS": 31,
-       "G": 14,
-       "W": 10,
-       "L": 3,
-       "D": 1,
-       "RS": 125,
-       "RA": 74,
-       "L10": "8승 0무 2패",
-       "STRK": "4승",
-       "PCT": 0.769
-      },
-      {
-       "section": "",
-       "rank": 3,
        "team": "볼릭스",
        "mine": false,
        "PTS": 31,
@@ -8260,6 +8056,22 @@ window.BASEBALL_DATA = {
        "RA": 64,
        "L10": "7승 1무 2패",
        "STRK": "3승",
+       "PCT": 0.769
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "SF Baseball club",
+       "mine": false,
+       "PTS": 31,
+       "G": 14,
+       "W": 10,
+       "L": 3,
+       "D": 1,
+       "RS": 125,
+       "RA": 74,
+       "L10": "8승 0무 2패",
+       "STRK": "4승",
        "PCT": 0.769
       },
       {
@@ -8313,22 +8125,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 7,
-       "team": "두루브라더스",
-       "mine": false,
-       "PTS": 24,
-       "G": 14,
-       "W": 8,
-       "L": 6,
-       "D": 0,
-       "RS": 113,
-       "RA": 98,
-       "L10": "5승 0무 5패",
-       "STRK": "1승",
-       "PCT": 0.571
-      },
-      {
-       "section": "",
-       "rank": 7,
        "team": "유한다이노서",
        "mine": false,
        "PTS": 24,
@@ -8340,6 +8136,22 @@ window.BASEBALL_DATA = {
        "RA": 100,
        "L10": "5승 0무 5패",
        "STRK": "1패",
+       "PCT": 0.571
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "두루브라더스",
+       "mine": false,
+       "PTS": 24,
+       "G": 14,
+       "W": 8,
+       "L": 6,
+       "D": 0,
+       "RS": 113,
+       "RA": 98,
+       "L10": "5승 0무 5패",
+       "STRK": "1승",
        "PCT": 0.571
       },
       {
@@ -12568,5 +12380,9 @@ window.BASEBALL_DATA = {
    "teamUrl": "https://www.shbaseball.co.kr/teamPage/main/getMain.hs?teamSeq=453"
   }
  ],
- "errors": []
+ "errors": [
+  "대다나다 선수명단: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "대다나다: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "대다나다: 새 기록을 읽지 못해 이전 기록 유지 (2026 경기기록, 2025 경기기록, 2026 선수기록, 2025 선수기록, 2026 팀 순위, 2025 팀 순위)"
+ ]
 };
