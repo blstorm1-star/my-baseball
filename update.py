@@ -9,6 +9,7 @@
 """
 import json
 import re
+import socket
 import sys
 import time
 import urllib.parse
@@ -30,6 +31,40 @@ def log(msg):
     print(msg, flush=True)
 
 
+# 안양리그(alb.or.kr)는 DNS 서버가 하나뿐이라 가끔 주소를 못 찾는다(구글 DNS 등에서 실패).
+# 그럴 땐 다른 공개 DNS(DoH)로 IP를 찾고, 그것도 안 되면 마지막으로 확인된 IP로 접속한다.
+KNOWN_IP = {"www.alb.or.kr": "115.68.112.27"}
+DOH = ["https://cloudflare-dns.com/dns-query?name={}&type=A",
+       "https://dns.google/resolve?name={}&type=A"]
+_ip_cache = {}
+
+
+def resolve_ip(host):
+    if host in _ip_cache:
+        return _ip_cache[host]
+    for tmpl in DOH:
+        try:
+            req = urllib.request.Request(tmpl.format(host),
+                                         headers={"Accept": "application/dns-json", "User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                ans = json.loads(r.read().decode()).get("Answer") or []
+            ips = [a["data"] for a in ans if a.get("type") == 1]
+            if ips:
+                _ip_cache[host] = ips[0]
+                return ips[0]
+        except Exception:  # noqa: BLE001
+            pass
+    ip = KNOWN_IP.get(host)
+    if ip:
+        _ip_cache[host] = ip
+    return ip
+
+
+def _dns_failed(e):
+    r = getattr(e, "reason", None)
+    return isinstance(r, socket.gaierror) or "name resolution" in str(e) or "getaddrinfo" in str(e)
+
+
 def fetch(url, encoding="utf-8", tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for i in range(tries):
@@ -37,6 +72,18 @@ def fetch(url, encoding="utf-8", tries=3):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode(encoding, errors="replace")
         except Exception as e:  # noqa: BLE001
+            u = urllib.parse.urlsplit(url)
+            if _dns_failed(e) and u.scheme == "http":
+                ip = resolve_ip(u.hostname)
+                if ip:
+                    log(f"  DNS 실패 → {u.hostname} 를 {ip} 로 직접 접속")
+                    alt = urllib.request.Request(u._replace(netloc=ip).geturl(),
+                                                 headers={"User-Agent": UA, "Host": u.netloc})
+                    try:
+                        with urllib.request.urlopen(alt, timeout=30) as r:
+                            return r.read().decode(encoding, errors="replace")
+                    except Exception:  # noqa: BLE001
+                        pass
             if i == tries - 1:
                 raise
             time.sleep(1.5)
