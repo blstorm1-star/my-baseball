@@ -832,7 +832,7 @@ def build_site(out, js):
     docs.mkdir(exist_ok=True)
     page = (BASE / "index.html").read_text(encoding="utf-8")
     names = " · ".join(t["name"] for t in out["teams"])
-    title = out.get("owner") or "나의 사회인야구"
+    title = out.get("owner") or "야구 기록실"
     desc = f"{names} 경기기록·선수기록 (업데이트 {out['updated']})"
     esc = lambda s: s.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")  # noqa: E731
     page = page.replace('<meta charset="utf-8">\n', "", 1)
@@ -852,6 +852,12 @@ def build_site(out, js):
     (docs / "data.js").write_text("window.BASEBALL_DATA = " + js + ";\n", encoding="utf-8")
     (docs / "data.json").write_text(js, encoding="utf-8")
     (docs / ".nojekyll").write_text("", encoding="utf-8")
+    # 로고 등 그림 파일 (img/ → docs/img/)
+    if (BASE / "img").is_dir():
+        (docs / "img").mkdir(exist_ok=True)
+        for f in (BASE / "img").iterdir():
+            if f.is_file():
+                (docs / "img" / f.name).write_bytes(f.read_bytes())
 
 
 # ================================================================ 안전장치

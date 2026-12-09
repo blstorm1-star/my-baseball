@@ -3,41 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta property="og:type" content="website">
-<meta property="og:title" content="나의 사회인야구">
+<meta property="og:title" content="야구 기록실">
 <meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-09 10:57)">
 <meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-09 10:57)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>나의 사회인야구</title>
+<title>야구 기록실</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
   :root {
-    --bg: #f4f5f1; --panel: #ffffff; --ink: #17201b; --muted: #66706a; --line: #e2e5df;
-    --accent: #1f6b45; --accent-soft: #e5f1ea; --win: #1f7a4d; --loss: #c0392b; --draw: #8a8f8b;
-    --me: #fff4cc; --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 16px rgba(0,0,0,.04);
+    /* 대다나다 유니폼 색: 네이비 · 레드 · 로열블루 · 골드(챔피언 별) */
+    --navy: #0b1a47; --red: #ef1c24; --royal: #1b439a; --gold: #e0ad0b;
+    --ballbg: url(img/ball-pattern.svg);
+    --bg: #f2f4f9; --panel: #ffffff; --ink: #0e1630; --muted: #5d6680; --line: #dfe3ee;
+    --accent: #1b439a; --accent-soft: #e9eef9; --win: #1b439a; --loss: #e0242b; --draw: #8a90a0;
+    --me: #fff3c4; --shadow: 0 1px 2px rgba(11,26,71,.06), 0 6px 18px rgba(11,26,71,.06);
   }
   :root { --err-bg: #fff1ef; --err-fg: #8a2b20; }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #101412; --panel: #181e1b; --ink: #e8ece9; --muted: #98a29c; --line: #29312d;
-      --accent: #5cc48d; --accent-soft: #1d3127; --win: #5cc48d; --loss: #ff7a6b; --draw: #9aa09c;
+      --bg: #060c22; --panel: #0d1738; --ink: #e9edf8; --muted: #9aa4c2; --line: #1f2b55;
+      --accent: #7c9bf0; --accent-soft: #15214a; --win: #7c9bf0; --loss: #ff6b6f; --draw: #9aa0b4;
       --me: #3b3416; --shadow: none; --err-bg: #3a1f1b; --err-fg: #ffb3a8; color-scheme: dark;
+      --ballbg: url(img/ball-pattern-dark.svg);
     }
   }
   :root[data-theme="dark"] {
-    --bg: #101412; --panel: #181e1b; --ink: #e8ece9; --muted: #98a29c; --line: #29312d;
-    --accent: #5cc48d; --accent-soft: #1d3127; --win: #5cc48d; --loss: #ff7a6b; --draw: #9aa09c;
+    --bg: #060c22; --panel: #0d1738; --ink: #e9edf8; --muted: #9aa4c2; --line: #1f2b55;
+    --accent: #7c9bf0; --accent-soft: #15214a; --win: #7c9bf0; --loss: #ff6b6f; --draw: #9aa0b4;
     --me: #3b3416; --shadow: none; --err-bg: #3a1f1b; --err-fg: #ffb3a8; color-scheme: dark;
+    --ballbg: url(img/ball-pattern-dark.svg);
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
+  /* 전체 배경: 야구공 무늬 */
+  body { margin: 0; background: var(--ballbg) 0 0 / 240px 240px repeat, var(--bg); background-attachment: fixed; color: var(--ink);
     font: 15px/1.5 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
   a { color: var(--accent); }
   .wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 60px;
     padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 
-  header.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
-  header.top h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
-  header.top .sub { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  header.top { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 16px; margin-bottom: 26px; padding: 22px 24px 30px; border-radius: 18px; color: #fff; isolation: isolate;
+    background:
+      url(img/splat-red.svg) left max(300px, 52%) top -70px / 240px auto no-repeat,
+      url(img/splat-white.svg) right -60px bottom -90px / 280px auto no-repeat,
+      url(img/splat-royal.svg) left 34% bottom -120px / 320px auto no-repeat,
+      repeating-linear-gradient(-58deg, transparent 0 22px, rgba(255,255,255,.07) 22px 25px, transparent 25px 40px, rgba(255,255,255,.12) 40px 42px),
+      linear-gradient(120deg, #0b1a47 0%, #0e2160 60%, #13317f 100%); }
+  header.top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 11px; z-index: -1;
+    background: linear-gradient(var(--red) 0 3px, transparent 3px 8px, var(--red) 8px 11px); }
+  header.top .brand { display: flex; align-items: center; gap: 14px; }
+  header.top .emblem { width: 60px; height: 60px; flex: none; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); }
+  header.top h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 800; }
+  header.top .sub { color: rgba(255,255,255,.72); font-size: 13px; margin-top: 2px; }
+  header.top .controls .muted { color: rgba(255,255,255,.8); }
+  header.top select, header.top input[type=search] { background: rgba(255,255,255,.95); color: #0e1630; border-color: transparent; }
   .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   select, input[type=search] { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
 
@@ -47,6 +66,24 @@
   .card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--tc); }
   .card .lg { color: var(--muted); font-size: 12.5px; }
   .card h2 { margin: 2px 0 10px; font-size: 20px; }
+  /* 대다나다 카드: 유니폼 앞판(네이비·흰 페인트·레드 소매) */
+  .card.uni { color: #fff; border-color: transparent;
+    background:
+      url(img/splat-red-soft.svg) right -40px top 40px / 190px auto no-repeat,
+      url(img/splat-white-soft.svg) right -50px bottom -60px / 260px auto no-repeat,
+      repeating-linear-gradient(-58deg, transparent 0 26px, rgba(255,255,255,.06) 26px 29px, transparent 29px 46px),
+      linear-gradient(135deg, #0b1a47, #102866); }
+  .card.uni::before { width: 100%; height: 6px; top: auto; bottom: 0;
+    background: linear-gradient(var(--red) 0 2px, #fff 2px 4px, var(--red) 4px); }
+  .card.uni.active { box-shadow: 0 0 0 3px var(--red), var(--shadow); }
+  .card.uni .lg, .card.uni .rec span, .card.uni .last, .card.uni .next { color: rgba(255,255,255,.75); }
+  .card.uni .next { border-top-color: rgba(255,255,255,.2); }
+  .card.uni .next .lbl { color: #fff; background: var(--red); }
+  .card.uni .rankpill { background: rgba(255,255,255,.14); color: #fff; }
+  .card.uni .dot.승 { background: #3a6de0; } .card.uni .dot.패 { background: var(--red); }
+  .card .wordmark { display: block; height: 56px; width: auto; margin: 4px 0 8px -4px; filter: drop-shadow(0 2px 4px rgba(0,0,0,.35)); }
+  .card .champ { position: absolute; right: 14px; top: 14px; width: 56px; filter: drop-shadow(0 2px 5px rgba(0,0,0,.4)); }
+  .card.uni .lg { padding-right: 70px; }
   .rec { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
   .rec b { font-size: 26px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
   .rec span { color: var(--muted); font-size: 13px; }
@@ -60,7 +97,8 @@
 
   .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
   .teamhead { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 18px 20px 0; }
-  .teamhead h2 { margin: 0; font-size: 22px; }
+  .teamhead h2 { margin: 0; font-size: 22px; display: flex; align-items: center; gap: 8px; }
+  .teamhead h2 img { width: 30px; height: 30px; }
   .teamhead .links a { font-size: 13px; margin-left: 12px; }
   .tabs { display: flex; gap: 4px; padding: 14px 20px 0; border-bottom: 1px solid var(--line); }
   .tab { border: 0; background: none; font: inherit; color: var(--muted); padding: 9px 14px; border-bottom: 2px solid transparent; cursor: pointer; font-weight: 600; }
@@ -71,7 +109,7 @@
   .muted { color: var(--muted); font-size: 13px; }
 
   .sumrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; margin-bottom: 16px; }
-  .stat { background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; }
+  .stat { background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; border-top: 3px solid var(--tc, var(--accent)); }
   .stat .k { font-size: 12px; color: var(--muted); }
   .stat .v { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
 
@@ -112,9 +150,11 @@
 
 <div class="wrap">
   <header class="top">
-    <div>
-      <h1 id="owner">나의 사회인야구</h1>
-      <div class="sub" id="updated"></div>
+    <div class="brand">
+      <div>
+        <h1 id="owner">야구 기록실</h1>
+        <div class="sub" id="updated"></div>
+      </div>
     </div>
     <div class="controls">
       <label class="muted" for="season">시즌</label>
@@ -140,7 +180,10 @@ const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
 };
-const COLORS = { daedanada: "#1f6b45", edge: "#2456a6", bohemian: "#9a3d8a" };
+const COLORS = { daedanada: "#0b1a47", edge: "#1b439a", bohemian: "#9a3d8a" };
+// 팀별 로고 (img/ 폴더). 대다나다는 유니폼 디자인 카드로 보여준다.
+const LOGOS = { daedanada: { wordmark: "img/daedanada-wordmark.png", champ: "img/daedanada-champions.png",
+                             emblem: "img/daedanada-emblem.png", uni: true } };
 const state = { season: null, team: null, tab: "games", comp: null, sort: {}, me: "" };
 
 const BAT_COLS = [
@@ -174,7 +217,7 @@ function record(games) {
 
 function init() {
   if (!D) { $("#detail").innerHTML = '<div class="empty">data.js 가 없습니다. 업데이트.bat 을 먼저 실행하세요.</div>'; return; }
-  $("#owner").textContent = D.owner || "나의 사회인야구";
+  $("#owner").textContent = D.owner || "야구 기록실";
   document.title = D.owner || document.title;
   $("#updated").textContent = `기록 업데이트: ${D.updated}`;
   state.me = store.get("bb-me") || D.myName || "";
@@ -207,7 +250,9 @@ function renderCards() {
     const recent = gs.filter(g => g.result !== "예정").slice(0, 5).reverse();
     const last = gs.find(g => g.result !== "예정");
     const next = nextGame(t);
-    return `<div class="card ${t.id === state.team ? "active" : ""}" style="--tc:${COLORS[t.id]||"#1f6b45"}" data-id="${t.id}">
+    const lg = LOGOS[t.id] || {};
+    return `<div class="card ${lg.uni ? "uni" : ""} ${t.id === state.team ? "active" : ""}" style="--tc:${COLORS[t.id]||"#1b439a"}" data-id="${t.id}">
+      ${lg.emblem ? `<img class="champ" src="${lg.emblem}" alt="">` : ""}
       <div class="lg">${esc(t.league)} · ${esc(t.division)}</div>
       <h2>${esc(t.name)}</h2>
       <div class="rec"><b>${r.w}승 ${r.l}패${r.d ? " " + r.d + "무" : ""}</b>
@@ -225,11 +270,11 @@ function renderCards() {
 
 function renderDetail() {
   const t = D.teams.find(x => x.id === state.team);
-  const tc = COLORS[t.id] || "#1f6b45";
+  const tc = COLORS[t.id] || "#1b439a";
   const tabs = [["games","경기기록"],["rank","팀 순위"],["bat","타자기록"],["pit","투수기록"]];
   $("#detail").style.setProperty("--tc", tc);
   $("#detail").innerHTML = `
-    <div class="teamhead"><h2>${esc(t.name)} <span class="badge">${state.season} 시즌</span></h2>
+    <div class="teamhead"><h2>${(LOGOS[t.id]||{}).emblem ? `<img src="${LOGOS[t.id].emblem}" alt="">` : ""}${esc(t.name)} <span class="badge">${state.season} 시즌</span></h2>
       <div class="links">${(t.teamLinks && t.teamLinks.length ? t.teamLinks : [{label: "원본 팀 페이지", url: t.teamUrl}])
         .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t.teamLinks && t.teamLinks.length > 1 ? l.label : "원본 팀 페이지")} ↗</a>`).join("")}</div></div>
     <div class="tabs">${tabs.map(([k,l]) => `<button class="tab ${state.tab===k?"active":""}" data-k="${k}">${l}</button>`).join("")}</div>

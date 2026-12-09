@@ -1,5 +1,5 @@
 window.BASEBALL_DATA = {
- "owner": "나의 사회인야구",
+ "owner": "야구 기록실",
  "myName": "",
  "updated": "2026-12-09 10:57",
  "seasons": [
