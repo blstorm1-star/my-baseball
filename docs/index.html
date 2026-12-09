@@ -24,14 +24,14 @@
       --bg: #060c22; --panel: #0d1738; --ink: #e9edf8; --muted: #9aa4c2; --line: #1f2b55;
       --accent: #7c9bf0; --accent-soft: #15214a; --win: #7c9bf0; --loss: #ff6b6f; --draw: #9aa0b4;
       --me: #3b3416; --shadow: none; --err-bg: #3a1f1b; --err-fg: #ffb3a8; color-scheme: dark;
-      --ballbg: url(img/ball-pattern-dark.svg?v=4430f78f);
+      --ballbg: url(img/ball-pattern-dark.svg?v=4430f78f); --sel: #fff;
     }
   }
   :root[data-theme="dark"] {
     --bg: #060c22; --panel: #0d1738; --ink: #e9edf8; --muted: #9aa4c2; --line: #1f2b55;
     --accent: #7c9bf0; --accent-soft: #15214a; --win: #7c9bf0; --loss: #ff6b6f; --draw: #9aa0b4;
     --me: #3b3416; --shadow: none; --err-bg: #3a1f1b; --err-fg: #ffb3a8; color-scheme: dark;
-    --ballbg: url(img/ball-pattern-dark.svg?v=4430f78f);
+    --ballbg: url(img/ball-pattern-dark.svg?v=4430f78f); --sel: #fff;
   }
   * { box-sizing: border-box; }
   /* 전체 배경: 야구공 무늬 */
@@ -56,6 +56,9 @@
   .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 26px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); cursor: pointer; transition: border-color .15s; position: relative; overflow: hidden; }
   .card:hover, .card.active { border-color: var(--tc); }
+  /* 선택된 팀 카드: 검은 테두리로 통일 */
+  .card.active { box-shadow: 0 0 0 3px var(--sel, #000), var(--shadow); }
+  .card.uni::before, .card.yel::before, .card.red::before { display: none; }
   .card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--tc); }
   .card .lg { color: var(--muted); font-size: 12.5px; }
   .card h2 { margin: 2px 0 10px; font-size: 20px; }
@@ -66,9 +69,6 @@
       url(img/splat-white-soft.svg?v=dbf30dbc) right -50px bottom -60px / 260px auto no-repeat,
       repeating-linear-gradient(-58deg, transparent 0 26px, rgba(255,255,255,.06) 26px 29px, transparent 29px 46px),
       linear-gradient(135deg, #0b1a47, #102866); }
-  .card.uni::before { width: 100%; height: 6px; top: auto; bottom: 0;
-    background: linear-gradient(var(--red) 0 2px, #fff 2px 4px, var(--red) 4px); }
-  .card.uni.active { box-shadow: 0 0 0 3px var(--red), var(--shadow); }
   .card.uni .lg, .card.uni .rec span, .card.uni .last, .card.uni .next { color: rgba(255,255,255,.75); }
   .card.uni .next { border-top-color: rgba(255,255,255,.2); }
   .card.uni .next .lbl { color: #fff; background: var(--red); }
@@ -80,8 +80,6 @@
   .card .champ.tile { border-radius: 12px; background: #fff; }
   /* Edge 카드: 노란색 */
   .card.yel { color: #1a1405; border-color: transparent; background: repeating-linear-gradient(-58deg, transparent 0 26px, rgba(26,20,5,.10) 26px 29px, transparent 29px 46px), linear-gradient(135deg, #ffd23f, #f2b705); }
-  .card.yel::before { width: 100%; height: 6px; top: auto; bottom: 0; background: linear-gradient(#1a1405 0 2px, #fff 2px 4px, #1a1405 4px); }
-  .card.yel.active { box-shadow: 0 0 0 3px #1a1405, var(--shadow); }
   .card.yel .lg, .card.yel .rec span, .card.yel .last, .card.yel .next { color: rgba(26,20,5,.72); }
   .card.yel .next { border-top-color: rgba(26,20,5,.25); }
   .card.yel .next .lbl { color: #ffd23f; background: #1a1405; }
@@ -89,8 +87,6 @@
   .card.yel .dot.승 { background: #1b439a; } .card.yel .dot.패 { background: #c8102e; } .card.yel .dot.무 { background: #6b6250; }
   /* 보헤미안피닉스 카드: 빨간색 */
   .card.red { color: #fff; border-color: transparent; background: repeating-linear-gradient(-58deg, transparent 0 26px, rgba(255,255,255,.08) 26px 29px, transparent 29px 46px), linear-gradient(135deg, #8e0b1c, #c8102e); }
-  .card.red::before { width: 100%; height: 6px; top: auto; bottom: 0; background: linear-gradient(#fff 0 2px, #1a0508 2px 4px, #fff 4px); }
-  .card.red.active { box-shadow: 0 0 0 3px #1a0508, var(--shadow); }
   .card.red .lg, .card.red .rec span, .card.red .last, .card.red .next { color: rgba(255,255,255,.78); }
   .card.red .next { border-top-color: rgba(255,255,255,.25); }
   .card.red .next .lbl { color: #c8102e; background: #fff; }
