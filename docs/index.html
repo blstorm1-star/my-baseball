@@ -181,7 +181,7 @@
       </div>
     </div>
     <div class="controls">
-      <button type="button" id="upbtn" class="upbtn" title="리그 사이트에서 기록을 지금 다시 가져옵니다">⟳ 업데이트</button>
+      <button type="button" id="upbtn" class="upbtn" hidden title="리그 사이트에서 기록을 지금 다시 가져옵니다">⟳ 업데이트</button>
       <label class="muted" for="season">시즌</label>
       <select id="season"></select>
       <input type="search" id="me" placeholder="내 이름 (강조 표시)" size="14">
@@ -506,7 +506,7 @@ async function runUpdate(token) {
       { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main" }) });
     if (r.status === 401 || r.status === 403 || r.status === 404) {
       localStorage.removeItem(TOKEN_KEY);
-      upStatus("저장된 토큰으로 실행할 수 없습니다(만료되었거나 권한 부족). 버튼을 다시 눌러 새 토큰을 넣어 주세요.", "bad"); return;
+      upStatus("저장된 토큰으로 실행할 수 없어 지웠습니다(만료되었거나 권한 부족). 버튼을 다시 눌러 새 토큰을 넣어 주세요. (다음부터는 주소 끝에 ?admin 을 붙여 들어와야 버튼이 보입니다.)", "bad"); return;
     }
     if (!r.ok) { upStatus(`실행 요청 실패 (${r.status}). 잠시 뒤 다시 눌러 주세요. ${runsLink}`, "bad"); return; }
 
@@ -537,6 +537,10 @@ async function runUpdate(token) {
     upStatus(`업데이트 중 문제가 생겼습니다: ${esc(String(e.message || e))} ${runsLink}`, "bad");
   } finally { btn.disabled = false; btn.textContent = "⟳ 업데이트"; }
 }
+// 관리자만 버튼이 보인다: 이 브라우저에 토큰이 저장돼 있거나, 주소 끝에 ?admin 을 붙여 들어온 경우.
+// (토큰이 없으면 버튼이 보여도 실행할 수 없다. 실행 권한은 GitHub 토큰이 결정한다.)
+const isAdmin = () => !!localStorage.getItem(TOKEN_KEY) || new URLSearchParams(location.search).has("admin");
+$("#upbtn").hidden = !isAdmin();
 $("#upbtn").onclick = () => {
   const token = localStorage.getItem(TOKEN_KEY);
   if (token) return runUpdate(token);
