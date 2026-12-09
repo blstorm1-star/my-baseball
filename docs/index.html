@@ -389,7 +389,8 @@ const gameLinks = g => [g.link && `<a href="${esc(g.link)}" target="_blank" rel=
 function renderGames(t) {
   const gs = seasonGames(t), r = record(gs);
   const comps = [...new Set(gs.map(g => g.comp))];
-  const sel = state.comp && comps.includes(state.comp) ? state.comp : "";
+  const savedC = store.get("bb-comp-games-" + t.id);
+  const sel = savedC && comps.includes(savedC) ? savedC : "";
   const list = sel ? gs.filter(g => g.comp === sel) : gs;
   const rr = record(list);
   $("#tabbody").innerHTML = `
@@ -415,7 +416,7 @@ function renderGames(t) {
       <td><span class="res ${g.result}">${g.result}</span>${g.note && g.note !== "경기종료" ? `<span class="badge">${esc(g.note)}</span>` : ""}</td>
       <td class="l">${esc(g.place)}</td><td class="l">${gameLinks(g)}</td>
     </tr>`).join("")}</tbody></table></div>` : '<div class="empty">이 시즌 경기 기록이 없습니다.</div>'}`;
-  $("#comp").onchange = e => { state.comp = e.target.value; renderGames(t); };
+  $("#comp").onchange = e => { store.set("bb-comp-games-" + t.id, e.target.value); renderGames(t); };
 }
 
 function renderPlayers(t, kind) {
@@ -423,7 +424,8 @@ function renderPlayers(t, kind) {
   const comps = entries.map(e => e.comp);
   if (!entries.length) { $("#tabbody").innerHTML = '<div class="empty">이 시즌 선수 기록이 없습니다.</div>'; return; }
   const multi = comps.length > 1;
-  const sel = state.comp && (comps.includes(state.comp) || state.comp === "__all") ? state.comp : (multi ? "__all" : comps[0]);
+  const savedC = store.get(`bb-comp-${kind}-${t.id}`);
+  const sel = savedC && (comps.includes(savedC) || (multi && savedC === "__all")) ? savedC : (multi ? "__all" : comps[0]);
   let rows, src = "";
   if (sel === "__all") rows = mergePlayers(entries.map(e => kind === "bat" ? e.batters : e.pitchers), kind);
   else { const e = entries.find(x => x.comp === sel); rows = (kind === "bat" ? e.batters : e.pitchers).map(p => ({...p})); src = e["src_" + kind]; }
@@ -453,7 +455,7 @@ function renderPlayers(t, kind) {
     state.sort[kind] = cur && cur.k === k ? { k, asc: !cur.asc } : { k, asc: ASC_DEFAULT.has(k) };
     renderPlayers(t, kind);
   });
-  const pc = $("#pcomp"); if (pc) pc.onchange = e => { state.comp = e.target.value; renderPlayers(t, kind); };
+  const pc = $("#pcomp"); if (pc) pc.onchange = e => { store.set(`bb-comp-${kind}-${t.id}`, e.target.value); renderPlayers(t, kind); };
 }
 
 function meCard(p, kind) {
