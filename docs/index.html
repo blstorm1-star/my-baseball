@@ -275,7 +275,7 @@ function renderCards() {
       <div class="form">${recent.map(g => `<span class="dot ${g.result}" title="${esc(g.date)} vs ${esc(g.opp)} ${g.rf}:${g.ra}">${g.result}</span>`).join("") || '<span class="muted">경기 없음</span>'}</div>
       <div class="last">${last ? `최근 ${esc(last.date)} vs ${esc(last.opp)} <b>${last.rf}:${last.ra}</b> ${last.result}` : ""}</div>
       <div class="next"><span class="lbl">다음 경기</span>${next
-        ? `${esc(next.date)}${dow(next.date)}${next.time ? " " + esc(next.time) : ""} vs <b>${esc(next.opp)}</b>`
+        ? `${esc(next.date)}${dow(next.date)}${next.time ? " " + esc(next.time) : ""} vs <b>${esc(next.opp)}</b>${next.place ? " · " + esc(next.place) : ""}`
         : "(-)"}</div>
     </div>`;
   }).join("");
