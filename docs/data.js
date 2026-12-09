@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "나의 사회인야구",
  "myName": "",
- "updated": "2026-12-09 10:38",
+ "updated": "2026-12-09 10:46",
  "seasons": [
   2026,
   2025

@@ -446,7 +446,7 @@ GAME_ROW = re.compile(r"<tr>(.*?)</tr>", re.S)
 
 def sh_games(seq, seasons, base=SH):
     url = (f"{base}/teamPage/scheduleRecord/getGameRecord.hs?teamSeq={seq}"
-           f"&searchStartGameDate={min(seasons)}-01-01&searchEndGameDate={max(seasons)}-12-31"
+           f"&searchStartGameDate={min(seasons)}-01-01&searchEndGameDate={max(seasons) + 1}-12-31"
            f"&rowSize=300")
     html = fetch(url)
     leagues = re.findall(r'<option value="(\d+)" data-league-year="(\d+)"[^>]*>([^<]+)', html)
@@ -485,7 +485,7 @@ def sh_games(seq, seasons, base=SH):
             "link": base + unescape(link.group(1)) if link else "",
             "highlight": base + unescape(hl.group(1)) if hl else "",
         })
-    games = [g for g in games if g["season"] in seasons]
+    games = [g for g in games if g["season"] in seasons or is_upcoming(g)]
     return games, leagues, url
 
 
@@ -660,7 +660,8 @@ def up_team(tok, src, seasons):
             break
         seen.update(g["id"] for g in items)
         raw += items
-    raw = [g for g in raw if (g.get("season") or {}).get("year") in seasons]
+    today = datetime.now().strftime("%Y-%m-%d")
+    raw = [g for g in raw if (g.get("season") or {}).get("year") in seasons or str(g.get("date") or "") >= today]
 
     games, subs = [], {}
     for g in raw:
@@ -673,7 +674,7 @@ def up_team(tok, src, seasons):
         rf, ra = (me or {}).get("score"), (op or {}).get("score")
         st = g.get("gameStatus") or ""
         done = rf is not None and ra is not None and re.search(r"종료|승|패|몰수|기권", st)
-        res = ("승" if rf > ra else "패" if rf < ra else "무") if done else ""
+        res = ("승" if rf > ra else "패" if rf < ra else "무") if done else             "" if re.search(r"취소|우천|연기|중단", st) else "예정"
         note = "콜드" if "콜드" in st else "몰수" if "몰수" in st else "기권" if "기권" in st else ""
         comp = f"{g.get('leagueName')} / {g.get('subLeagueName')}"
         video = g.get("fullVideoUrl") or ""
@@ -823,9 +824,14 @@ def _is_num(v):
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 
+def is_upcoming(g):
+    """아직 치르지 않은 오늘 이후 경기 (팀 카드의 '다음 경기')."""
+    return g.get("result") == "예정" and str(g.get("date") or "") >= datetime.now().strftime("%Y-%m-%d")
+
+
 def ok_game(g):
     return (isinstance(g, dict) and DATE_RE.match(str(g.get("date", ""))) and str(g.get("opp") or "").strip()
-            and g.get("result") in ("승", "패", "무", "")
+            and g.get("result") in ("승", "패", "무", "예정", "")
             and all(g.get(k) is None or _is_num(g.get(k)) for k in ("rf", "ra")))
 
 
@@ -850,14 +856,18 @@ def guard_team(new, prev, seasons):
         new_items = [x for x in new.get(key) or [] if ok(x)]
         bad = len(new.get(key) or []) - len(new_items)
         merged = []
+        # 예정 경기는 취소·연기로 사라질 수 있으니 개수 비교에서 빼고 항상 새것을 쓴다
+        sched = [x for x in new_items if key == "games" and x.get("result") == "예정"]
+        new_items = [x for x in new_items if x not in sched]
         for y in seasons:
             n = [x for x in new_items if x.get("season") == y]
-            p = [x for x in prev.get(key) or [] if x.get("season") == y]
+            p = [x for x in prev.get(key) or [] if x.get("season") == y and x.get("result") != "예정"]
             if len(n) < len(p):  # 경기·대회 수는 시즌 중에 줄어들지 않는다
                 notes.append(f"{y} {dict(games='경기기록', stats='선수기록', standings='팀 순위')[key]}")
                 merged += p
             else:
                 merged += n
+        merged += [x for x in sched if x.get("season") in seasons or is_upcoming(x)]
         if bad:
             log(f"  [안전장치] {name} {key}: 형식이 맞지 않는 항목 {bad}개 제외")
         new[key] = merged

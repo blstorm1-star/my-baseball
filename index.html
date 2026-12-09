@@ -47,6 +47,9 @@
   .dot { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-size: 11.5px; font-weight: 700; color: #fff; }
   .dot.승 { background: var(--win); } .dot.패 { background: var(--loss); } .dot.무 { background: var(--draw); }
   .last { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .next { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line, #ddd); font-size: 13px; color: var(--muted); }
+  .next .lbl { display: inline-block; margin-right: 6px; padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 700;
+    color: var(--tc); background: color-mix(in srgb, var(--tc) 12%, transparent); }
 
   .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
   .teamhead { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 18px 20px 0; }
@@ -178,12 +181,22 @@ function init() {
 
 function render() { renderCards(); renderDetail(); }
 
+// 다음 경기: 모든 시즌 중 오늘 이후의 '예정' 경기 가운데 가장 가까운 것
+function nextGame(t) {
+  const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  return t.games.filter(g => g.result === "예정" && g.date >= today)
+    .sort((a, b) => (a.date + (a.time||"")).localeCompare(b.date + (b.time||"")))[0];
+}
+function dow(date) {
+  const d = new Date(date + "T00:00:00");
+  return isNaN(d) ? "" : `(${"일월화수목금토"[d.getDay()]})`;
+}
 function renderCards() {
   $("#cards").innerHTML = D.teams.map(t => {
     const gs = seasonGames(t), r = record(gs);
     const recent = gs.filter(g => g.result !== "예정").slice(0, 5).reverse();
     const last = gs.find(g => g.result !== "예정");
-    const next = [...gs].reverse().find(g => g.result === "예정");
+    const next = nextGame(t);
     return `<div class="card ${t.id === state.team ? "active" : ""}" style="--tc:${COLORS[t.id]||"#1f6b45"}" data-id="${t.id}">
       <div class="lg">${esc(t.league)} · ${esc(t.division)}</div>
       <h2>${esc(t.name)}</h2>
@@ -191,8 +204,10 @@ function renderCards() {
         <span>승률 ${r.pct.toFixed(3).replace(/^0/,"")} · 득 ${r.rf} / 실 ${r.ra}</span></div>
       <div class="ranks">${seasonStandings(t).map(s => `<span class="rankpill">${esc(shortComp(s.comp))} ${esc(String(s.myRank).replace(/\s*\(.*\)/, ""))}</span>`).join("")}</div>
       <div class="form">${recent.map(g => `<span class="dot ${g.result}" title="${esc(g.date)} vs ${esc(g.opp)} ${g.rf}:${g.ra}">${g.result}</span>`).join("") || '<span class="muted">경기 없음</span>'}</div>
-      <div class="last">${last ? `최근 ${esc(last.date)} vs ${esc(last.opp)} <b>${last.rf}:${last.ra}</b> ${last.result}` : ""}
-        ${next ? `<br>다음 ${esc(next.date)} ${esc(next.time)} vs ${esc(next.opp)}` : ""}</div>
+      <div class="last">${last ? `최근 ${esc(last.date)} vs ${esc(last.opp)} <b>${last.rf}:${last.ra}</b> ${last.result}` : ""}</div>
+      <div class="next"><span class="lbl">다음 경기</span>${next
+        ? `${esc(next.date)}${dow(next.date)}${next.time ? " " + esc(next.time) : ""} vs <b>${esc(next.opp)}</b>`
+        : "(-)"}</div>
     </div>`;
   }).join("");
   document.querySelectorAll(".card").forEach(c => c.onclick = () => { state.team = c.dataset.id; state.comp = null; render(); });
