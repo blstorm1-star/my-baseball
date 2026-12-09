@@ -323,9 +323,17 @@ const RANK_COLS = { PTS: "승점", G: "경기", W: "승", D: "무", L: "패", PC
 function renderStandings(t) {
   const list = seasonStandings(t);
   if (!list.length) { $("#tabbody").innerHTML = '<div class="empty">이 시즌 팀 순위 정보가 없습니다.</div>'; return; }
-  state.groupSel = state.groupSel || {};
-  state.secSel = state.secSel || {};
-  $("#tabbody").innerHTML = list.map((s, si) => {
+  // 리그·지구 선택도 다음 접속 때 그대로 (브라우저에 저장)
+  if (!state.groupSel) { try { state.groupSel = JSON.parse(store.get("bb-rank-group") || "{}"); } catch { state.groupSel = {}; } }
+  if (!state.secSel) { try { state.secSel = JSON.parse(store.get("bb-rank-sec") || "{}"); } catch { state.secSel = {}; } }
+  // 대회 선택 드롭다운: 팀마다 마지막으로 고른 대회를 기억한다 (없으면 전체 대회)
+  const comps = list.map(s => s.comp);
+  const saved = store.get("bb-rank-comp-" + t.id) || "";
+  const curComp = comps.includes(saved) ? saved : "";
+  const shown = curComp ? list.filter(s => s.comp === curComp) : list;
+  const compPicker = comps.length > 1 ? `<div class="toolbar"><label class="muted" for="rcomp">대회</label>
+    <select id="rcomp"><option value="">전체 대회</option>${comps.map(c => `<option value="${esc(c)}" ${c === curComp ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div>` : "";
+  $("#tabbody").innerHTML = compPicker + shown.map((s, si) => {
     let lastSec = null;
     const n = s.cols.length + 2;
     const key = `${t.id}|${s.season}|${s.comp}`;
@@ -359,8 +367,10 @@ function renderStandings(t) {
   document.querySelectorAll(".segbtn").forEach(b => b.onclick = () => {
     if (b.dataset.s != null) state.secSel[b.dataset.key] = b.dataset.s;
     else state.groupSel[b.dataset.key] = b.dataset.g;
+    store.set("bb-rank-group", JSON.stringify(state.groupSel)); store.set("bb-rank-sec", JSON.stringify(state.secSel));
     renderStandings(t);
   });
+  const rc = $("#rcomp"); if (rc) rc.onchange = e => { store.set("bb-rank-comp-" + t.id, e.target.value); renderStandings(t); };
 }
 
 const gameLinks = g => [g.link && `<a href="${esc(g.link)}" target="_blank" rel="noopener">박스스코어</a>`,
