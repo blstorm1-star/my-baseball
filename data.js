@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "나의 사회인야구",
  "myName": "",
- "updated": "2026-12-09 10:46",
+ "updated": "2026-12-09 10:57",
  "seasons": [
   2026,
   2025
@@ -14,6 +14,48 @@ window.BASEBALL_DATA = {
    "league": "안양리그 (ALB) · 수원베이스볼리그",
    "division": "일요리그 · 평일야간",
    "games": [
+    {
+     "season": 2026,
+     "date": "2027-03-14",
+     "time": "11:30",
+     "comp": "연합회장기",
+     "opp": "G-STARS",
+     "home": null,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "place": "석수구장",
+     "link": ""
+    },
+    {
+     "season": 2026,
+     "date": "2027-03-07",
+     "time": "15:30",
+     "comp": "연합회장기",
+     "opp": "빈티지야구단",
+     "home": null,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "place": "석수구장",
+     "link": ""
+    },
+    {
+     "season": 2026,
+     "date": "2027-02-21",
+     "time": "11:00",
+     "comp": "연합회장기",
+     "opp": "뉴런스",
+     "home": null,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "place": "박달구장",
+     "link": ""
+    },
     {
      "season": 2026,
      "date": "2026-11-08",
@@ -8313,22 +8355,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 7,
-       "team": "두루브라더스",
-       "mine": false,
-       "PTS": 24,
-       "G": 14,
-       "W": 8,
-       "L": 6,
-       "D": 0,
-       "RS": 113,
-       "RA": 98,
-       "L10": "5승 0무 5패",
-       "STRK": "1승",
-       "PCT": 0.571
-      },
-      {
-       "section": "",
-       "rank": 7,
        "team": "유한다이노서",
        "mine": false,
        "PTS": 24,
@@ -8340,6 +8366,22 @@ window.BASEBALL_DATA = {
        "RA": 100,
        "L10": "5승 0무 5패",
        "STRK": "1패",
+       "PCT": 0.571
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "두루브라더스",
+       "mine": false,
+       "PTS": 24,
+       "G": 14,
+       "W": 8,
+       "L": 6,
+       "D": 0,
+       "RS": 113,
+       "RA": 98,
+       "L10": "5승 0무 5패",
+       "STRK": "1승",
        "PCT": 0.571
       },
       {

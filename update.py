@@ -230,6 +230,40 @@ def alb_roster(team):
     return roster, url
 
 
+ALB_COMP = {"협": "연합회장기", "시": "시장기", "플": "플레이오프", "국": "국회의원기", "생": "생체기"}
+ALB_PLACE = {"석": "석수구장", "박": "박달구장"}
+
+
+def alb_schedule(team, seasons):
+    """팀 페이지의 '경기 일정' 상자에서 아직 치르지 않은 경기(다음 해로 이월된 경기 포함)를 읽는다."""
+    today = datetime.now().strftime("%Y-%m-%d")
+    out, seen = [], set()
+    for year in sorted(set(seasons) | {datetime.now().year}):
+        url = (f"{ALB}/s/teams/index.php?id=teams_players&sc={team['sc']}"
+               f"&team={alb_q(team['name'])}&order=xb&gyear={year}")
+        page = fetch(url, "cp949")
+        box = page[page.find("schedule-list-wrapper"):]
+        box = box[:box.find("</table>")]
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", box, re.S):
+            tds = [re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+                   for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+            if len(tds) < 3:
+                continue
+            m = re.search(r"(?:^(\S+)\s+)?(\d{4})/(\d{1,2})/(\d{1,2})/?\s*(?:\([^)]*\))?\s*(\d{1,2}:\d{2})?", tds[0])
+            if not m:
+                continue
+            date = f"{m.group(2)}-{int(m.group(3)):02d}-{int(m.group(4)):02d}"
+            opp = re.sub(r"\(\d+\)$", "", re.sub(r"^vs\.?\s*", "", tds[1])).strip()
+            if date < today or not opp or (date, opp) in seen:
+                continue
+            seen.add((date, opp))
+            abbr = m.group(1) or ""
+            out.append({"season": year, "date": date, "time": (m.group(5) or "").zfill(5) if m.group(5) else "",
+                        "comp": ALB_COMP.get(abbr, abbr), "opp": opp, "home": None, "rf": None, "ra": None,
+                        "result": "예정", "note": "", "place": ALB_PLACE.get(tds[2], tds[2]), "link": ""})
+    return out
+
+
 def alb_stats(team, season, comp, kind):
     page = "stand_bat" if kind == "bat" else "stand_pit"
     order = "order=avg&sort=desc" if kind == "bat" else "order=era&sort=asc"
@@ -322,6 +356,12 @@ def alb_team(team, seasons):
                 "link": link,
             })
     log(f"  경기 {len(res['games'])}건")
+    try:
+        sched = alb_schedule(team, seasons)
+        res["games"] += sched
+        log(f"  예정 경기 {len(sched)}건")
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"{team['name']} 경기일정: {e}")
 
     for season in seasons:
         for comp in team.get("competitions", ["연합회장기"]):
