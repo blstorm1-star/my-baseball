@@ -13,7 +13,7 @@
   :root {
     /* 대다나다 유니폼 색: 네이비 · 레드 · 로열블루 · 골드(챔피언 별) */
     --navy: #0b1a47; --red: #ef1c24; --royal: #1b439a; --gold: #e0ad0b;
-    --ballbg: url(img/ball-pattern.svg);
+    --ballbg: url(img/ball-pattern.svg?v=713e0c9a);
     --bg: #f2f4f9; --panel: #ffffff; --ink: #0e1630; --muted: #5d6680; --line: #dfe3ee;
     --accent: #1b439a; --accent-soft: #e9eef9; --win: #1b439a; --loss: #e0242b; --draw: #8a90a0;
     --me: #fff3c4; --shadow: 0 1px 2px rgba(11,26,71,.06), 0 6px 18px rgba(11,26,71,.06);
@@ -24,14 +24,14 @@
       --bg: #060c22; --panel: #0d1738; --ink: #e9edf8; --muted: #9aa4c2; --line: #1f2b55;
       --accent: #7c9bf0; --accent-soft: #15214a; --win: #7c9bf0; --loss: #ff6b6f; --draw: #9aa0b4;
       --me: #3b3416; --shadow: none; --err-bg: #3a1f1b; --err-fg: #ffb3a8; color-scheme: dark;
-      --ballbg: url(img/ball-pattern-dark.svg);
+      --ballbg: url(img/ball-pattern-dark.svg?v=6b04136e);
     }
   }
   :root[data-theme="dark"] {
     --bg: #060c22; --panel: #0d1738; --ink: #e9edf8; --muted: #9aa4c2; --line: #1f2b55;
     --accent: #7c9bf0; --accent-soft: #15214a; --win: #7c9bf0; --loss: #ff6b6f; --draw: #9aa0b4;
     --me: #3b3416; --shadow: none; --err-bg: #3a1f1b; --err-fg: #ffb3a8; color-scheme: dark;
-    --ballbg: url(img/ball-pattern-dark.svg);
+    --ballbg: url(img/ball-pattern-dark.svg?v=6b04136e);
   }
   * { box-sizing: border-box; }
   /* 전체 배경: 야구공 무늬 */
@@ -44,9 +44,9 @@
   header.top { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
     gap: 16px; margin-bottom: 26px; padding: 22px 24px 30px; border-radius: 18px; color: #fff; isolation: isolate;
     background:
-      url(img/splat-red.svg) left max(300px, 52%) top -70px / 240px auto no-repeat,
-      url(img/splat-white.svg) right -60px bottom -90px / 280px auto no-repeat,
-      url(img/splat-royal.svg) left 34% bottom -120px / 320px auto no-repeat,
+      url(img/splat-red.svg?v=94d6790b) left max(300px, 52%) top -70px / 240px auto no-repeat,
+      url(img/splat-white.svg?v=a02f75f3) right -60px bottom -90px / 280px auto no-repeat,
+      url(img/splat-royal.svg?v=0f8c2124) left 34% bottom -120px / 320px auto no-repeat,
       repeating-linear-gradient(-58deg, transparent 0 22px, rgba(255,255,255,.07) 22px 25px, transparent 25px 40px, rgba(255,255,255,.12) 40px 42px),
       linear-gradient(120deg, #0b1a47 0%, #0e2160 60%, #13317f 100%); }
   header.top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 11px; z-index: -1;
@@ -69,8 +69,8 @@
   /* 대다나다 카드: 유니폼 앞판(네이비·흰 페인트·레드 소매) */
   .card.uni { color: #fff; border-color: transparent;
     background:
-      url(img/splat-red-soft.svg) right -40px top 40px / 190px auto no-repeat,
-      url(img/splat-white-soft.svg) right -50px bottom -60px / 260px auto no-repeat,
+      url(img/splat-red-soft.svg?v=8e53d6a0) right -40px top 40px / 190px auto no-repeat,
+      url(img/splat-white-soft.svg?v=dbf30dbc) right -50px bottom -60px / 260px auto no-repeat,
       repeating-linear-gradient(-58deg, transparent 0 26px, rgba(255,255,255,.06) 26px 29px, transparent 29px 46px),
       linear-gradient(135deg, #0b1a47, #102866); }
   .card.uni::before { width: 100%; height: 6px; top: auto; bottom: 0;
@@ -182,8 +182,8 @@ const store = {
 };
 const COLORS = { daedanada: "#0b1a47", edge: "#1b439a", bohemian: "#9a3d8a" };
 // 팀별 로고 (img/ 폴더). 대다나다는 유니폼 디자인 카드로 보여준다.
-const LOGOS = { daedanada: { wordmark: "img/daedanada-wordmark.png", champ: "img/daedanada-champions.png",
-                             emblem: "img/daedanada-emblem.png", uni: true } };
+const LOGOS = { daedanada: { wordmark: "img/daedanada-wordmark.png?v=0f41739d", champ: "img/daedanada-champions.png?v=570cc740",
+                             emblem: "img/daedanada-emblem.png?v=d07e5aac", uni: true } };
 const state = { season: null, team: null, tab: "games", comp: null, sort: {}, me: "" };
 
 const BAT_COLS = [

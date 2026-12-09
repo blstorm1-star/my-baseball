@@ -7,6 +7,7 @@
 설정:    config.json 의 seasons(가져올 연도), teams(팀 목록)
 외부 라이브러리 없이 파이썬 기본 기능만 사용한다.
 """
+import hashlib
 import json
 import re
 import socket
@@ -846,6 +847,11 @@ def build_site(out, js):
     ver = re.sub(r"\D", "", out["updated"])
     page = page.replace('<script src="data.js"></script>', f'<script src="data.js?v={ver}"></script>')
     page = page.replace('fetch("data.json")', f'fetch("data.json?v={ver}")')
+    # 그림 파일도 바뀌면 바로 보이도록 파일 내용으로 버전을 붙인다
+    def _img_ver(m):
+        f = BASE / m.group(1)
+        return m.group(1) + (f"?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}" if f.is_file() else "")
+    page = re.sub(r"(img/[\w.-]+\.(?:svg|png))", _img_ver, page)
     cut = page.index("</style>") + len("</style>")
     html = head + page[:cut] + "\n</head>\n<body>\n" + page[cut:] + "\n</body>\n</html>\n"
     (docs / "index.html").write_text(html, encoding="utf-8")
