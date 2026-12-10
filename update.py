@@ -66,8 +66,10 @@ def _dns_failed(e):
     return isinstance(r, socket.gaierror) or "name resolution" in str(e) or "getaddrinfo" in str(e)
 
 
-def fetch(url, encoding="utf-8", tries=3):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch(url, encoding="utf-8", tries=3, data=None):
+    """data(dict)를 주면 POST 로 보낸다."""
+    body = urllib.parse.urlencode(data).encode() if data else None
+    req = urllib.request.Request(url, data=body, headers={"User-Agent": UA})
     for i in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -78,7 +80,7 @@ def fetch(url, encoding="utf-8", tries=3):
                 ip = resolve_ip(u.hostname)
                 if ip:
                     log(f"  DNS 실패 → {u.hostname} 를 {ip} 로 직접 접속")
-                    alt = urllib.request.Request(u._replace(netloc=ip).geturl(),
+                    alt = urllib.request.Request(u._replace(netloc=ip).geturl(), data=body,
                                                  headers={"User-Agent": UA, "Host": u.netloc})
                     try:
                         with urllib.request.urlopen(alt, timeout=30) as r:
@@ -530,6 +532,46 @@ def sh_games(seq, seasons, base=SH):
     return games, leagues, url
 
 
+def sh_schedule(seq, base=SH, months=4):
+    """팀 페이지 '경기 일정' 달력에서 오늘 이후 예정 경기를 읽는다.
+    (경기기록 목록에는 아직 안 치른 경기가 안 나오는 리그가 있다.)
+    달력은 월별로 경기 있는 날만 표시하고, 날짜를 골라야(POST) 그날 경기 상세가 나온다."""
+    url = f"{base}/teamPage/scheduleRecord/getGameSchedule.hs?teamSeq={seq}"
+    today = datetime.now().date()
+    txt = lambda s: re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", s))).strip()  # noqa: E731
+    games = []
+    y, m = today.year, today.month
+    for _ in range(months):
+        cal = fetch(url, data={"thisYear": y, "thisMonth": f"{m:02d}", "thisDay": "01"})
+        days = [int(d) for d in re.findall(
+            r'<p class="date">(\d+)</p>\s*<p class="match[^"]*plan', cal)]
+        for d in days:
+            if datetime(y, m, d).date() < today:
+                continue
+            html = fetch(url, data={"thisYear": y, "thisMonth": f"{m:02d}", "thisDay": f"{d:02d}"})
+            for blk in re.split(r'<div class="team-match">', html)[1:]:
+                if 'class="result plan"' not in blk:
+                    continue
+                info = re.search(r'<div class="match-date">(.*?)</div>', blk, re.S)
+                parts = [p.strip() for p in re.split(r"<br\s*/?>", info.group(1))] if info else []
+                teams = re.findall(r'teamSeq=(\d+)"[^>]*>.*?<span class="team-name" title="([^"]*)"', blk, re.S)
+                if len(teams) < 2 or str(seq) not in (teams[0][0], teams[1][0]):
+                    continue
+                mine = 0 if teams[0][0] == str(seq) else 1
+                lg = re.search(r'<div class="league-info">(.*?)</div>', blk, re.S)
+                comp = txt(lg.group(1)).replace(" - ", " / ") if lg else ""
+                ly = re.match(r"(\d{4})\s", comp)
+                games.append({
+                    "season": int(ly.group(1)) if ly else y, "date": f"{y}-{m:02d}-{d:02d}",
+                    "time": parts[1] if len(parts) > 1 else "", "comp": comp,
+                    "place": txt(parts[2]) if len(parts) > 2 else "", "opp": unescape(teams[1 - mine][1]).strip(),
+                    "home": mine == 1, "rf": None, "ra": None, "result": "예정", "note": "",
+                    "link": "", "highlight": "",
+                })
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return games
+
+
 def sh_sources(team):
     """기본 사이트(시흥시) + config 의 extra 에 적은 같은 방식(SPOBEE) 사이트들."""
     yield {"base": SH, "teamSeq": team["teamSeq"], "league": team.get("league", "").split(" · ")[0],
@@ -553,6 +595,14 @@ def sh_team(team, seasons):
             continue
         res["games"] += games
         log(f"  경기 {len(games)}건")
+        try:
+            have = {(g["date"], g["opp"]) for g in games}
+            sched = [g for g in sh_schedule(seq, base) if (g["date"], g["opp"]) not in have]
+            res["games"] += sched
+            if sched:
+                log(f"  예정 경기 {len(sched)}건 (경기 일정 달력)")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{team['name']} ({src_site['site']}) 경기일정: {e}")
         for lseq, year, label in leagues:
             year = int(year)
             if year not in seasons:
