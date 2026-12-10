@@ -894,7 +894,8 @@ def build_site(out, js):
             f'<meta name="description" content="{esc(desc)}">\n')
     # index.html 의 <style> 이 끝나는 곳까지를 head 로, 나머지를 body 로 감싼다.
     # 데이터가 바뀔 때마다 주소를 바꿔, 브라우저에 남은 옛 기록 대신 새 기록을 읽게 한다.
-    ver = re.sub(r"\D", "", out["updated"])
+    # 기록 내용이 조금이라도 바뀌면 주소가 바뀌어, 브라우저가 예전 파일을 쓰지 않는다
+    ver = hashlib.md5(js.encode("utf-8")).hexdigest()[:10]
     page = page.replace('<script src="data.js"></script>', f'<script src="data.js?v={ver}"></script>')
     page = page.replace('fetch("data.json")', f'fetch("data.json?v={ver}")')
     # 그림 파일도 바뀌면 바로 보이도록 파일 내용으로 버전을 붙인다
