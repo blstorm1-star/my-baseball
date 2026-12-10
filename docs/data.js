@@ -8556,6 +8556,21 @@ window.BASEBALL_DATA = {
    "games": [
     {
      "season": 2026,
+     "date": "2026-12-12",
+     "time": "17:00",
+     "comp": "2026 후반기 스포비 한양대리그 / 토요4부",
+     "place": "안산 한양대구장",
+     "opp": "GC Bonds",
+     "home": true,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "link": "",
+     "highlight": ""
+    },
+    {
+     "season": 2026,
      "date": "2026-11-28",
      "time": "15:00",
      "comp": "2026 후반기 스포비 한양대리그 / 토요4부",
