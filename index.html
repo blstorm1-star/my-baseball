@@ -2,6 +2,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>야구 기록실</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<!-- 글꼴: Pretendard (한글 획이 또렷한 웹 글꼴) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root {
     /* 대다나다 유니폼 색: 네이비 · 레드 · 로열블루 · 골드(챔피언 별) */
@@ -29,7 +31,7 @@
   * { box-sizing: border-box; }
   /* 전체 배경: 야구공 무늬 */
   body { margin: 0; background: var(--ballbg) 0 0 / 320px 320px repeat, var(--bg); background-attachment: fixed; color: var(--ink);
-    font: 15px/1.5 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
+    font: 15px/1.5 "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
   a { color: var(--accent); }
   .wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 60px;
     padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
@@ -39,7 +41,7 @@
     background: var(--navy); }
   header.top .brand { display: flex; align-items: center; gap: 14px; }
   header.top .emblem { width: 60px; height: 60px; flex: none; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); }
-  header.top h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 800; }
+  header.top h1 { margin: 0; font-size: 28px; letter-spacing: 0; font-weight: 700; -webkit-font-smoothing: antialiased; }
   header.top .sub { color: rgba(255,255,255,.72); font-size: 13px; margin-top: 2px; }
   header.top .controls .muted { color: rgba(255,255,255,.8); }
   header.top select, header.top input[type=search] { background: rgba(255,255,255,.95); color: #0e1630; border-color: transparent; }
