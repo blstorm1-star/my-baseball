@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "야구 기록실",
  "myName": "",
- "updated": "2026-12-09 10:57",
+ "updated": "2026-12-12 22:08",
  "seasons": [
   2026,
   2025
@@ -14,48 +14,6 @@ window.BASEBALL_DATA = {
    "league": "안양리그 (ALB) · 수원베이스볼리그",
    "division": "일요리그 · 평일야간",
    "games": [
-    {
-     "season": 2026,
-     "date": "2027-03-14",
-     "time": "11:30",
-     "comp": "연합회장기",
-     "opp": "G-STARS",
-     "home": null,
-     "rf": null,
-     "ra": null,
-     "result": "예정",
-     "note": "",
-     "place": "석수구장",
-     "link": ""
-    },
-    {
-     "season": 2026,
-     "date": "2027-03-07",
-     "time": "15:30",
-     "comp": "연합회장기",
-     "opp": "빈티지야구단",
-     "home": null,
-     "rf": null,
-     "ra": null,
-     "result": "예정",
-     "note": "",
-     "place": "석수구장",
-     "link": ""
-    },
-    {
-     "season": 2026,
-     "date": "2027-02-21",
-     "time": "11:00",
-     "comp": "연합회장기",
-     "opp": "뉴런스",
-     "home": null,
-     "rf": null,
-     "ra": null,
-     "result": "예정",
-     "note": "",
-     "place": "박달구장",
-     "link": ""
-    },
     {
      "season": 2026,
      "date": "2026-11-08",
@@ -3413,199 +3371,10 @@ window.BASEBALL_DATA = {
      "src_pit": "https://unique-play.com/league/3"
     }
    ],
-   "roster": {
-    "김세학": {
-     "no": "0",
-     "pos": "내야수",
-     "role": "감독"
-    },
-    "박지훈": {
-     "no": "1",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "김상배": {
-     "no": "10",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "김윤천": {
-     "no": "12",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "차봉근": {
-     "no": "18",
-     "pos": "포수",
-     "role": "선수"
-    },
-    "김기수": {
-     "no": "19",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "임윤복": {
-     "no": "22",
-     "pos": "투수",
-     "role": "선수"
-    },
-    "한건우": {
-     "no": "24",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "윤희성": {
-     "no": "28",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "김재상": {
-     "no": "29",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "임휘주": {
-     "no": "3",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "반성호": {
-     "no": "36",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "전수환": {
-     "no": "37",
-     "pos": "외야수",
-     "role": "총무"
-    },
-    "엄도균": {
-     "no": "41",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "전홍석": {
-     "no": "44",
-     "pos": "",
-     "role": "선수"
-    },
-    "김훈": {
-     "no": "44",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "윤세환": {
-     "no": "47",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "이평화": {
-     "no": "48",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "오영석": {
-     "no": "50",
-     "pos": "포수",
-     "role": "선수"
-    },
-    "장영호": {
-     "no": "50",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "조영주": {
-     "no": "53",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "박명일": {
-     "no": "56",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "김효진": {
-     "no": "6",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "장성민": {
-     "no": "63",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "이태윤": {
-     "no": "65",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "안강희": {
-     "no": "65",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "임동근": {
-     "no": "69",
-     "pos": "투수",
-     "role": "단장"
-    },
-    "최희섭": {
-     "no": "7",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "신봉수": {
-     "no": "70",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "이상필": {
-     "no": "77",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "신동준": {
-     "no": "8",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "최진선": {
-     "no": "82",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "김민식": {
-     "no": "85",
-     "pos": "포수",
-     "role": "선수"
-    },
-    "최영재": {
-     "no": "9",
-     "pos": "외야수",
-     "role": "선수"
-    },
-    "김덕진": {
-     "no": "90",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "이환철": {
-     "no": "90",
-     "pos": "내야수",
-     "role": "선수"
-    },
-    "권준희": {
-     "no": "94",
-     "pos": "내야수",
-     "role": "선수"
-    }
-   },
-   "rosterUrl": "http://www.alb.or.kr/s/teams/index.php?id=teams_players&sc=1&team=%B4%EB%B4%D9%B3%AA%B4%D9&order=xb&gyear=2026",
-   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9",
    "teamLinks": [
     {
-     "label": "안양리그 (ALB)",
-     "url": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "label": "안양리그 (ALB) · 수원베이스볼리그",
+     "url": null
     },
     {
      "label": "유니크플레이 · 수원베이스볼리그",
@@ -6131,7 +5900,8 @@ window.BASEBALL_DATA = {
       "RA"
      ]
     }
-   ]
+   ],
+   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
   },
   {
    "id": "edge",
@@ -8355,22 +8125,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 7,
-       "team": "유한다이노서",
-       "mine": false,
-       "PTS": 24,
-       "G": 14,
-       "W": 8,
-       "L": 6,
-       "D": 0,
-       "RS": 98,
-       "RA": 100,
-       "L10": "5승 0무 5패",
-       "STRK": "1패",
-       "PCT": 0.571
-      },
-      {
-       "section": "",
-       "rank": 7,
        "team": "두루브라더스",
        "mine": false,
        "PTS": 24,
@@ -8382,6 +8136,22 @@ window.BASEBALL_DATA = {
        "RA": 98,
        "L10": "5승 0무 5패",
        "STRK": "1승",
+       "PCT": 0.571
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "유한다이노서",
+       "mine": false,
+       "PTS": 24,
+       "G": 14,
+       "W": 8,
+       "L": 6,
+       "D": 0,
+       "RS": 98,
+       "RA": 100,
+       "L10": "5승 0무 5패",
+       "STRK": "1패",
        "PCT": 0.571
       },
       {
@@ -8562,11 +8332,26 @@ window.BASEBALL_DATA = {
      "place": "안산 한양대구장",
      "opp": "GC Bonds",
      "home": true,
-     "rf": null,
-     "ra": null,
-     "result": "예정",
+     "rf": 23,
+     "ra": 13,
+     "result": "승",
      "note": "",
-     "link": "",
+     "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=737",
+     "highlight": ""
+    },
+    {
+     "season": 2026,
+     "date": "2026-12-05",
+     "time": "15:00",
+     "comp": "2026 후반기 스포비 한양대리그 / 토요4부",
+     "place": "안산 한양대구장",
+     "opp": "PIRATES",
+     "home": true,
+     "rf": 7,
+     "ra": 0,
+     "result": "승",
+     "note": "몰수승",
+     "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=718",
      "highlight": ""
     },
     {
@@ -10001,29 +9786,54 @@ window.BASEBALL_DATA = {
      "comp": "2026 후반기 스포비 한양대리그 / 토요4부",
      "batters": [
       {
-       "name": "이환철",
-       "no": "3",
-       "AVG": 1.0,
-       "G": 1,
-       "PA": 3,
-       "AB": 1,
-       "H": 1,
+       "name": "임동근",
+       "no": "70",
+       "AVG": 0.8,
+       "G": 2,
+       "PA": 7,
+       "AB": 5,
+       "H": 4,
        "2B": 1,
-       "3B": 0,
+       "3B": 1,
        "HR": 0,
-       "RBI": 1,
-       "R": 1,
-       "SB": 3,
-       "BB": 1,
-       "HBP": 1,
-       "SO": 0,
+       "RBI": 4,
+       "R": 5,
+       "SB": 2,
+       "BB": 2,
+       "HBP": 0,
+       "SO": 1,
        "CS": 0,
        "SAC": 0,
        "SF": 0,
        "GDP": 0,
-       "SLG": 2.0,
-       "OBP": 1.0,
-       "OPS": 3.0
+       "SLG": 1.4,
+       "OBP": 0.857,
+       "OPS": 2.257
+      },
+      {
+       "name": "홍성구",
+       "no": "11",
+       "AVG": 0.571,
+       "G": 4,
+       "PA": 17,
+       "AB": 14,
+       "H": 8,
+       "2B": 1,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 4,
+       "R": 7,
+       "SB": 9,
+       "BB": 2,
+       "HBP": 0,
+       "SO": 0,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 1,
+       "GDP": 0,
+       "SLG": 0.643,
+       "OBP": 0.588,
+       "OPS": 1.231
       },
       {
        "name": "진승환",
@@ -10101,31 +9911,6 @@ window.BASEBALL_DATA = {
        "OPS": 1.369
       },
       {
-       "name": "홍성구",
-       "no": "11",
-       "AVG": 0.5,
-       "G": 3,
-       "PA": 12,
-       "AB": 10,
-       "H": 5,
-       "2B": 1,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 1,
-       "R": 4,
-       "SB": 5,
-       "BB": 1,
-       "HBP": 0,
-       "SO": 0,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 1,
-       "GDP": 0,
-       "SLG": 0.6,
-       "OBP": 0.5,
-       "OPS": 1.1
-      },
-      {
        "name": "윤희성",
        "no": "8",
        "AVG": 0.5,
@@ -10149,6 +9934,31 @@ window.BASEBALL_DATA = {
        "SLG": 0.7,
        "OBP": 0.546,
        "OPS": 1.246
+      },
+      {
+       "name": "이환철",
+       "no": "3",
+       "AVG": 0.5,
+       "G": 2,
+       "PA": 7,
+       "AB": 4,
+       "H": 2,
+       "2B": 1,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 1,
+       "R": 4,
+       "SB": 4,
+       "BB": 1,
+       "HBP": 2,
+       "SO": 0,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.75,
+       "OBP": 0.714,
+       "OPS": 1.464
       },
       {
        "name": "임윤복",
@@ -10176,54 +9986,54 @@ window.BASEBALL_DATA = {
        "OPS": 1.0
       },
       {
-       "name": "임동근",
-       "no": "70",
-       "AVG": 0.5,
-       "G": 1,
-       "PA": 3,
-       "AB": 2,
-       "H": 1,
-       "2B": 0,
-       "3B": 1,
-       "HR": 0,
-       "RBI": 1,
-       "R": 1,
-       "SB": 0,
-       "BB": 1,
-       "HBP": 0,
-       "SO": 1,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 1.5,
-       "OBP": 0.667,
-       "OPS": 2.167
-      },
-      {
        "name": "장영호",
        "no": "5",
-       "AVG": 0.444,
-       "G": 6,
-       "PA": 20,
-       "AB": 18,
-       "H": 8,
+       "AVG": 0.476,
+       "G": 7,
+       "PA": 24,
+       "AB": 21,
+       "H": 10,
        "2B": 4,
-       "3B": 0,
+       "3B": 1,
        "HR": 1,
-       "RBI": 10,
-       "R": 10,
-       "SB": 6,
-       "BB": 1,
+       "RBI": 11,
+       "R": 14,
+       "SB": 7,
+       "BB": 2,
        "HBP": 1,
        "SO": 2,
        "CS": 0,
        "SAC": 0,
        "SF": 0,
        "GDP": 0,
-       "SLG": 0.833,
+       "SLG": 0.905,
+       "OBP": 0.542,
+       "OPS": 1.447
+      },
+      {
+       "name": "윤현석",
+       "no": "38",
+       "AVG": 0.333,
+       "G": 4,
+       "PA": 13,
+       "AB": 9,
+       "H": 3,
+       "2B": 0,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 3,
+       "R": 5,
+       "SB": 3,
+       "BB": 3,
+       "HBP": 0,
+       "SO": 1,
+       "CS": 1,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.333,
        "OBP": 0.5,
-       "OPS": 1.333
+       "OPS": 0.833
       },
       {
        "name": "안강희",
@@ -10251,31 +10061,6 @@ window.BASEBALL_DATA = {
        "OPS": 1.1
       },
       {
-       "name": "윤현석",
-       "no": "38",
-       "AVG": 0.333,
-       "G": 3,
-       "PA": 9,
-       "AB": 6,
-       "H": 2,
-       "2B": 0,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 2,
-       "R": 3,
-       "SB": 2,
-       "BB": 2,
-       "HBP": 0,
-       "SO": 1,
-       "CS": 1,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.333,
-       "OBP": 0.5,
-       "OPS": 0.833
-      },
-      {
        "name": "채영준",
        "no": "2",
        "AVG": 0.333,
@@ -10301,68 +10086,68 @@ window.BASEBALL_DATA = {
        "OPS": 0.666
       },
       {
-       "name": "김윤기",
-       "no": "16",
-       "AVG": 0.3,
-       "G": 3,
-       "PA": 11,
-       "AB": 10,
-       "H": 3,
-       "2B": 1,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 2,
-       "R": 2,
-       "SB": 2,
-       "BB": 0,
-       "HBP": 0,
-       "SO": 1,
-       "CS": 1,
-       "SAC": 0,
-       "SF": 1,
-       "GDP": 0,
-       "SLG": 0.4,
-       "OBP": 0.273,
-       "OPS": 0.673
-      },
-      {
        "name": "김상배",
        "no": "10",
-       "AVG": 0.286,
-       "G": 5,
-       "PA": 16,
-       "AB": 14,
-       "H": 4,
+       "AVG": 0.294,
+       "G": 6,
+       "PA": 19,
+       "AB": 17,
+       "H": 5,
        "2B": 2,
        "3B": 0,
        "HR": 0,
        "RBI": 4,
-       "R": 6,
-       "SB": 4,
+       "R": 7,
+       "SB": 6,
        "BB": 2,
        "HBP": 0,
-       "SO": 1,
+       "SO": 2,
        "CS": 0,
        "SAC": 0,
        "SF": 0,
        "GDP": 0,
-       "SLG": 0.429,
-       "OBP": 0.375,
-       "OPS": 0.804
+       "SLG": 0.412,
+       "OBP": 0.368,
+       "OPS": 0.78
+      },
+      {
+       "name": "김윤기",
+       "no": "16",
+       "AVG": 0.273,
+       "G": 4,
+       "PA": 13,
+       "AB": 11,
+       "H": 3,
+       "2B": 1,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 3,
+       "R": 2,
+       "SB": 2,
+       "BB": 0,
+       "HBP": 0,
+       "SO": 2,
+       "CS": 1,
+       "SAC": 0,
+       "SF": 2,
+       "GDP": 0,
+       "SLG": 0.364,
+       "OBP": 0.231,
+       "OPS": 0.595
       },
       {
        "name": "한정일",
        "no": "47",
-       "AVG": 0.214,
-       "G": 5,
-       "PA": 15,
-       "AB": 14,
-       "H": 3,
+       "AVG": 0.222,
+       "G": 6,
+       "PA": 19,
+       "AB": 18,
+       "H": 4,
        "2B": 0,
        "3B": 0,
        "HR": 0,
-       "RBI": 5,
-       "R": 1,
+       "RBI": 8,
+       "R": 2,
        "SB": 0,
        "BB": 0,
        "HBP": 1,
@@ -10371,9 +10156,59 @@ window.BASEBALL_DATA = {
        "SAC": 0,
        "SF": 0,
        "GDP": 0,
-       "SLG": 0.214,
-       "OBP": 0.267,
-       "OPS": 0.481
+       "SLG": 0.222,
+       "OBP": 0.263,
+       "OPS": 0.485
+      },
+      {
+       "name": "백지열",
+       "no": "4",
+       "AVG": 0.222,
+       "G": 3,
+       "PA": 11,
+       "AB": 9,
+       "H": 2,
+       "2B": 0,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 2,
+       "R": 7,
+       "SB": 2,
+       "BB": 2,
+       "HBP": 0,
+       "SO": 0,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.222,
+       "OBP": 0.364,
+       "OPS": 0.586
+      },
+      {
+       "name": "차봉근",
+       "no": "00",
+       "AVG": 0.2,
+       "G": 2,
+       "PA": 9,
+       "AB": 5,
+       "H": 1,
+       "2B": 0,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 1,
+       "R": 3,
+       "SB": 7,
+       "BB": 3,
+       "HBP": 1,
+       "SO": 0,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.2,
+       "OBP": 0.556,
+       "OPS": 0.756
       },
       {
        "name": "김민기",
@@ -10401,31 +10236,6 @@ window.BASEBALL_DATA = {
        "OPS": 0.333
       },
       {
-       "name": "백지열",
-       "no": "4",
-       "AVG": 0.0,
-       "G": 2,
-       "PA": 7,
-       "AB": 5,
-       "H": 0,
-       "2B": 0,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 1,
-       "R": 4,
-       "SB": 0,
-       "BB": 2,
-       "HBP": 0,
-       "SO": 0,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.0,
-       "OBP": 0.286,
-       "OPS": 0.286
-      },
-      {
        "name": "김덕진",
        "no": "70",
        "AVG": 0.0,
@@ -10449,54 +10259,9 @@ window.BASEBALL_DATA = {
        "SLG": 0.0,
        "OBP": 0.0,
        "OPS": 0
-      },
-      {
-       "name": "차봉근",
-       "no": "00",
-       "AVG": 0.0,
-       "G": 1,
-       "PA": 4,
-       "AB": 1,
-       "H": 0,
-       "2B": 0,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 0,
-       "R": 1,
-       "SB": 4,
-       "BB": 2,
-       "HBP": 1,
-       "SO": 0,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.0,
-       "OBP": 0.75,
-       "OPS": 0.75
       }
      ],
      "pitchers": [
-      {
-       "name": "김상배",
-       "no": "10",
-       "ERA": 4.77,
-       "G": 4,
-       "W": 2,
-       "L": 2,
-       "TBF": 89,
-       "NP": 110,
-       "SV": 0,
-       "IP": "14 2/3",
-       "H": 28,
-       "HR": 2,
-       "BB": 12,
-       "HBP": 2,
-       "SO": 13,
-       "R": 24,
-       "ER": 10,
-       "HLD": 0
-      },
       {
        "name": "김지훈",
        "no": "7",
@@ -10518,6 +10283,46 @@ window.BASEBALL_DATA = {
        "HLD": 0
       },
       {
+       "name": "임동근",
+       "no": "70",
+       "ERA": 7.0,
+       "G": 2,
+       "W": 1,
+       "L": 0,
+       "TBF": 24,
+       "NP": 46,
+       "SV": 0,
+       "IP": "4",
+       "H": 4,
+       "HR": 0,
+       "BB": 5,
+       "HBP": 2,
+       "SO": 6,
+       "R": 7,
+       "ER": 4,
+       "HLD": 0
+      },
+      {
+       "name": "김상배",
+       "no": "10",
+       "ERA": 8.4,
+       "G": 5,
+       "W": 2,
+       "L": 2,
+       "TBF": 107,
+       "NP": 163,
+       "SV": 0,
+       "IP": "16 2/3",
+       "H": 36,
+       "HR": 2,
+       "BB": 14,
+       "HBP": 3,
+       "SO": 14,
+       "R": 35,
+       "ER": 20,
+       "HLD": 0
+      },
+      {
        "name": "진승환",
        "no": "17",
        "ERA": 9.33,
@@ -10535,26 +10340,6 @@ window.BASEBALL_DATA = {
        "SO": 3,
        "R": 13,
        "ER": 12,
-       "HLD": 0
-      },
-      {
-       "name": "임동근",
-       "no": "70",
-       "ERA": 21.0,
-       "G": 1,
-       "W": 0,
-       "L": 0,
-       "TBF": 10,
-       "NP": 0,
-       "SV": 0,
-       "IP": "1",
-       "H": 2,
-       "HR": 0,
-       "BB": 4,
-       "HBP": 0,
-       "SO": 3,
-       "R": 5,
-       "ER": 3,
        "HLD": 0
       }
      ],
@@ -12070,50 +11855,50 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 1,
-       "team": "안산블랙샤크",
-       "mine": false,
-       "PTS": 12,
-       "G": 6,
-       "W": 4,
+       "team": "보헤미안피닉스",
+       "mine": true,
+       "PTS": 18,
+       "G": 8,
+       "W": 6,
        "L": 2,
        "D": 0,
-       "RS": 76,
-       "RA": 40,
-       "L10": "4승 0무 2패",
+       "RS": 91,
+       "RA": 65,
+       "L10": "6승 0무 2패",
        "STRK": "3승",
-       "PCT": 0.667
+       "PCT": 0.75
       },
       {
        "section": "",
        "rank": 2,
-       "team": "팀네이버스",
+       "team": "안산블랙샤크",
        "mine": false,
-       "PTS": 12,
+       "PTS": 15,
        "G": 7,
-       "W": 4,
-       "L": 3,
+       "W": 5,
+       "L": 2,
        "D": 0,
-       "RS": 80,
-       "RA": 52,
-       "L10": "4승 0무 3패",
+       "RS": 83,
+       "RA": 40,
+       "L10": "5승 0무 2패",
        "STRK": "4승",
-       "PCT": 0.571
+       "PCT": 0.714
       },
       {
        "section": "",
        "rank": 3,
-       "team": "보헤미안피닉스",
-       "mine": true,
-       "PTS": 12,
-       "G": 6,
-       "W": 4,
-       "L": 2,
+       "team": "팀네이버스",
+       "mine": false,
+       "PTS": 15,
+       "G": 8,
+       "W": 5,
+       "L": 3,
        "D": 0,
-       "RS": 61,
-       "RA": 52,
-       "L10": "4승 0무 2패",
-       "STRK": "1승",
-       "PCT": 0.667
+       "RS": 100,
+       "RA": 55,
+       "L10": "5승 0무 3패",
+       "STRK": "5승",
+       "PCT": 0.625
       },
       {
        "section": "",
@@ -12121,66 +11906,66 @@ window.BASEBALL_DATA = {
        "team": "GC Bonds",
        "mine": false,
        "PTS": 12,
-       "G": 6,
+       "G": 7,
        "W": 4,
-       "L": 2,
+       "L": 3,
        "D": 0,
-       "RS": 55,
-       "RA": 58,
-       "L10": "4승 0무 2패",
-       "STRK": "1승",
-       "PCT": 0.667
+       "RS": 68,
+       "RA": 81,
+       "L10": "4승 0무 3패",
+       "STRK": "1패",
+       "PCT": 0.571
       },
       {
        "section": "",
        "rank": 5,
-       "team": "HIBA",
+       "team": "PIRATES",
        "mine": false,
        "PTS": 9,
-       "G": 7,
+       "G": 8,
        "W": 3,
-       "L": 4,
+       "L": 5,
        "D": 0,
-       "RS": 42,
-       "RA": 57,
-       "L10": "3승 0무 4패",
+       "RS": 52,
+       "RA": 68,
+       "L10": "3승 0무 5패",
        "STRK": "2패",
-       "PCT": 0.429
+       "PCT": 0.375
       },
       {
        "section": "",
        "rank": 6,
-       "team": "PIRATES",
+       "team": "HIBA",
        "mine": false,
        "PTS": 9,
-       "G": 7,
+       "G": 8,
        "W": 3,
-       "L": 4,
+       "L": 5,
        "D": 0,
-       "RS": 52,
-       "RA": 61,
-       "L10": "3승 0무 4패",
-       "STRK": "1패",
-       "PCT": 0.429
+       "RS": 44,
+       "RA": 69,
+       "L10": "3승 0무 5패",
+       "STRK": "3패",
+       "PCT": 0.375
       },
       {
        "section": "",
        "rank": 7,
        "team": "펠컨스",
        "mine": false,
-       "PTS": 0,
-       "G": 5,
-       "W": 0,
-       "L": 5,
+       "PTS": 3,
+       "G": 8,
+       "W": 1,
+       "L": 7,
        "D": 0,
-       "RS": 20,
-       "RA": 66,
-       "L10": "0승 0무 5패",
-       "STRK": "5패",
-       "PCT": 0.0
+       "RS": 35,
+       "RA": 95,
+       "L10": "1승 0무 7패",
+       "STRK": "1승",
+       "PCT": 0.125
       }
      ],
-     "myRank": "3위",
+     "myRank": "1위",
      "src": "https://www.xn--2i0bk9gough4h86ftma262g.kr/record/getTeamRankList.hs?leagueCategory=NORMAL&searchYear=2026&searchTopLeagueSeq=8&searchLowerLeagueSeq=9",
      "cols": [
       "PTS",
@@ -12625,5 +12410,9 @@ window.BASEBALL_DATA = {
    "teamUrl": "https://www.shbaseball.co.kr/teamPage/main/getMain.hs?teamSeq=453"
   }
  ],
- "errors": []
+ "errors": [
+  "대다나다 선수명단: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "대다나다: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "대다나다: 새 기록을 읽지 못해 이전 기록 유지 (2026 경기기록, 2025 경기기록, 2026 선수기록, 2025 선수기록, 2026 팀 순위, 2025 팀 순위)"
+ ]
 };
