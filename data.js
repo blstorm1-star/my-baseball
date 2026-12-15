@@ -1,7 +1,7 @@
 window.BASEBALL_DATA = {
  "owner": "야구 기록실",
  "myName": "",
- "updated": "2026-12-15 09:34",
+ "updated": "2026-12-15 09:35",
  "seasons": [
   2026,
   2025
@@ -6104,7 +6104,7 @@ window.BASEBALL_DATA = {
      "from": "up"
     }
    ],
-   "albUpdated": "2026-12-15 09:34"
+   "albUpdated": "2026-12-15 09:35"
   },
   {
    "id": "edge",
@@ -8248,22 +8248,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 2,
-       "team": "볼릭스",
-       "mine": false,
-       "PTS": 31,
-       "G": 14,
-       "W": 10,
-       "L": 3,
-       "D": 1,
-       "RS": 122,
-       "RA": 64,
-       "L10": "7승 1무 2패",
-       "STRK": "3승",
-       "PCT": 0.769
-      },
-      {
-       "section": "",
-       "rank": 3,
        "team": "SF Baseball club",
        "mine": false,
        "PTS": 31,
@@ -8275,6 +8259,22 @@ window.BASEBALL_DATA = {
        "RA": 74,
        "L10": "8승 0무 2패",
        "STRK": "4승",
+       "PCT": 0.769
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "볼릭스",
+       "mine": false,
+       "PTS": 31,
+       "G": 14,
+       "W": 10,
+       "L": 3,
+       "D": 1,
+       "RS": 122,
+       "RA": 64,
+       "L10": "7승 1무 2패",
+       "STRK": "3승",
        "PCT": 0.769
       },
       {
@@ -8328,22 +8328,6 @@ window.BASEBALL_DATA = {
       {
        "section": "",
        "rank": 7,
-       "team": "유한다이노서",
-       "mine": false,
-       "PTS": 24,
-       "G": 14,
-       "W": 8,
-       "L": 6,
-       "D": 0,
-       "RS": 98,
-       "RA": 100,
-       "L10": "5승 0무 5패",
-       "STRK": "1패",
-       "PCT": 0.571
-      },
-      {
-       "section": "",
-       "rank": 7,
        "team": "두루브라더스",
        "mine": false,
        "PTS": 24,
@@ -8355,6 +8339,22 @@ window.BASEBALL_DATA = {
        "RA": 98,
        "L10": "5승 0무 5패",
        "STRK": "1승",
+       "PCT": 0.571
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "유한다이노서",
+       "mine": false,
+       "PTS": 24,
+       "G": 14,
+       "W": 8,
+       "L": 6,
+       "D": 0,
+       "RS": 98,
+       "RA": 100,
+       "L10": "5승 0무 5패",
+       "STRK": "1패",
        "PCT": 0.571
       },
       {
