@@ -309,7 +309,8 @@ function renderDetail() {
   $("#detail").innerHTML = `
     <div class="teamhead"><h2>${(LOGOS[t.id]||{}).emblem ? `<img src="${LOGOS[t.id].emblem}" alt="">` : ""}${esc(t.name)} <span class="badge">${state.season} 시즌</span></h2>
       <div class="links">${(t.teamLinks && t.teamLinks.length ? t.teamLinks : [{label: "원본 팀 페이지", url: t.teamUrl}])
-        .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t.teamLinks && t.teamLinks.length > 1 ? l.label : "원본 팀 페이지")} ↗</a>`).join("")}</div></div>
+        .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t.teamLinks && t.teamLinks.length > 1 ? l.label : "원본 팀 페이지")} ↗</a>`).join("")}${t.albUpdated
+          ? `<span class="muted" style="margin-left:12px">안양리그 기록 ${esc(t.albUpdated)} 기준</span>` : ""}</div></div>
     <div class="tabs">${tabs.map(([k,l]) => `<button class="tab ${state.tab===k?"active":""}" data-k="${k}">${l}</button>`).join("")}</div>
     <div class="body" id="tabbody"></div>`;
   document.querySelectorAll(".tab").forEach(b => b.onclick = () => { state.tab = b.dataset.k; renderDetail(); });

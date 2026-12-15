@@ -9,6 +9,7 @@
 """
 import hashlib
 import json
+import os
 import re
 import socket
 import sys
@@ -983,6 +984,29 @@ def guard_team(new, prev, seasons):
 
 
 # ================================================================ 메인
+IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
+
+
+def alb_reachable():
+    """안양리그 사이트 첫 화면이 열리는지 본다 (GitHub 서버에서는 막혀 있다)."""
+    try:
+        return bool(fetch(f"{ALB}/", "cp949", tries=2))
+    except Exception as e:  # noqa: BLE001
+        log(f"[안양리그] 접속 불가: {e}")
+        return False
+
+
+def item_from(x, team):
+    """기록 항목이 어느 사이트에서 왔는지 (alb / up). 예전 기록은 주소·대회 이름으로 판단."""
+    if x.get("from"):
+        return x["from"]
+    links = " ".join(str(x.get(k) or "") for k in ("link", "src", "src_bat", "src_pit"))
+    if "unique-play.com" in links:
+        return "up"
+    ups = [e.get("label", "").split(" · ")[-1] for e in team.get("extra", []) if e.get("site") == "unique-play"]
+    return "up" if any(u and str(x.get("comp", "")).startswith(u) for u in ups) else "alb"
+
+
 def main():
     cfg = json.loads((BASE / "config.json").read_text(encoding="utf-8"))
     seasons = [int(s) for s in cfg.get("seasons", [datetime.now().year])]
@@ -992,15 +1016,37 @@ def main():
         prev = {x["id"]: x for x in json.loads((BASE / "data.json").read_text(encoding="utf-8"))["teams"]}
     except Exception:  # noqa: BLE001
         prev = {}
+    alb_ok = None  # 안양리그 사이트에 접속되는지 (한 번만 확인)
     for t in cfg["teams"]:
         base = {k: t.get(k) for k in ("id", "name", "site", "league", "division")}
-        try:
-            data = alb_team(t, seasons) if t["site"] == "alb" else sh_team(t, seasons)
-        except Exception as e:  # noqa: BLE001
-            errors.append(f"{t['name']}: {e}")
-            data = {"games": [], "stats": []}
+        p = prev.get(t["id"]) or {}
+        if t["site"] == "alb" and alb_ok is None:
+            alb_ok = alb_reachable()
+        if t["site"] == "alb" and not alb_ok:
+            # 안양리그 사이트는 해외(GitHub 서버) 접속을 막는다 → 마지막으로 국내(PC)에서 가져온 기록을 그대로 쓴다
+            log(f"[안양리그] {t['name']}: 사이트에 접속할 수 없어 지난 기록 유지 (PC 에서 업데이트 필요)")
+            data = {k: [x for x in p.get(k) or [] if item_from(x, t) == "alb"] for k in ("games", "stats", "standings")}
+            data.update({k: p[k] for k in ("roster", "rosterUrl", "teamUrl") if p.get(k)})
+            data["teamLinks"] = [x for x in p.get("teamLinks") or [] if "unique-play" not in str(x.get("url"))][:1]
+            data["albUpdated"] = p.get("albUpdated")
+            if not IN_ACTIONS:
+                errors.append(f"{t['name']}: 안양리그 사이트에 접속할 수 없어 지난 기록을 보여줍니다")
+        else:
+            try:
+                data = alb_team(t, seasons) if t["site"] == "alb" else sh_team(t, seasons)
+                if t["site"] == "alb":
+                    data["albUpdated"] = out["updated"]
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{t['name']}: {e}")
+                data = {"games": [], "stats": []}
         if t["site"] == "alb":
+            for k in ("games", "stats", "standings"):
+                for x in data.get(k) or []:
+                    x["from"] = "alb"
             for ex in up_extra(t, seasons):
+                for k in ("games", "stats", "standings"):
+                    for x in ex.get(k) or []:
+                        x["from"] = "up"
                 if not data.get("teamLinks"):
                     data["teamLinks"] = [{"label": t.get("league", "원본"), "url": data.get("teamUrl")}]
                 data["games"] += ex["games"]

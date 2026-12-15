@@ -1,7 +1,7 @@
 {
  "owner": "야구 기록실",
  "myName": "",
- "updated": "2026-12-15 09:23",
+ "updated": "2026-12-15 09:34",
  "seasons": [
   2026,
   2025
@@ -14,6 +14,51 @@
    "league": "안양리그 (ALB) · 수원베이스볼리그",
    "division": "일요리그 · 평일야간",
    "games": [
+    {
+     "season": 2026,
+     "date": "2027-03-14",
+     "time": "11:30",
+     "comp": "연합회장기",
+     "opp": "G-STARS",
+     "home": null,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "place": "석수구장",
+     "link": "",
+     "from": "alb"
+    },
+    {
+     "season": 2026,
+     "date": "2027-03-07",
+     "time": "15:30",
+     "comp": "연합회장기",
+     "opp": "빈티지야구단",
+     "home": null,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "place": "석수구장",
+     "link": "",
+     "from": "alb"
+    },
+    {
+     "season": 2026,
+     "date": "2027-02-21",
+     "time": "11:00",
+     "comp": "연합회장기",
+     "opp": "뉴런스",
+     "home": null,
+     "rf": null,
+     "ra": null,
+     "result": "예정",
+     "note": "",
+     "place": "박달구장",
+     "link": "",
+     "from": "alb"
+    },
     {
      "season": 2026,
      "date": "2026-11-08",
@@ -39,7 +84,8 @@
       "ER": 15,
       "ERA": 26.25
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10493"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10493",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -54,7 +100,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/49481/boxscore",
-     "highlight": "https://youtu.be/dnwquyB-ZRg"
+     "highlight": "https://youtu.be/dnwquyB-ZRg",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -69,7 +116,8 @@
      "result": "패",
      "note": "",
      "link": "https://unique-play.com/game/49462/boxscore",
-     "highlight": "https://youtu.be/u1086J1xjRs"
+     "highlight": "https://youtu.be/u1086J1xjRs",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -96,7 +144,8 @@
       "ER": 1,
       "ERA": 1.75
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10329"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10329",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -111,7 +160,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/49473/boxscore",
-     "highlight": "https://youtu.be/vRWCCqXivHg"
+     "highlight": "https://youtu.be/vRWCCqXivHg",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -138,7 +188,8 @@
       "ER": 9,
       "ERA": 15.75
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10300"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10300",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -153,7 +204,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/49464/boxscore",
-     "highlight": "https://youtu.be/D9eAICawNtU"
+     "highlight": "https://youtu.be/D9eAICawNtU",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -180,7 +232,8 @@
       "ER": 3,
       "ERA": 5.25
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10249"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10249",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -195,7 +248,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/49450/boxscore",
-     "highlight": "https://youtu.be/AfyHv_5b-3s"
+     "highlight": "https://youtu.be/AfyHv_5b-3s",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -222,7 +276,8 @@
       "ER": 3,
       "ERA": 3.5
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10235"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10235",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -237,7 +292,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/49443/boxscore",
-     "highlight": "https://youtu.be/yA7-lkVjYMw"
+     "highlight": "https://youtu.be/yA7-lkVjYMw",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -264,7 +320,8 @@
       "ER": 2,
       "ERA": 4.67
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10210"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10210",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -279,7 +336,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/49433/boxscore",
-     "highlight": ""
+     "highlight": "",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -294,7 +352,8 @@
      "result": "패",
      "note": "",
      "link": "https://unique-play.com/game/46623/boxscore",
-     "highlight": "https://youtu.be/hmDyja3dQHc"
+     "highlight": "https://youtu.be/hmDyja3dQHc",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -309,7 +368,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/46608/boxscore",
-     "highlight": "https://youtu.be/yIPRcsX8mss"
+     "highlight": "https://youtu.be/yIPRcsX8mss",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -336,7 +396,8 @@
       "ER": 11,
       "ERA": 15.4
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10163"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10163",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -351,7 +412,8 @@
      "result": "패",
      "note": "",
      "link": "https://unique-play.com/game/46555/boxscore",
-     "highlight": "https://youtu.be/iknjUhycTQQ"
+     "highlight": "https://youtu.be/iknjUhycTQQ",
+     "from": "up"
     },
     {
      "season": 2026,
@@ -366,7 +428,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/46530/boxscore",
-     "highlight": "https://youtu.be/qnlm49eec-g"
+     "highlight": "https://youtu.be/qnlm49eec-g",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -393,7 +456,8 @@
       "ER": 6,
       "ERA": 8.4
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10077"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10077",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -408,7 +472,8 @@
      "result": "패",
      "note": "콜드",
      "link": "https://unique-play.com/game/46505/boxscore",
-     "highlight": "https://youtu.be/kdZrfxyecYI"
+     "highlight": "https://youtu.be/kdZrfxyecYI",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -435,7 +500,8 @@
       "ER": 2,
       "ERA": 2.33
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10037"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10037",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -462,7 +528,8 @@
       "ER": 12,
       "ERA": 12.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10013"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10013",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -489,7 +556,8 @@
       "ER": 0,
       "ERA": 0.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10003"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=10003",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -516,7 +584,8 @@
       "ER": 7,
       "ERA": 9.8
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9946"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9946",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -543,7 +612,8 @@
       "ER": 9,
       "ERA": 15.75
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9918"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9918",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -558,7 +628,8 @@
      "result": "패",
      "note": "",
      "link": "https://unique-play.com/game/41509/boxscore",
-     "highlight": "https://youtu.be/z6r3h1MI7wk"
+     "highlight": "https://youtu.be/z6r3h1MI7wk",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -585,7 +656,8 @@
       "ER": 2,
       "ERA": 2.33
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9898"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9898",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -600,7 +672,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/41212/boxscore",
-     "highlight": "https://youtu.be/teC1EBrIJck"
+     "highlight": "https://youtu.be/teC1EBrIJck",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -627,7 +700,8 @@
       "ER": 2,
       "ERA": 3.5
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9882"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9882",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -642,7 +716,8 @@
      "result": "무",
      "note": "",
      "link": "https://unique-play.com/game/36910/boxscore",
-     "highlight": "https://youtu.be/mbgBOWIOp9c"
+     "highlight": "https://youtu.be/mbgBOWIOp9c",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -669,7 +744,8 @@
       "ER": 12,
       "ERA": 21.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9871"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9871",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -684,7 +760,8 @@
      "result": "승",
      "note": "몰수",
      "link": "https://unique-play.com/game/36939/boxscore",
-     "highlight": ""
+     "highlight": "",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -711,7 +788,8 @@
       "ER": 0,
       "ERA": 0.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9853"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9853",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -726,7 +804,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/36860/boxscore",
-     "highlight": "https://youtu.be/y5yeyMx0T7I"
+     "highlight": "https://youtu.be/y5yeyMx0T7I",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -753,7 +832,8 @@
       "ER": 6,
       "ERA": 10.5
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9835"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9835",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -780,7 +860,8 @@
       "ER": null,
       "ERA": 0.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9823"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9823",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -795,7 +876,8 @@
      "result": "승",
      "note": "몰수",
      "link": "https://unique-play.com/game/36927/boxscore",
-     "highlight": ""
+     "highlight": "",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -810,7 +892,8 @@
      "result": "패",
      "note": "",
      "link": "https://unique-play.com/game/36918/boxscore",
-     "highlight": "https://youtu.be/L8q2TZttL7Q"
+     "highlight": "https://youtu.be/L8q2TZttL7Q",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -837,7 +920,8 @@
       "ER": 4,
       "ERA": 4.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9706"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9706",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -852,7 +936,8 @@
      "result": "승",
      "note": "기권",
      "link": "https://unique-play.com/game/36885/boxscore",
-     "highlight": "https://youtu.be/12QpjIzQl0U"
+     "highlight": "https://youtu.be/12QpjIzQl0U",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -867,7 +952,8 @@
      "result": "승",
      "note": "몰수",
      "link": "https://unique-play.com/game/36877/boxscore",
-     "highlight": ""
+     "highlight": "",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -894,7 +980,8 @@
       "ER": 0,
       "ERA": 0.0
      },
-     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9653"
+     "link": "http://www.alb.or.kr/z/view.php?id=game&category=1&no=9653",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -909,7 +996,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/33419/boxscore",
-     "highlight": "https://youtu.be/xGFE_kjyvtY"
+     "highlight": "https://youtu.be/xGFE_kjyvtY",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -924,7 +1012,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/33411/boxscore",
-     "highlight": "https://youtu.be/u51BVpEh9h4"
+     "highlight": "https://youtu.be/u51BVpEh9h4",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -939,7 +1028,8 @@
      "result": "패",
      "note": "",
      "link": "https://unique-play.com/game/33402/boxscore",
-     "highlight": "https://youtu.be/XGAs98ZmLWM"
+     "highlight": "https://youtu.be/XGAs98ZmLWM",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -954,7 +1044,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/33394/boxscore",
-     "highlight": "https://youtu.be/n-yshxTsbKY"
+     "highlight": "https://youtu.be/n-yshxTsbKY",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -969,7 +1060,8 @@
      "result": "승",
      "note": "",
      "link": "https://unique-play.com/game/33388/boxscore",
-     "highlight": "https://youtu.be/evJelklMTxc"
+     "highlight": "https://youtu.be/evJelklMTxc",
+     "from": "up"
     }
    ],
    "stats": [
@@ -1421,7 +1513,8 @@
       }
      ],
      "src_bat": "http://www.alb.or.kr/s/stand_bat/index.php?id=stats&league=%BF%AC%C7%D5%C8%B8%C0%E5%B1%E2&sc=1&gyear=2026&order=avg&sort=desc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
-     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BF%AC%C7%D5%C8%B8%C0%E5%B1%E2&sc=1&gyear=2026&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BF%AC%C7%D5%C8%B8%C0%E5%B1%E2&sc=1&gyear=2026&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -1691,37 +1784,13 @@
       }
      ],
      "src_bat": "http://www.alb.or.kr/s/stand_bat/index.php?id=stats&league=%BD%C3%C0%E5%B1%E2&sc=1&gyear=2026&order=avg&sort=desc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
-     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BD%C3%C0%E5%B1%E2&sc=1&gyear=2026&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BD%C3%C0%E5%B1%E2&sc=1&gyear=2026&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
+     "from": "alb"
     },
     {
      "season": 2026,
      "comp": "수원베이스볼리그 / 평일 최강리그",
      "batters": [
-      {
-       "name": "김상배",
-       "no": "10",
-       "AVG": 0.5,
-       "G": 7,
-       "PA": 20,
-       "AB": 18,
-       "H": 9,
-       "2B": 2,
-       "3B": 1,
-       "HR": 0,
-       "RBI": 6,
-       "R": 9,
-       "SB": 4,
-       "BB": 2,
-       "HBP": 0,
-       "SO": 5,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.722,
-       "OBP": 0.55,
-       "OPS": 1.272
-      },
       {
        "name": "오영석",
        "no": "50",
@@ -2075,26 +2144,6 @@
      ],
      "pitchers": [
       {
-       "name": "김상배",
-       "no": "10",
-       "ERA": 17.06,
-       "G": 4,
-       "W": 1,
-       "L": 1,
-       "TBF": 51,
-       "NP": 0,
-       "SV": 0,
-       "IP": "5 1/3",
-       "H": 19,
-       "HR": 3,
-       "BB": 9,
-       "HBP": 2,
-       "SO": 3,
-       "R": 22,
-       "ER": 13,
-       "HLD": 0
-      },
-      {
        "name": "김세학",
        "no": "0",
        "ERA": 0.0,
@@ -2216,7 +2265,8 @@
       }
      ],
      "src_bat": "https://unique-play.com/league/3",
-     "src_pit": "https://unique-play.com/league/3"
+     "src_pit": "https://unique-play.com/league/3",
+     "from": "up"
     },
     {
      "season": 2025,
@@ -2686,7 +2736,8 @@
       }
      ],
      "src_bat": "http://www.alb.or.kr/s/stand_bat/index.php?id=stats&league=%BF%AC%C7%D5%C8%B8%C0%E5%B1%E2&sc=1&gyear=2025&order=avg&sort=desc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
-     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BF%AC%C7%D5%C8%B8%C0%E5%B1%E2&sc=1&gyear=2025&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BF%AC%C7%D5%C8%B8%C0%E5%B1%E2&sc=1&gyear=2025&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -3048,7 +3099,8 @@
       }
      ],
      "src_bat": "http://www.alb.or.kr/s/stand_bat/index.php?id=stats&league=%BD%C3%C0%E5%B1%E2&sc=1&gyear=2025&order=avg&sort=desc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
-     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BD%C3%C0%E5%B1%E2&sc=1&gyear=2025&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "src_pit": "http://www.alb.or.kr/s/stand_pit/index.php?id=stats&league=%BD%C3%C0%E5%B1%E2&sc=1&gyear=2025&order=era&sort=asc&mode=total&team=%B4%EB%B4%D9%B3%AA%B4%D9",
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -3153,31 +3205,6 @@
        "SLG": 0.526,
        "OBP": 0.591,
        "OPS": 1.117
-      },
-      {
-       "name": "김상배",
-       "no": "10",
-       "AVG": 0.516,
-       "G": 11,
-       "PA": 37,
-       "AB": 31,
-       "H": 16,
-       "2B": 5,
-       "3B": 0,
-       "HR": 2,
-       "RBI": 11,
-       "R": 15,
-       "SB": 3,
-       "BB": 6,
-       "HBP": 0,
-       "SO": 2,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 2,
-       "SLG": 0.871,
-       "OBP": 0.595,
-       "OPS": 1.466
       },
       {
        "name": "장영호",
@@ -3327,26 +3354,6 @@
        "HLD": 0
       },
       {
-       "name": "김상배",
-       "no": "10",
-       "ERA": 1.5,
-       "G": 7,
-       "W": 2,
-       "L": 1,
-       "TBF": 48,
-       "NP": 0,
-       "SV": 0,
-       "IP": "9 1/3",
-       "H": 12,
-       "HR": 0,
-       "BB": 5,
-       "HBP": 0,
-       "SO": 7,
-       "R": 13,
-       "ER": 2,
-       "HLD": 0
-      },
-      {
        "name": "임동근",
        "no": "69",
        "ERA": 5.5,
@@ -3368,13 +3375,203 @@
       }
      ],
      "src_bat": "https://unique-play.com/league/3",
-     "src_pit": "https://unique-play.com/league/3"
+     "src_pit": "https://unique-play.com/league/3",
+     "from": "up"
     }
    ],
+   "roster": {
+    "김세학": {
+     "no": "0",
+     "pos": "내야수",
+     "role": "감독"
+    },
+    "박지훈": {
+     "no": "1",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "김상배": {
+     "no": "10",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "김윤천": {
+     "no": "12",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "차봉근": {
+     "no": "18",
+     "pos": "포수",
+     "role": "선수"
+    },
+    "김기수": {
+     "no": "19",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "임윤복": {
+     "no": "22",
+     "pos": "투수",
+     "role": "선수"
+    },
+    "한건우": {
+     "no": "24",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "윤희성": {
+     "no": "28",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "김재상": {
+     "no": "29",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "임휘주": {
+     "no": "3",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "반성호": {
+     "no": "36",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "전수환": {
+     "no": "37",
+     "pos": "외야수",
+     "role": "총무"
+    },
+    "엄도균": {
+     "no": "41",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "전홍석": {
+     "no": "44",
+     "pos": "",
+     "role": "선수"
+    },
+    "김훈": {
+     "no": "44",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "윤세환": {
+     "no": "47",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "이평화": {
+     "no": "48",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "오영석": {
+     "no": "50",
+     "pos": "포수",
+     "role": "선수"
+    },
+    "장영호": {
+     "no": "50",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "조영주": {
+     "no": "53",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "박명일": {
+     "no": "56",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "김효진": {
+     "no": "6",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "장성민": {
+     "no": "63",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "이태윤": {
+     "no": "65",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "안강희": {
+     "no": "65",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "임동근": {
+     "no": "69",
+     "pos": "투수",
+     "role": "단장"
+    },
+    "최희섭": {
+     "no": "7",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "신봉수": {
+     "no": "70",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "이상필": {
+     "no": "77",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "신동준": {
+     "no": "8",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "최진선": {
+     "no": "82",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "김민식": {
+     "no": "85",
+     "pos": "포수",
+     "role": "선수"
+    },
+    "최영재": {
+     "no": "9",
+     "pos": "외야수",
+     "role": "선수"
+    },
+    "김덕진": {
+     "no": "90",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "이환철": {
+     "no": "90",
+     "pos": "내야수",
+     "role": "선수"
+    },
+    "권준희": {
+     "no": "94",
+     "pos": "내야수",
+     "role": "선수"
+    }
+   },
+   "rosterUrl": "http://www.alb.or.kr/s/teams/index.php?id=teams_players&sc=1&team=%B4%EB%B4%D9%B3%AA%B4%D9&order=xb&gyear=2026",
+   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9",
    "teamLinks": [
     {
-     "label": "안양리그 (ALB) · 수원베이스볼리그",
-     "url": null
+     "label": "안양리그 (ALB)",
+     "url": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
     },
     {
      "label": "유니크플레이 · 수원베이스볼리그",
@@ -3951,7 +4148,8 @@
       "D",
       "L",
       "PCT"
-     ]
+     ],
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -4009,11 +4207,11 @@
          "section": "W. 서부 지구",
          "rank": 1,
          "team": "과천아리즈",
-         "G": 4,
+         "G": 5,
          "W": 4,
-         "L": 0,
+         "L": 1,
          "D": 0,
-         "PCT": 1.0,
+         "PCT": 0.8,
          "mine": false
         },
         {
@@ -4151,8 +4349,8 @@
          "section": "E. 동부 지구",
          "rank": 1,
          "team": "빈티지야구단",
-         "G": 4,
-         "W": 4,
+         "G": 5,
+         "W": 5,
          "L": 0,
          "D": 0,
          "PCT": 1.0,
@@ -4244,11 +4442,11 @@
          "section": "E. 동부 지구",
          "rank": 1,
          "team": "SBC안양 - F",
-         "G": 3,
+         "G": 4,
          "W": 3,
-         "L": 0,
+         "L": 1,
          "D": 0,
-         "PCT": 1.0,
+         "PCT": 0.75,
          "mine": false
         },
         {
@@ -4288,8 +4486,8 @@
          "section": "W. 서부 지구",
          "rank": 1,
          "team": "한솔 - F",
-         "G": 3,
-         "W": 3,
+         "G": 4,
+         "W": 4,
          "L": 0,
          "D": 0,
          "PCT": 1.0,
@@ -4429,8 +4627,8 @@
        "section": "E. 동부 지구",
        "rank": 1,
        "team": "빈티지야구단",
-       "G": 4,
-       "W": 4,
+       "G": 5,
+       "W": 5,
        "L": 0,
        "D": 0,
        "PCT": 1.0,
@@ -4522,7 +4720,8 @@
       "D",
       "L",
       "PCT"
-     ]
+     ],
+     "from": "alb"
     },
     {
      "season": 2026,
@@ -4640,7 +4839,8 @@
       "PCT",
       "RS",
       "RA"
-     ]
+     ],
+     "from": "up"
     },
     {
      "season": 2025,
@@ -5189,7 +5389,8 @@
       "D",
       "L",
       "PCT"
-     ]
+     ],
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -5738,7 +5939,8 @@
       "D",
       "L",
       "PCT"
-     ]
+     ],
+     "from": "alb"
     },
     {
      "season": 2025,
@@ -5898,10 +6100,11 @@
       "PCT",
       "RS",
       "RA"
-     ]
+     ],
+     "from": "up"
     }
    ],
-   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+   "albUpdated": "2026-12-15 09:34"
   },
   {
    "id": "edge",
@@ -8045,22 +8248,6 @@
       {
        "section": "",
        "rank": 2,
-       "team": "SF Baseball club",
-       "mine": false,
-       "PTS": 31,
-       "G": 14,
-       "W": 10,
-       "L": 3,
-       "D": 1,
-       "RS": 125,
-       "RA": 74,
-       "L10": "8승 0무 2패",
-       "STRK": "4승",
-       "PCT": 0.769
-      },
-      {
-       "section": "",
-       "rank": 3,
        "team": "볼릭스",
        "mine": false,
        "PTS": 31,
@@ -8072,6 +8259,22 @@
        "RA": 64,
        "L10": "7승 1무 2패",
        "STRK": "3승",
+       "PCT": 0.769
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "SF Baseball club",
+       "mine": false,
+       "PTS": 31,
+       "G": 14,
+       "W": 10,
+       "L": 3,
+       "D": 1,
+       "RS": 125,
+       "RA": 74,
+       "L10": "8승 0무 2패",
+       "STRK": "4승",
        "PCT": 0.769
       },
       {
@@ -8125,22 +8328,6 @@
       {
        "section": "",
        "rank": 7,
-       "team": "두루브라더스",
-       "mine": false,
-       "PTS": 24,
-       "G": 14,
-       "W": 8,
-       "L": 6,
-       "D": 0,
-       "RS": 113,
-       "RA": 98,
-       "L10": "5승 0무 5패",
-       "STRK": "1승",
-       "PCT": 0.571
-      },
-      {
-       "section": "",
-       "rank": 7,
        "team": "유한다이노서",
        "mine": false,
        "PTS": 24,
@@ -8152,6 +8339,22 @@
        "RA": 100,
        "L10": "5승 0무 5패",
        "STRK": "1패",
+       "PCT": 0.571
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "두루브라더스",
+       "mine": false,
+       "PTS": 24,
+       "G": 14,
+       "W": 8,
+       "L": 6,
+       "D": 0,
+       "RS": 113,
+       "RA": 98,
+       "L10": "5승 0무 5패",
+       "STRK": "1승",
        "PCT": 0.571
       },
       {
@@ -12410,9 +12613,5 @@
    "teamUrl": "https://www.shbaseball.co.kr/teamPage/main/getMain.hs?teamSeq=453"
   }
  ],
- "errors": [
-  "대다나다 선수명단: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "대다나다: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "대다나다: 새 기록을 읽지 못해 이전 기록 유지 (2026 경기기록, 2025 경기기록, 2026 선수기록, 2025 선수기록, 2026 팀 순위, 2025 팀 순위)"
- ]
+ "errors": []
 }

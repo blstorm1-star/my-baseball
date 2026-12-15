@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="야구 기록실">
-<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-15 09:23)">
-<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-15 09:23)">
+<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-15 09:34)">
+<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-15 09:34)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>야구 기록실</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -214,7 +214,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=89edd0cfbb"></script>
+<script src="data.js?v=017df1c999"></script>
 <script>
 let D = window.BASEBALL_DATA;
 const store = {
@@ -319,7 +319,8 @@ function renderDetail() {
   $("#detail").innerHTML = `
     <div class="teamhead"><h2>${(LOGOS[t.id]||{}).emblem ? `<img src="${LOGOS[t.id].emblem}" alt="">` : ""}${esc(t.name)} <span class="badge">${state.season} 시즌</span></h2>
       <div class="links">${(t.teamLinks && t.teamLinks.length ? t.teamLinks : [{label: "원본 팀 페이지", url: t.teamUrl}])
-        .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t.teamLinks && t.teamLinks.length > 1 ? l.label : "원본 팀 페이지")} ↗</a>`).join("")}</div></div>
+        .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t.teamLinks && t.teamLinks.length > 1 ? l.label : "원본 팀 페이지")} ↗</a>`).join("")}${t.albUpdated
+          ? `<span class="muted" style="margin-left:12px">안양리그 기록 ${esc(t.albUpdated)} 기준</span>` : ""}</div></div>
     <div class="tabs">${tabs.map(([k,l]) => `<button class="tab ${state.tab===k?"active":""}" data-k="${k}">${l}</button>`).join("")}</div>
     <div class="body" id="tabbody"></div>`;
   document.querySelectorAll(".tab").forEach(b => b.onclick = () => { state.tab = b.dataset.k; renderDetail(); });
@@ -564,7 +565,7 @@ $("#upbtn").onclick = () => {
 
 // data.js 가 있으면 그대로, 없으면(온라인 게시본) data.json 을 불러온다.
 if (D) init();
-else fetch("data.json?v=89edd0cfbb").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
+else fetch("data.json?v=017df1c999").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
 </script>
 
 </body>
