@@ -1523,6 +1523,21 @@
    {
     "label": "유니크플레이 · 수원베이스볼리그",
     "url": "https://unique-play.com/league/3"
+   },
+   {
+    "label": "유니크플레이 · 의왕리그",
+    "url": "https://unique-play.com/league/39"
+   }
+  ]
+ },
+ "3669": {
+  "games": [],
+  "stats": [],
+  "standings": [],
+  "teamLinks": [
+   {
+    "label": "유니크플레이 · 의왕리그",
+    "url": "https://unique-play.com/league/39"
    }
   ]
  }
