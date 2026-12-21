@@ -1031,6 +1031,14 @@ def main():
             data["albUpdated"] = p.get("albUpdated")
             if not IN_ACTIONS:
                 errors.append(f"{t['name']}: 안양리그 사이트에 접속할 수 없어 지난 기록을 보여줍니다")
+        elif t["site"] == "unique-play":
+            # 유니크플레이(수원베이스볼리그 등) 만 쓰는 팀: config 의 extra 항목에서 가져온다
+            data = {"games": [], "stats": [], "standings": [], "teamLinks": []}
+            for ex in up_extra(t, seasons):
+                for k in ("games", "stats", "standings", "teamLinks"):
+                    data[k] += ex.get(k) or []
+            if data["teamLinks"]:
+                data["teamUrl"] = data["teamLinks"][0]["url"]
         else:
             try:
                 data = alb_team(t, seasons) if t["site"] == "alb" else sh_team(t, seasons)

@@ -48,7 +48,7 @@
   .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   select, input[type=search] { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
 
-  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 26px; }
+  .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 26px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); cursor: pointer; transition: border-color .15s; position: relative; overflow: hidden; }
   .card:hover, .card.active { border-color: var(--tc); }
   /* 선택된 팀 카드: 검은 테두리로 통일 */
@@ -157,7 +157,8 @@
   .dlgbtns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
   .dlgbtns button { font: inherit; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
   .dlgbtns .primary { background: var(--royal); color: #fff; border-color: transparent; }
-  @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
+  @media (max-width: 1100px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { .wrap { padding-block: 18px 40px; } header.top h1 { font-size: 22px; } th, td { padding: 7px 8px; font-size: 13px; } }
 </style>
 <div class="wrap">
@@ -211,10 +212,11 @@ const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
 };
-const COLORS = { daedanada: "#0b1a47", edge: "#d9a404", bohemian: "#c8102e" };
+const COLORS = { daedanada: "#0b1a47", daedanada_weekday: "#0b1a47", edge: "#d9a404", bohemian: "#c8102e" };
 // 팀별 로고 (img/ 폴더). 대다나다는 유니폼 디자인 카드로 보여준다.
 const LOGOS = { daedanada: { wordmark: "img/daedanada-wordmark.png", champ: "img/daedanada-champions.png",
                              emblem: "img/daedanada-emblem.png", cls: "uni" },
+                daedanada_weekday: { emblem: "img/daedanada-emblem.png", cls: "uni" },
                 edge:      { emblem: "img/edge-logo.png", cls: "yel", tile: true },
                 bohemian:  { emblem: "img/bohemian-logo.png", cls: "red", tile: true } };
 const state = { season: null, team: null, tab: "games", comp: null, sort: {}, me: "" };

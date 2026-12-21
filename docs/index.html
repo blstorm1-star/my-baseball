@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="야구 기록실">
-<meta property="og:description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-20 21:42)">
-<meta name="description" content="대다나다 · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-20 21:42)">
+<meta property="og:description" content="대다나다 · 대다나다(평일) · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-21 11:04)">
+<meta name="description" content="대다나다 · 대다나다(평일) · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-21 11:04)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>야구 기록실</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -55,7 +55,7 @@
   .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   select, input[type=search] { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
 
-  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 26px; }
+  .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 26px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); cursor: pointer; transition: border-color .15s; position: relative; overflow: hidden; }
   .card:hover, .card.active { border-color: var(--tc); }
   /* 선택된 팀 카드: 검은 테두리로 통일 */
@@ -164,7 +164,8 @@
   .dlgbtns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
   .dlgbtns button { font: inherit; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
   .dlgbtns .primary { background: var(--royal); color: #fff; border-color: transparent; }
-  @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
+  @media (max-width: 1100px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { .wrap { padding-block: 18px 40px; } header.top h1 { font-size: 22px; } th, td { padding: 7px 8px; font-size: 13px; } }
 </style>
 </head>
@@ -214,17 +215,18 @@
   </footer>
 </div>
 
-<script src="data.js?v=91ae2c689a"></script>
+<script src="data.js?v=a03b1f43dc"></script>
 <script>
 let D = window.BASEBALL_DATA;
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
 };
-const COLORS = { daedanada: "#0b1a47", edge: "#d9a404", bohemian: "#c8102e" };
+const COLORS = { daedanada: "#0b1a47", daedanada_weekday: "#0b1a47", edge: "#d9a404", bohemian: "#c8102e" };
 // 팀별 로고 (img/ 폴더). 대다나다는 유니폼 디자인 카드로 보여준다.
 const LOGOS = { daedanada: { wordmark: "img/daedanada-wordmark.png?v=0f41739d", champ: "img/daedanada-champions.png?v=570cc740",
                              emblem: "img/daedanada-emblem.png?v=d07e5aac", cls: "uni" },
+                daedanada_weekday: { emblem: "img/daedanada-emblem.png?v=d07e5aac", cls: "uni" },
                 edge:      { emblem: "img/edge-logo.png?v=1d8ed71a", cls: "yel", tile: true },
                 bohemian:  { emblem: "img/bohemian-logo.png?v=dcd24665", cls: "red", tile: true } };
 const state = { season: null, team: null, tab: "games", comp: null, sort: {}, me: "" };
@@ -565,7 +567,7 @@ $("#upbtn").onclick = () => {
 
 // data.js 가 있으면 그대로, 없으면(온라인 게시본) data.json 을 불러온다.
 if (D) init();
-else fetch("data.json?v=91ae2c689a").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
+else fetch("data.json?v=a03b1f43dc").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
 </script>
 
 </body>

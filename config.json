@@ -10,14 +10,21 @@
       "id": "daedanada",
       "name": "대다나다",
       "site": "alb",
-      "league": "안양리그 (ALB) · 수원베이스볼리그",
-      "division": "일요리그 · 평일야간",
+      "league": "안양리그 (ALB)",
+      "division": "일요리그",
       "sc": 1,
       "competitions": [
         "연합회장기",
         "시장기",
         "플레이오프"
-      ],
+      ]
+    },
+    {
+      "id": "daedanada_weekday",
+      "name": "대다나다(평일)",
+      "site": "unique-play",
+      "league": "수원베이스볼리그",
+      "division": "평일야간",
       "extra": [
         {
           "site": "unique-play",
