@@ -2,6 +2,7 @@
   "owner": "야구 기록실",
   "myName": "",
   "seasons": [
+    2027,
     2026,
     2025
   ],
@@ -31,9 +32,21 @@
           "teamId": 132,
           "leagueId": 3,
           "label": "유니크플레이 · 수원베이스볼리그",
-          "url": "https://unique-play.com/league/3"
+          "url": "https://unique-play.com/league/3",
+          "links": [
+            {
+              "label": "유니크플레이 · 의왕리그",
+              "url": "https://unique-play.com/league/39"
+            }
+          ]
         }
-      ]
+      ],
+      "seasonInfo": {
+        "2027": {
+          "league": "의왕리그",
+          "division": "평일야간리그 B조"
+        }
+      }
     },
     {
       "id": "edge",
@@ -41,7 +54,22 @@
       "site": "sh",
       "league": "소망주말리그",
       "division": "소망일요3부",
-      "teamSeq": 274
+      "teamSeq": 274,
+      "seasonInfo": {
+        "2027": {
+          "league": "의왕리그",
+          "division": "일요3부"
+        }
+      },
+      "extra": [
+        {
+          "site": "unique-play",
+          "teamId": 3669,
+          "leagueId": 39,
+          "label": "유니크플레이 · 의왕리그",
+          "url": "https://unique-play.com/league/39"
+        }
+      ]
     },
     {
       "id": "bohemian",

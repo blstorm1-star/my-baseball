@@ -578,6 +578,8 @@ def sh_sources(team):
     yield {"base": SH, "teamSeq": team["teamSeq"], "league": team.get("league", "").split(" · ")[0],
            "site": "시흥시야구소프트볼협회"}
     for x in team.get("extra", []):
+        if not x.get("base"):  # 유니크플레이 등 다른 방식 사이트는 up_extra 가 맡는다
+            continue
         yield {"base": x["base"].rstrip("/"), "teamSeq": x["teamSeq"],
                "league": x.get("league", ""), "site": x.get("site", x["base"])}
 
@@ -824,8 +826,9 @@ def up_team(tok, src, seasons):
                              "SV": r.get("save", 0), "IP": up_ip(r.get("innings")), "H": r.get("ph", 0), "HR": r.get("phr", 0),
                              "BB": (r.get("pbb") or 0) + (r.get("pibb") or 0), "HBP": r.get("phitByPitch", 0),
                              "SO": r.get("so", 0), "R": r.get("r", 0), "ER": r.get("er", 0), "HLD": r.get("hold", 0)})
+        lg_url = f"https://unique-play.com/league/{s['lg']}" if s.get("lg") else league_url  # 대회가 속한 리그 페이지
         stats.append({"season": s["year"], "comp": s["comp"], "batters": batters, "pitchers": pitchers,
-                      "src_bat": league_url, "src_pit": league_url})
+                      "src_bat": lg_url, "src_pit": lg_url})
 
         try:
             rule = (up_get(tok, f"/rules?seasonId={s['sid']}") or {}).get("rankingMethod") or "승률제"
@@ -841,10 +844,10 @@ def up_team(tok, src, seasons):
                  for i, t in enumerate(rk)]
         mine = next((r for r in srows if r["mine"]), None)
         standings.append({"season": s["year"], "comp": s["comp"], "group": "", "groups": [], "rows": srows,
-                          "myRank": f"{mine['rank']}위" if mine else "", "src": league_url,
+                          "myRank": f"{mine['rank']}위" if mine else "", "src": lg_url,
                           "cols": (["PTS"] if rule == "승점제" else []) + ["G", "W", "D", "L", "PCT", "RS", "RA"]})
     return {"games": games, "stats": stats, "standings": standings,
-            "teamLinks": [{"label": src.get("label", "유니크플레이"), "url": league_url}]}
+            "teamLinks": [{"label": src.get("label", "유니크플레이"), "url": league_url}] + list(src.get("links") or [])}
 
 
 def up_extra(team, seasons):
@@ -871,7 +874,10 @@ def up_extra(team, seasons):
                 log(f"  유니크플레이 {src.get('label')}: 경기 {len(data['games'])}")
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{team['name']} 유니크플레이: {e}")
-        out.append(data or cache.get(key))
+        data = data or cache.get(key)
+        if data:  # 링크는 항상 config 기준 (저장된 기록을 쓸 때도)
+            data = {**data, "teamLinks": [{"label": src.get("label", "유니크플레이"), "url": src.get("url", "https://unique-play.com/league")}] + list(src.get("links") or [])}
+        out.append(data)
     if tok:
         UP_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return [d for d in out if d]
@@ -1018,7 +1024,7 @@ def main():
         prev = {}
     alb_ok = None  # 안양리그 사이트에 접속되는지 (한 번만 확인)
     for t in cfg["teams"]:
-        base = {k: t.get(k) for k in ("id", "name", "site", "league", "division")}
+        base = {k: t.get(k) for k in ("id", "name", "site", "league", "division", "seasonInfo") if t.get(k) is not None}
         p = prev.get(t["id"]) or {}
         if t["site"] == "alb" and alb_ok is None:
             alb_ok = alb_reachable()
@@ -1047,10 +1053,11 @@ def main():
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{t['name']}: {e}")
                 data = {"games": [], "stats": []}
-        if t["site"] == "alb":
+        if t["site"] != "unique-play":
+            # 다른 리그 사이트를 쓰는 팀도 유니크플레이 리그(예: Edge 의 2027 의왕리그)를 config 의 extra 로 더한다
             for k in ("games", "stats", "standings"):
                 for x in data.get(k) or []:
-                    x["from"] = "alb"
+                    x["from"] = "alb" if t["site"] == "alb" else t["site"]
             for ex in up_extra(t, seasons):
                 for k in ("games", "stats", "standings"):
                     for x in ex.get(k) or []:

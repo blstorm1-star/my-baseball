@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="야구 기록실">
-<meta property="og:description" content="대다나다 · 대다나다(평일) · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-21 11:04)">
-<meta name="description" content="대다나다 · 대다나다(평일) · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-21 11:04)">
+<meta property="og:description" content="대다나다 · 대다나다(평일) · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-21 17:38)">
+<meta name="description" content="대다나다 · 대다나다(평일) · Edge · 보헤미안피닉스 경기기록·선수기록 (업데이트 2026-12-21 17:38)">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>야구 기록실</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -215,7 +215,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=a03b1f43dc"></script>
+<script src="data.js?v=9a972486a6"></script>
 <script>
 let D = window.BASEBALL_DATA;
 const store = {
@@ -268,7 +268,9 @@ function init() {
   state.me = store.get("bb-me") || D.myName || "";
   $("#me").value = state.me;
   $("#season").innerHTML = D.seasons.map(s => `<option>${s}</option>`).join("");
-  state.season = D.seasons[0];
+  // 기본 시즌: 끝난 경기가 있는 가장 최근 시즌 (새 시즌은 첫 경기가 끝나면 자동으로 보여준다)
+  state.season = D.seasons.find(s => D.teams.some(t => t.games.some(g => g.season === s && g.result && g.result !== "예정"))) || D.seasons[0];
+  $("#season").value = state.season;
   state.team = D.teams[0].id;
   if (D.errors && D.errors.length)
     $("#errors").innerHTML = `<div class="err">일부 리그 사이트에서 새 기록을 읽지 못해, 마지막으로 확인된 기록을 보여줍니다:${D.errors.map(esc).join(" / ")}</div>`;
@@ -278,6 +280,8 @@ function init() {
 }
 
 function render() { renderCards(); renderDetail(); }
+// 시즌별 리그·부 (config 의 seasonInfo, 없으면 기본값)
+function lgInfo(t) { return { ...t, ...((t.seasonInfo || {})[state.season] || {}) }; }
 
 // 다음 경기: 모든 시즌 중 오늘 이후의 '예정' 경기 가운데 가장 가까운 것
 function nextGame(t) {
@@ -298,7 +302,7 @@ function renderCards() {
     const lg = LOGOS[t.id] || {};
     return `<div class="card ${lg.cls || ""} ${t.id === state.team ? "active" : ""}" style="--tc:${COLORS[t.id]||"#1b439a"}" data-id="${t.id}">
       ${lg.emblem ? `<img class="champ${lg.tile ? " tile" : ""}" src="${lg.emblem}" alt="">` : ""}
-      <div class="lg">${esc(t.league)} · ${esc(t.division)}</div>
+      <div class="lg">${esc(lgInfo(t).league)} · ${esc(lgInfo(t).division)}</div>
       <h2>${esc(t.name)}</h2>
       <div class="rec"><b>${r.w}승 ${r.l}패${r.d ? " " + r.d + "무" : ""}</b>
         <span>승률 ${r.pct.toFixed(3).replace(/^0/,"")} · 득 ${r.rf} / 실 ${r.ra}</span></div>
@@ -567,7 +571,7 @@ $("#upbtn").onclick = () => {
 
 // data.js 가 있으면 그대로, 없으면(온라인 게시본) data.json 을 불러온다.
 if (D) init();
-else fetch("data.json?v=a03b1f43dc").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
+else fetch("data.json?v=9a972486a6").then(r => r.json()).then(j => { D = j; init(); }).catch(() => init());
 </script>
 
 </body>

@@ -1,8 +1,9 @@
 {
  "owner": "야구 기록실",
  "myName": "",
- "updated": "2026-12-21 11:04",
+ "updated": "2026-12-21 17:38",
  "seasons": [
+  2027,
   2026,
   2025
  ],
@@ -2394,11 +2395,11 @@
     }
    },
    "rosterUrl": "http://www.alb.or.kr/s/teams/index.php?id=teams_players&sc=1&team=%B4%EB%B4%D9%B3%AA%B4%D9&order=xb&gyear=2026",
-   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9",
+   "teamUrl": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2027&team=%B4%EB%B4%D9%B3%AA%B4%D9",
    "teamLinks": [
     {
      "label": "안양리그 (ALB)",
-     "url": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2026&team=%B4%EB%B4%D9%B3%AA%B4%D9"
+     "url": "http://www.alb.or.kr/s/team_stats/index.php?id=stats&sc=1&gyear=2027&team=%B4%EB%B4%D9%B3%AA%B4%D9"
     }
    ],
    "standings": [
@@ -4647,7 +4648,7 @@
      "from": "alb"
     }
    ],
-   "albUpdated": "2026-12-21 11:04"
+   "albUpdated": "2026-12-21 17:38"
   },
   {
    "id": "daedanada_weekday",
@@ -4655,6 +4656,12 @@
    "site": "unique-play",
    "league": "수원베이스볼리그",
    "division": "평일야간",
+   "seasonInfo": {
+    "2027": {
+     "league": "의왕리그",
+     "division": "평일야간리그 B조"
+    }
+   },
    "games": [
     {
      "season": 2026,
@@ -5048,326 +5055,6 @@
     }
    ],
    "stats": [
-    {
-     "season": 2025,
-     "comp": "수원베이스볼리그 / 평일야간 금성조",
-     "batters": [
-      {
-       "name": "차봉근",
-       "no": "18",
-       "AVG": 0.636,
-       "G": 5,
-       "PA": 15,
-       "AB": 11,
-       "H": 7,
-       "2B": 0,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 2,
-       "R": 4,
-       "SB": 2,
-       "BB": 3,
-       "HBP": 1,
-       "SO": 2,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.636,
-       "OBP": 0.733,
-       "OPS": 1.369
-      },
-      {
-       "name": "김세학",
-       "no": "0",
-       "AVG": 0.593,
-       "G": 10,
-       "PA": 36,
-       "AB": 27,
-       "H": 16,
-       "2B": 6,
-       "3B": 0,
-       "HR": 1,
-       "RBI": 11,
-       "R": 17,
-       "SB": 7,
-       "BB": 7,
-       "HBP": 2,
-       "SO": 1,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.926,
-       "OBP": 0.694,
-       "OPS": 1.62
-      },
-      {
-       "name": "반성호",
-       "no": "36",
-       "AVG": 0.577,
-       "G": 11,
-       "PA": 32,
-       "AB": 26,
-       "H": 15,
-       "2B": 3,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 5,
-       "R": 5,
-       "SB": 0,
-       "BB": 4,
-       "HBP": 1,
-       "SO": 5,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 1,
-       "GDP": 0,
-       "SLG": 0.692,
-       "OBP": 0.625,
-       "OPS": 1.317
-      },
-      {
-       "name": "이태윤",
-       "no": "1",
-       "AVG": 0.526,
-       "G": 9,
-       "PA": 22,
-       "AB": 19,
-       "H": 10,
-       "2B": 0,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 7,
-       "R": 3,
-       "SB": 0,
-       "BB": 2,
-       "HBP": 1,
-       "SO": 2,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.526,
-       "OBP": 0.591,
-       "OPS": 1.117
-      },
-      {
-       "name": "김상배",
-       "no": "10",
-       "AVG": 0.516,
-       "G": 11,
-       "PA": 37,
-       "AB": 31,
-       "H": 16,
-       "2B": 5,
-       "3B": 0,
-       "HR": 2,
-       "RBI": 11,
-       "R": 15,
-       "SB": 3,
-       "BB": 6,
-       "HBP": 0,
-       "SO": 2,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 2,
-       "SLG": 0.871,
-       "OBP": 0.595,
-       "OPS": 1.466
-      },
-      {
-       "name": "장영호",
-       "no": "65",
-       "AVG": 0.5,
-       "G": 7,
-       "PA": 23,
-       "AB": 16,
-       "H": 8,
-       "2B": 1,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 6,
-       "R": 4,
-       "SB": 5,
-       "BB": 6,
-       "HBP": 1,
-       "SO": 3,
-       "CS": 1,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.562,
-       "OBP": 0.652,
-       "OPS": 1.215
-      },
-      {
-       "name": "임동근",
-       "no": "69",
-       "AVG": 0.478,
-       "G": 11,
-       "PA": 35,
-       "AB": 23,
-       "H": 11,
-       "2B": 2,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 6,
-       "R": 14,
-       "SB": 5,
-       "BB": 10,
-       "HBP": 1,
-       "SO": 8,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 1,
-       "GDP": 0,
-       "SLG": 0.565,
-       "OBP": 0.629,
-       "OPS": 1.194
-      },
-      {
-       "name": "정용",
-       "no": "44",
-       "AVG": 0.471,
-       "G": 8,
-       "PA": 22,
-       "AB": 17,
-       "H": 8,
-       "2B": 0,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 1,
-       "R": 9,
-       "SB": 1,
-       "BB": 4,
-       "HBP": 1,
-       "SO": 2,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 0,
-       "GDP": 0,
-       "SLG": 0.471,
-       "OBP": 0.591,
-       "OPS": 1.062
-      },
-      {
-       "name": "전수환",
-       "no": "37",
-       "AVG": 0.423,
-       "G": 11,
-       "PA": 31,
-       "AB": 26,
-       "H": 11,
-       "2B": 1,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 8,
-       "R": 5,
-       "SB": 7,
-       "BB": 2,
-       "HBP": 2,
-       "SO": 7,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 1,
-       "GDP": 0,
-       "SLG": 0.462,
-       "OBP": 0.484,
-       "OPS": 0.946
-      },
-      {
-       "name": "신동준",
-       "no": "8",
-       "AVG": 0.333,
-       "G": 8,
-       "PA": 27,
-       "AB": 21,
-       "H": 7,
-       "2B": 3,
-       "3B": 0,
-       "HR": 0,
-       "RBI": 9,
-       "R": 8,
-       "SB": 4,
-       "BB": 4,
-       "HBP": 1,
-       "SO": 7,
-       "CS": 0,
-       "SAC": 0,
-       "SF": 1,
-       "GDP": 0,
-       "SLG": 0.476,
-       "OBP": 0.444,
-       "OPS": 0.92
-      }
-     ],
-     "pitchers": [
-      {
-       "name": "반성호",
-       "no": "36",
-       "ERA": 4.04,
-       "G": 3,
-       "W": 2,
-       "L": 0,
-       "TBF": 42,
-       "NP": 0,
-       "SV": 0,
-       "IP": "8 2/3",
-       "H": 11,
-       "HR": 1,
-       "BB": 7,
-       "HBP": 0,
-       "SO": 3,
-       "R": 10,
-       "ER": 5,
-       "HLD": 0
-      },
-      {
-       "name": "김상배",
-       "no": "10",
-       "ERA": 1.5,
-       "G": 7,
-       "W": 2,
-       "L": 1,
-       "TBF": 48,
-       "NP": 0,
-       "SV": 0,
-       "IP": "9 1/3",
-       "H": 12,
-       "HR": 0,
-       "BB": 5,
-       "HBP": 0,
-       "SO": 7,
-       "R": 13,
-       "ER": 2,
-       "HLD": 0
-      },
-      {
-       "name": "임동근",
-       "no": "69",
-       "ERA": 5.5,
-       "G": 5,
-       "W": 1,
-       "L": 1,
-       "TBF": 85,
-       "NP": 0,
-       "SV": 0,
-       "IP": "14",
-       "H": 18,
-       "HR": 1,
-       "BB": 17,
-       "HBP": 3,
-       "SO": 26,
-       "R": 21,
-       "ER": 11,
-       "HLD": 0
-      }
-     ],
-     "src_bat": "https://unique-play.com/league/3",
-     "src_pit": "https://unique-play.com/league/3"
-    },
     {
      "season": 2026,
      "comp": "수원베이스볼리그 / 평일 최강리그",
@@ -5892,9 +5579,447 @@
      ],
      "src_bat": "https://unique-play.com/league/3",
      "src_pit": "https://unique-play.com/league/3"
+    },
+    {
+     "season": 2025,
+     "comp": "수원베이스볼리그 / 평일야간 금성조",
+     "batters": [
+      {
+       "name": "차봉근",
+       "no": "18",
+       "AVG": 0.636,
+       "G": 5,
+       "PA": 15,
+       "AB": 11,
+       "H": 7,
+       "2B": 0,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 2,
+       "R": 4,
+       "SB": 2,
+       "BB": 3,
+       "HBP": 1,
+       "SO": 2,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.636,
+       "OBP": 0.733,
+       "OPS": 1.369
+      },
+      {
+       "name": "김세학",
+       "no": "0",
+       "AVG": 0.593,
+       "G": 10,
+       "PA": 36,
+       "AB": 27,
+       "H": 16,
+       "2B": 6,
+       "3B": 0,
+       "HR": 1,
+       "RBI": 11,
+       "R": 17,
+       "SB": 7,
+       "BB": 7,
+       "HBP": 2,
+       "SO": 1,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.926,
+       "OBP": 0.694,
+       "OPS": 1.62
+      },
+      {
+       "name": "반성호",
+       "no": "36",
+       "AVG": 0.577,
+       "G": 11,
+       "PA": 32,
+       "AB": 26,
+       "H": 15,
+       "2B": 3,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 5,
+       "R": 5,
+       "SB": 0,
+       "BB": 4,
+       "HBP": 1,
+       "SO": 5,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 1,
+       "GDP": 0,
+       "SLG": 0.692,
+       "OBP": 0.625,
+       "OPS": 1.317
+      },
+      {
+       "name": "이태윤",
+       "no": "1",
+       "AVG": 0.526,
+       "G": 9,
+       "PA": 22,
+       "AB": 19,
+       "H": 10,
+       "2B": 0,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 7,
+       "R": 3,
+       "SB": 0,
+       "BB": 2,
+       "HBP": 1,
+       "SO": 2,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.526,
+       "OBP": 0.591,
+       "OPS": 1.117
+      },
+      {
+       "name": "김상배",
+       "no": "10",
+       "AVG": 0.516,
+       "G": 11,
+       "PA": 37,
+       "AB": 31,
+       "H": 16,
+       "2B": 5,
+       "3B": 0,
+       "HR": 2,
+       "RBI": 11,
+       "R": 15,
+       "SB": 3,
+       "BB": 6,
+       "HBP": 0,
+       "SO": 2,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 2,
+       "SLG": 0.871,
+       "OBP": 0.595,
+       "OPS": 1.466
+      },
+      {
+       "name": "장영호",
+       "no": "65",
+       "AVG": 0.5,
+       "G": 7,
+       "PA": 23,
+       "AB": 16,
+       "H": 8,
+       "2B": 1,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 6,
+       "R": 4,
+       "SB": 5,
+       "BB": 6,
+       "HBP": 1,
+       "SO": 3,
+       "CS": 1,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.562,
+       "OBP": 0.652,
+       "OPS": 1.215
+      },
+      {
+       "name": "임동근",
+       "no": "69",
+       "AVG": 0.478,
+       "G": 11,
+       "PA": 35,
+       "AB": 23,
+       "H": 11,
+       "2B": 2,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 6,
+       "R": 14,
+       "SB": 5,
+       "BB": 10,
+       "HBP": 1,
+       "SO": 8,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 1,
+       "GDP": 0,
+       "SLG": 0.565,
+       "OBP": 0.629,
+       "OPS": 1.194
+      },
+      {
+       "name": "정용",
+       "no": "44",
+       "AVG": 0.471,
+       "G": 8,
+       "PA": 22,
+       "AB": 17,
+       "H": 8,
+       "2B": 0,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 1,
+       "R": 9,
+       "SB": 1,
+       "BB": 4,
+       "HBP": 1,
+       "SO": 2,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 0,
+       "GDP": 0,
+       "SLG": 0.471,
+       "OBP": 0.591,
+       "OPS": 1.062
+      },
+      {
+       "name": "전수환",
+       "no": "37",
+       "AVG": 0.423,
+       "G": 11,
+       "PA": 31,
+       "AB": 26,
+       "H": 11,
+       "2B": 1,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 8,
+       "R": 5,
+       "SB": 7,
+       "BB": 2,
+       "HBP": 2,
+       "SO": 7,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 1,
+       "GDP": 0,
+       "SLG": 0.462,
+       "OBP": 0.484,
+       "OPS": 0.946
+      },
+      {
+       "name": "신동준",
+       "no": "8",
+       "AVG": 0.333,
+       "G": 8,
+       "PA": 27,
+       "AB": 21,
+       "H": 7,
+       "2B": 3,
+       "3B": 0,
+       "HR": 0,
+       "RBI": 9,
+       "R": 8,
+       "SB": 4,
+       "BB": 4,
+       "HBP": 1,
+       "SO": 7,
+       "CS": 0,
+       "SAC": 0,
+       "SF": 1,
+       "GDP": 0,
+       "SLG": 0.476,
+       "OBP": 0.444,
+       "OPS": 0.92
+      }
+     ],
+     "pitchers": [
+      {
+       "name": "반성호",
+       "no": "36",
+       "ERA": 4.04,
+       "G": 3,
+       "W": 2,
+       "L": 0,
+       "TBF": 42,
+       "NP": 0,
+       "SV": 0,
+       "IP": "8 2/3",
+       "H": 11,
+       "HR": 1,
+       "BB": 7,
+       "HBP": 0,
+       "SO": 3,
+       "R": 10,
+       "ER": 5,
+       "HLD": 0
+      },
+      {
+       "name": "김상배",
+       "no": "10",
+       "ERA": 1.5,
+       "G": 7,
+       "W": 2,
+       "L": 1,
+       "TBF": 48,
+       "NP": 0,
+       "SV": 0,
+       "IP": "9 1/3",
+       "H": 12,
+       "HR": 0,
+       "BB": 5,
+       "HBP": 0,
+       "SO": 7,
+       "R": 13,
+       "ER": 2,
+       "HLD": 0
+      },
+      {
+       "name": "임동근",
+       "no": "69",
+       "ERA": 5.5,
+       "G": 5,
+       "W": 1,
+       "L": 1,
+       "TBF": 85,
+       "NP": 0,
+       "SV": 0,
+       "IP": "14",
+       "H": 18,
+       "HR": 1,
+       "BB": 17,
+       "HBP": 3,
+       "SO": 26,
+       "R": 21,
+       "ER": 11,
+       "HLD": 0
+      }
+     ],
+     "src_bat": "https://unique-play.com/league/3",
+     "src_pit": "https://unique-play.com/league/3"
     }
    ],
    "standings": [
+    {
+     "season": 2026,
+     "comp": "수원베이스볼리그 / 평일 최강리그",
+     "group": "",
+     "groups": [],
+     "rows": [
+      {
+       "section": "",
+       "rank": 1,
+       "team": "ASSIBA",
+       "mine": false,
+       "PTS": 31,
+       "G": 12,
+       "W": 10,
+       "L": 1,
+       "D": 1,
+       "PCT": 0.91,
+       "RS": 173,
+       "RA": 80
+      },
+      {
+       "section": "",
+       "rank": 2,
+       "team": "SW Royals",
+       "mine": false,
+       "PTS": 28,
+       "G": 12,
+       "W": 9,
+       "L": 2,
+       "D": 1,
+       "PCT": 0.82,
+       "RS": 159,
+       "RA": 89
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "백야",
+       "mine": false,
+       "PTS": 24,
+       "G": 12,
+       "W": 8,
+       "L": 4,
+       "D": 0,
+       "PCT": 0.67,
+       "RS": 114,
+       "RA": 90
+      },
+      {
+       "section": "",
+       "rank": 4,
+       "team": "알파 브레이브스",
+       "mine": false,
+       "PTS": 20,
+       "G": 12,
+       "W": 6,
+       "L": 4,
+       "D": 2,
+       "PCT": 0.6,
+       "RS": 147,
+       "RA": 123
+      },
+      {
+       "section": "",
+       "rank": 5,
+       "team": "짱베이스볼",
+       "mine": false,
+       "PTS": 12,
+       "G": 12,
+       "W": 4,
+       "L": 8,
+       "D": 0,
+       "PCT": 0.33,
+       "RS": 130,
+       "RA": 163
+      },
+      {
+       "section": "",
+       "rank": 6,
+       "team": "대다나다 야구단 (평야)",
+       "mine": true,
+       "PTS": 6,
+       "G": 12,
+       "W": 2,
+       "L": 10,
+       "D": 0,
+       "PCT": 0.17,
+       "RS": 67,
+       "RA": 176
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "제네시스 베이스볼",
+       "mine": false,
+       "PTS": 3,
+       "G": 12,
+       "W": 1,
+       "L": 11,
+       "D": 0,
+       "PCT": 0.08,
+       "RS": 103,
+       "RA": 174
+      }
+     ],
+     "myRank": "6위",
+     "src": "https://unique-play.com/league/3",
+     "cols": [
+      "PTS",
+      "G",
+      "W",
+      "D",
+      "L",
+      "PCT",
+      "RS",
+      "RA"
+     ]
+    },
     {
      "season": 2025,
      "comp": "수원베이스볼리그 / 평일야간 금성조",
@@ -6054,130 +6179,16 @@
       "RS",
       "RA"
      ]
-    },
-    {
-     "season": 2026,
-     "comp": "수원베이스볼리그 / 평일 최강리그",
-     "group": "",
-     "groups": [],
-     "rows": [
-      {
-       "section": "",
-       "rank": 1,
-       "team": "ASSIBA",
-       "mine": false,
-       "PTS": 31,
-       "G": 12,
-       "W": 10,
-       "L": 1,
-       "D": 1,
-       "PCT": 0.91,
-       "RS": 173,
-       "RA": 80
-      },
-      {
-       "section": "",
-       "rank": 2,
-       "team": "SW Royals",
-       "mine": false,
-       "PTS": 28,
-       "G": 12,
-       "W": 9,
-       "L": 2,
-       "D": 1,
-       "PCT": 0.82,
-       "RS": 159,
-       "RA": 89
-      },
-      {
-       "section": "",
-       "rank": 3,
-       "team": "백야",
-       "mine": false,
-       "PTS": 24,
-       "G": 12,
-       "W": 8,
-       "L": 4,
-       "D": 0,
-       "PCT": 0.67,
-       "RS": 114,
-       "RA": 90
-      },
-      {
-       "section": "",
-       "rank": 4,
-       "team": "알파 브레이브스",
-       "mine": false,
-       "PTS": 20,
-       "G": 12,
-       "W": 6,
-       "L": 4,
-       "D": 2,
-       "PCT": 0.6,
-       "RS": 147,
-       "RA": 123
-      },
-      {
-       "section": "",
-       "rank": 5,
-       "team": "짱베이스볼",
-       "mine": false,
-       "PTS": 12,
-       "G": 12,
-       "W": 4,
-       "L": 8,
-       "D": 0,
-       "PCT": 0.33,
-       "RS": 130,
-       "RA": 163
-      },
-      {
-       "section": "",
-       "rank": 6,
-       "team": "대다나다 야구단 (평야)",
-       "mine": true,
-       "PTS": 6,
-       "G": 12,
-       "W": 2,
-       "L": 10,
-       "D": 0,
-       "PCT": 0.17,
-       "RS": 67,
-       "RA": 176
-      },
-      {
-       "section": "",
-       "rank": 7,
-       "team": "제네시스 베이스볼",
-       "mine": false,
-       "PTS": 3,
-       "G": 12,
-       "W": 1,
-       "L": 11,
-       "D": 0,
-       "PCT": 0.08,
-       "RS": 103,
-       "RA": 174
-      }
-     ],
-     "myRank": "6위",
-     "src": "https://unique-play.com/league/3",
-     "cols": [
-      "PTS",
-      "G",
-      "W",
-      "D",
-      "L",
-      "PCT",
-      "RS",
-      "RA"
-     ]
     }
    ],
    "teamLinks": [
     {
      "label": "유니크플레이 · 수원베이스볼리그",
      "url": "https://unique-play.com/league/3"
+    },
+    {
+     "label": "유니크플레이 · 의왕리그",
+     "url": "https://unique-play.com/league/39"
     }
    ],
    "teamUrl": "https://unique-play.com/league/3"
@@ -6188,6 +6199,12 @@
    "site": "sh",
    "league": "소망주말리그",
    "division": "소망일요3부",
+   "seasonInfo": {
+    "2027": {
+     "league": "의왕리그",
+     "division": "일요3부"
+    }
+   },
    "games": [
     {
      "season": 2026,
@@ -6202,7 +6219,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15644",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6217,7 +6235,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14238",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9494"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9494",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6232,7 +6251,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14299",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9434"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9434",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6247,7 +6267,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14295",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9379"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9379",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6262,7 +6283,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14288",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9338"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9338",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6277,7 +6299,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14286",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9323"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9323",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6292,7 +6315,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14278",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9268"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9268",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6307,7 +6331,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14266",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9183"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9183",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6322,7 +6347,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14256",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6337,7 +6363,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14244",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8894"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8894",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6352,7 +6379,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14236",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8754"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8754",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6367,7 +6395,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14228",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8627"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8627",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6382,7 +6411,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14220",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8500"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8500",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6397,7 +6427,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14212",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8368"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8368",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -6412,7 +6443,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=14206",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8391"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8391",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6427,7 +6459,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13217",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8226"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8226",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6442,7 +6475,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13329",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8049"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8049",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6457,7 +6491,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13273",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7861"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7861",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6472,7 +6507,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13214",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7803"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7803",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6487,7 +6523,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13322",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7706"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7706",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6502,7 +6539,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13213",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7650"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7650",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6517,7 +6555,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13216",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7543"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7543",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6532,7 +6571,8 @@
      "result": "무",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13215",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7507"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7507",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6547,7 +6587,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13218",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7414"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7414",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6562,7 +6603,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13231",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7389"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7389",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6577,7 +6619,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13294",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7253"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7253",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6592,7 +6635,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13259",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7060"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7060",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6607,7 +6651,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13212",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=6974"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=6974",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -6622,7 +6667,8 @@
      "result": "무",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13287",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=6909"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=6909",
+     "from": "sh"
     }
    ],
    "stats": [
@@ -6899,7 +6945,8 @@
       }
      ],
      "src_bat": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=274&searchYear=2026&searchLowerLeagueSeq=343",
-     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=274&searchYear=2026&searchLowerLeagueSeq=343"
+     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=274&searchYear=2026&searchLowerLeagueSeq=343",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -7459,7 +7506,8 @@
       }
      ],
      "src_bat": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=274&searchYear=2026&searchLowerLeagueSeq=327",
-     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=274&searchYear=2026&searchLowerLeagueSeq=327"
+     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=274&searchYear=2026&searchLowerLeagueSeq=327",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -7944,7 +7992,8 @@
       }
      ],
      "src_bat": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=274&searchYear=2025&searchLowerLeagueSeq=284",
-     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=274&searchYear=2025&searchLowerLeagueSeq=284"
+     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=274&searchYear=2025&searchLowerLeagueSeq=284",
+     "from": "sh"
     }
    ],
    "teamLinks": [
@@ -8037,7 +8086,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8298,7 +8348,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -8324,22 +8375,6 @@
       {
        "section": "",
        "rank": 2,
-       "team": "SF Baseball club",
-       "mine": false,
-       "PTS": 31,
-       "G": 14,
-       "W": 10,
-       "L": 3,
-       "D": 1,
-       "RS": 125,
-       "RA": 74,
-       "L10": "8승 0무 2패",
-       "STRK": "4승",
-       "PCT": 0.769
-      },
-      {
-       "section": "",
-       "rank": 3,
        "team": "볼릭스",
        "mine": false,
        "PTS": 31,
@@ -8351,6 +8386,22 @@
        "RA": 64,
        "L10": "7승 1무 2패",
        "STRK": "3승",
+       "PCT": 0.769
+      },
+      {
+       "section": "",
+       "rank": 3,
+       "team": "SF Baseball club",
+       "mine": false,
+       "PTS": 31,
+       "G": 14,
+       "W": 10,
+       "L": 3,
+       "D": 1,
+       "RS": 125,
+       "RA": 74,
+       "L10": "8승 0무 2패",
+       "STRK": "4승",
        "PCT": 0.769
       },
       {
@@ -8404,22 +8455,6 @@
       {
        "section": "",
        "rank": 7,
-       "team": "유한다이노서",
-       "mine": false,
-       "PTS": 24,
-       "G": 14,
-       "W": 8,
-       "L": 6,
-       "D": 0,
-       "RS": 98,
-       "RA": 100,
-       "L10": "5승 0무 5패",
-       "STRK": "1패",
-       "PCT": 0.571
-      },
-      {
-       "section": "",
-       "rank": 7,
        "team": "두루브라더스",
        "mine": false,
        "PTS": 24,
@@ -8431,6 +8466,22 @@
        "RA": 98,
        "L10": "5승 0무 5패",
        "STRK": "1승",
+       "PCT": 0.571
+      },
+      {
+       "section": "",
+       "rank": 7,
+       "team": "유한다이노서",
+       "mine": false,
+       "PTS": 24,
+       "G": 14,
+       "W": 8,
+       "L": 6,
+       "D": 0,
+       "RS": 98,
+       "RA": 100,
+       "L10": "5승 0무 5패",
+       "STRK": "1패",
        "PCT": 0.571
       },
       {
@@ -8591,7 +8642,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     }
    ],
    "teamUrl": "https://www.shbaseball.co.kr/teamPage/main/getMain.hs?teamSeq=274"
@@ -8616,7 +8668,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=743",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8631,7 +8684,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=739",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8646,7 +8700,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=737",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8661,7 +8716,8 @@
      "result": "승",
      "note": "몰수승",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=718",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8676,7 +8732,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=705",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8691,7 +8748,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15359",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9579"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9579",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8706,7 +8764,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15366",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9578"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9578",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8721,7 +8780,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=670",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8736,7 +8796,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=694",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8751,7 +8812,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=714",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8766,7 +8828,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15323",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9501"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9501",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8781,7 +8844,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=687",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8796,7 +8860,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15379",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9464"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9464",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8811,7 +8876,8 @@
      "result": "승",
      "note": "기권승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15377",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8826,7 +8892,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=677",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8841,7 +8908,8 @@
      "result": "승",
      "note": "몰수승",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=609",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8856,7 +8924,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=283",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8871,7 +8940,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=696",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8886,7 +8956,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15351",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9134"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9134",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8901,7 +8972,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=566",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8916,7 +8988,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=125",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8931,7 +9004,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=123",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8946,7 +9020,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15343",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9031"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=9031",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8961,7 +9036,8 @@
      "result": "패",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15338",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8965"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8965",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8976,7 +9052,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=296",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -8991,7 +9068,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=112",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9006,7 +9084,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15329",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8904"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8904",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9021,7 +9100,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=100",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9036,7 +9116,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15318",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8740"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8740",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9051,7 +9132,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=93",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9066,7 +9148,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15314",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8663"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8663",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9081,7 +9164,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=86",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9096,7 +9180,8 @@
      "result": "승",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15309",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8596"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8596",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9111,7 +9196,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=80",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9126,7 +9212,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=282",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9141,7 +9228,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15303",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8512"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8512",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9156,7 +9244,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.xn--2i0bk9gough4h86ftma262g.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=75",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -9171,7 +9260,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=15300",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9186,7 +9276,8 @@
      "result": "승",
      "note": "몰수승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13079",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9201,7 +9292,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13063",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8365"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8365",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9216,7 +9308,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13111",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8314"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8314",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9231,7 +9324,8 @@
      "result": "무",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13123",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8315"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8315",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9246,7 +9340,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13122",
-     "highlight": ""
+     "highlight": "",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9261,7 +9356,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13127",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8065"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=8065",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9276,7 +9372,8 @@
      "result": "패",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13103",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7726"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7726",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9291,7 +9388,8 @@
      "result": "패",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13095",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7614"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7614",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9306,7 +9404,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13086",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7481"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7481",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9321,7 +9420,8 @@
      "result": "승",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13075",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7304"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7304",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9336,7 +9436,8 @@
      "result": "패",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13069",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7226"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7226",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9351,7 +9452,8 @@
      "result": "패",
      "note": "콜드승",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13054",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7032"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7032",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9366,7 +9468,8 @@
      "result": "무",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13117",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7002"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=7002",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -9381,7 +9484,8 @@
      "result": "패",
      "note": "",
      "link": "https://www.shbaseball.co.kr/schedule/getGameRecord.hs?leagueCategory=NORMAL&gameScheduleSeq=13049",
-     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=6962"
+     "highlight": "https://www.shbaseball.co.kr/community/highlight/getHighlightList.hs?leagueCategory=NORMAL&gameMediaType=NON-INDI&highlightSeq=6962",
+     "from": "sh"
     }
    ],
    "stats": [
@@ -10088,7 +10192,8 @@
       }
      ],
      "src_bat": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=453&searchYear=2026&searchLowerLeagueSeq=326",
-     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=453&searchYear=2026&searchLowerLeagueSeq=326"
+     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=453&searchYear=2026&searchLowerLeagueSeq=326",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -10653,7 +10758,8 @@
       }
      ],
      "src_bat": "https://www.xn--2i0bk9gough4h86ftma262g.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=16&searchYear=2026&searchLowerLeagueSeq=9",
-     "src_pit": "https://www.xn--2i0bk9gough4h86ftma262g.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=16&searchYear=2026&searchLowerLeagueSeq=9"
+     "src_pit": "https://www.xn--2i0bk9gough4h86ftma262g.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=16&searchYear=2026&searchLowerLeagueSeq=9",
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -11333,7 +11439,8 @@
       }
      ],
      "src_bat": "https://www.xn--2i0bk9gough4h86ftma262g.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=16&searchYear=2026&searchLowerLeagueSeq=5",
-     "src_pit": "https://www.xn--2i0bk9gough4h86ftma262g.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=16&searchYear=2026&searchLowerLeagueSeq=5"
+     "src_pit": "https://www.xn--2i0bk9gough4h86ftma262g.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=16&searchYear=2026&searchLowerLeagueSeq=5",
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -11913,7 +12020,8 @@
       }
      ],
      "src_bat": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getBatterRecord.hs?teamSeq=453&searchYear=2025&searchLowerLeagueSeq=291",
-     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=453&searchYear=2025&searchLowerLeagueSeq=291"
+     "src_pit": "https://www.shbaseball.co.kr/teamPage/scheduleRecord/getPitcherRecord.hs?teamSeq=453&searchYear=2025&searchLowerLeagueSeq=291",
+     "from": "sh"
     }
    ],
    "teamLinks": [
@@ -12154,7 +12262,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -12287,7 +12396,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     },
     {
      "season": 2026,
@@ -12452,7 +12562,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     },
     {
      "season": 2025,
@@ -12713,7 +12824,8 @@
       "RA",
       "L10",
       "STRK"
-     ]
+     ],
+     "from": "sh"
     }
    ],
    "teamUrl": "https://www.shbaseball.co.kr/teamPage/main/getMain.hs?teamSeq=453"
